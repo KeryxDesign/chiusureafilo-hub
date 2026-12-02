@@ -76,26 +76,28 @@ p b{font-weight:600}
 .brand{display:flex;align-items:baseline;gap:8px;text-decoration:none;white-space:nowrap}
 .brand b{font-size:17px;font-weight:600;letter-spacing:-.01em}
 .brand span{font-size:11px;color:var(--graphite);letter-spacing:.04em}
-.nav ul{display:flex;gap:28px}
+.nav ul{display:flex;align-items:center;gap:28px}
 .nav a{font-size:14px;text-decoration:none;padding:8px 0}
 .nav a:hover{color:var(--accent)}
-.nav li:last-child a{border-bottom:1px solid var(--charcoal)}
+.nav li:last-child a{background:var(--cta);color:var(--paper);padding:9px 16px;border-radius:2px;border-bottom:0;font-weight:500;transition:background .2s}
+.nav li:last-child a:hover{background:var(--cta-dark);color:var(--paper)}
 .menu-btn{display:none;background:none;border:1px solid var(--charcoal);border-radius:2px;font:inherit;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;color:var(--charcoal);cursor:pointer}
 @media(max-width:1080px){
   .menu-btn{display:block}
   .nav{position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--mist)}
   .nav:not(.open){display:none}
-  .nav ul{flex-direction:column;gap:0;padding:4px max(20px,env(safe-area-inset-right,0px)) 16px max(20px,env(safe-area-inset-left,0px))}
+  .nav ul{flex-direction:column;align-items:stretch;gap:0;padding:4px max(20px,env(safe-area-inset-right,0px)) 16px max(20px,env(safe-area-inset-left,0px))}
   .nav li+li{border-top:1px solid var(--mist)}
   .nav a{display:block;padding:14px 0;font-size:16px}
-  .nav li:last-child a{border-bottom:0}
+  .nav li:last-child a{background:none;color:var(--cta);padding:14px 0;border-radius:0;font-weight:600}
+  .nav li:last-child a:hover{background:none;color:var(--cta-dark)}
 }
 
 /* hero */
-.hero{padding-block:clamp(28px,4vw,52px) 0}
+.hero{padding-block:clamp(28px,4vw,52px) clamp(40px,5vw,64px)}
 .hero-grid{display:grid;gap:28px var(--gap)}
 .hero-copy{display:grid;gap:18px;max-width:38rem}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:6px}
 @media(min-width:900px){
   .hero-grid{grid-template-columns:repeat(12,1fr);align-items:start}
   .hero-grid h1{grid-column:1/8}
@@ -119,8 +121,8 @@ p b{font-weight:600}
   .facts li+li{border-left:1px solid var(--mist)}
   .facts li:first-child{padding-left:0}
 }
-.hero-photo{margin-top:clamp(24px,3vw,36px);aspect-ratio:4/3}
-@media(min-width:760px){.hero-photo{aspect-ratio:16/9}}
+.hero-photo{margin-top:clamp(24px,3vw,36px);width:100%;aspect-ratio:4/3}
+@media(min-width:760px){.hero-photo{aspect-ratio:auto;height:clamp(340px,36vw,480px)}}
 .hero-photo img{width:100%;height:100%;object-fit:cover}
 
 /* sezioni dense 4/8 */
@@ -180,6 +182,7 @@ body{counter-reset:sec}
 .cards-3,.cards-4{display:grid;gap:20px}
 @media(min-width:820px){.cards-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .cards-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:560px){.cards-4{grid-template-columns:1fr;gap:12px}.hcard{padding:18px 20px}}
 @media(min-width:960px){.cards-4{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}}
 .hcard{min-width:0;background:var(--paper);border:1px solid var(--mist);border-top:2px solid var(--accent);border-radius:2px;padding:24px;display:grid;gap:12px;align-content:start}
 .hcard-num{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--accent);font-variant-numeric:tabular-nums}
@@ -202,7 +205,7 @@ body{counter-reset:sec}
 .dark{background:var(--charcoal);color:var(--paper)}
 .dark .eyebrow,.dark .side-in::before{color:var(--accent-light)}
 .dark .cap{color:rgba(250,250,247,.74);border-color:var(--accent-light)}
-.dark mark{--mk:rgba(245,229,150,.28);color:var(--paper)}
+.dark mark{background:rgba(121,184,147,.16);border-bottom:2px solid var(--accent-light);color:var(--paper);padding:0 .16em}
 .dark :focus-visible{outline-color:var(--accent-light)}
 .dark-head{display:grid;gap:16px;max-width:44rem;margin-bottom:clamp(40px,5vw,72px)}
 .dark-head p{color:var(--mist)}
@@ -221,9 +224,10 @@ body{counter-reset:sec}
 .final-cta .who>div{background:var(--paper);color:var(--charcoal);border:1px solid rgba(250,250,247,.16);border-radius:2px;padding:32px 28px 34px}
 .final-cta .who>div+div{border-left:1px solid rgba(250,250,247,.16);border-top:1px solid rgba(250,250,247,.16)}
 .final-cta .who .ic{stroke:var(--accent)}
-.final-cta .who p{color:var(--graphite)}
+.final-cta .who p{color:var(--charcoal)}
 .final-cta .who .btn{background:var(--cta);border-color:var(--cta);color:var(--paper)}
 .final-cta .who .btn:hover{background:var(--cta-dark);border-color:var(--cta-dark);color:var(--paper)}
+@media(max-width:899px){.final-cta .who .btn{width:100%;justify-content:center}}
 
 /* foto con didascalia */
 .ph img{width:100%}
@@ -320,8 +324,8 @@ body{counter-reset:sec}
 .rm-yt{position:relative;padding:0;border:1px solid var(--mist);background:#151614;cursor:pointer;width:100%}
 .rm-yt img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease),opacity .3s}
 .rm-yt:hover img{transform:scale(1.04);opacity:.9}
-.rm-yt .yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:rgba(55,58,54,.88);border:1px solid rgba(250,250,247,.7);display:grid;place-items:center;transition:background .2s,transform .2s}
-.rm-yt:hover .yt-play{background:var(--cta);border-color:var(--cta);transform:translate(-50%,-50%) scale(1.06)}
+.rm-yt .yt-play{position:absolute;right:14px;bottom:14px;width:48px;height:48px;border-radius:50%;background:rgba(55,58,54,.88);border:1px solid rgba(250,250,247,.7);display:grid;place-items:center;transition:background .2s,transform .2s}
+.rm-yt:hover .yt-play{background:var(--cta);border-color:var(--cta);transform:scale(1.06)}
 .rm-yt .yt-play svg{width:20px;height:20px;fill:var(--paper);margin-left:3px}
 .rm-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .rm-mag{background:var(--wait)}
@@ -435,11 +439,11 @@ dialog.lb button{position:fixed;top:calc(16px + env(safe-area-inset-top,0px));ri
 /* v9: entrata morbida delle foto, solo quando sono caricate e in vista */
 .hero-photo,.err,.tri figure,.frame,.zoom{background:var(--wait);overflow:hidden}
 .dark .tri figure,.dark .frame{background:var(--wait-dark)}
-.js-img :is(.hero-photo,.err,.tri figure,.frame,.zoom) img{opacity:0;transform:scale(1.04);filter:blur(4px);transition:opacity .75s var(--ease),transform 1s var(--ease),filter .75s ease}
-.js-img :is(.hero-photo,.err,.tri figure,.frame,.zoom) img.is-loaded-visible{opacity:1;transform:scale(1);filter:blur(0)}
+.js-img :is(.err,.tri figure,.frame,.zoom) img{opacity:0;transform:scale(1.04);filter:blur(4px);transition:opacity .75s var(--ease),transform 1s var(--ease),filter .75s ease}
+.js-img :is(.err,.tri figure,.frame,.zoom) img.is-loaded-visible{opacity:1;transform:scale(1);filter:blur(0)}
 .js-img figure.err img{filter:grayscale(1) contrast(1.08) blur(4px)}
 .js-img figure.err img.is-loaded-visible{filter:grayscale(1) contrast(1.08) blur(0)}
-.js-img :is(.hero-photo,.err,.tri figure,.frame,.zoom):hover img.is-loaded-visible{transform:scale(1.03)}
+.js-img :is(.err,.tri figure,.frame,.zoom):hover img.is-loaded-visible{transform:scale(1.03)}
 .js-img.js-par .par img{transform:scale(1.12)}
 .js-img.js-par .par img.is-loaded-visible{transform:scale(1.08)}
 .js-img.js-par .par:hover img.is-loaded-visible{transform:scale(1.1)}
@@ -496,11 +500,11 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <p class="muted">Il filo muro non è un pezzo da catalogo: è un <b>processo costruttivo</b>. Prima di produrre leggiamo progetto e cantiere. Così il filo muro risolve quello che serve senza complicare il lavoro, e alla fine <b><em>resta solo una linea di matita</em></b>.</p>
         <div class="hero-cta">
           <a class="btn" href="./contatti/" data-go="Contatti">Parla con un esperto del cantiere</a>
-          <a class="btn ghost" href="./cosa-risolvi/" data-go="Cosa risolvi">Scopri cosa puoi risolvere</a>
+          <a class="tlink" href="./cosa-risolvi/" data-go="Cosa risolvi">Scopri cosa puoi risolvere</a>
         </div>
       </div>
     </div>
-    <figure class="hero-photo"><img src="./img/f-1.jpg" alt="FOTO 1. Interno finito con chiusure filo muro: ante bianche, passaggio e soggiorno." width="1800" height="1012"></figure>
+    <figure class="hero-photo"><img src="./img/f-1.jpg" alt="FOTO 1. Interno finito con chiusure filo muro: ante bianche, passaggio e soggiorno." width="1800" height="1012" fetchpriority="high"></figure>
     <div class="facts-wrap">
       <div class="facts-kpi" aria-label="Numeri verificabili">
         <div class="kpi-card">
@@ -563,7 +567,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 </section>
 
 <!-- PERCHÉ SUCCEDE -->
-<section class="sec bone">
+<section class="sec">
   <div class="wrap">
     <div class="sec-head">
       <h2>Perché succede</h2>
@@ -729,12 +733,9 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 <!-- LA PROVA È IN CANTIERE -->
 <section class="sec">
   <div class="wrap">
-    <div class="split">
-      <div class="side"><div class="side-in">
-        <p class="eyebrow">Lavori, riviste, testimonianze</p>
-        <h2>La prova è in cantiere</h2>
-      </div></div>
-      <div class="main"></div>
+    <div class="sec-head">
+      <p class="eyebrow">Lavori, riviste, testimonianze</p>
+      <h2>La prova è in cantiere</h2>
     </div>
 
     <div class="car" data-car>
@@ -861,8 +862,8 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 <!-- RISORSE -->
 <section class="sec">
   <div class="wrap">
-    <div class="split" style="margin-bottom:clamp(32px,4vw,56px)">
-      <div class="side"><div class="side-in"><h2>Risorse sul filo muro</h2></div></div>
+    <div class="sec-head">
+      <h2>Risorse sul filo muro</h2>
     </div>
     <div class="res">
       <div class="res-card">
@@ -1000,12 +1001,12 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
   // scroll-reveal: attivo solo con IntersectionObserver e senza reduced-motion
   var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(!rm&&'IntersectionObserver' in window){
-    var els=[].slice.call(document.querySelectorAll('.side-in,.sec-head,.main>*,.dark-head,.tri>div,.cat>div,.who>div,.res>*,.pq,.car,.errs>figure,.cmp,.band .after-pq,.hcard,.kpi-card,.story-cols>*'));
-    document.querySelectorAll('.tri,.cat,.who,.res,.errs,.cards-3,.cards-4,.facts-kpi').forEach(function(g){[].forEach.call(g.children,function(c,i){c.style.transitionDelay=(i*70)+'ms'})});
+    var els=[].slice.call(document.querySelectorAll('.side-in,.sec-head,.main>*,.dark-head,.tri>div,.cat>div,.res>*,.pq,.car,.errs>figure,.cmp,.band .after-pq,.hcard,.story-cols>*'));
+    document.querySelectorAll('.tri,.cat,.res,.errs,.cards-3,.cards-4').forEach(function(g){[].forEach.call(g.children,function(c,i){c.style.transitionDelay=(i*70)+'ms'})});
     els.forEach(function(e){e.classList.add('rv')});
-    // foto: entrano solo quando sono caricate E in vista
+    // foto: entrano solo quando sono caricate E in vista (esclusa hero per LCP istantaneo)
     window.__imgReady=true;
-    var ims=[].slice.call(document.querySelectorAll('.hero-photo img,.err img,.tri figure img,.frame img,.cat figure img,.zoom img'));
+    var ims=[].slice.call(document.querySelectorAll('.err img,.tri figure img,.frame img,.zoom img'));
     var go=function(im){if(im.__done||!(im.__vis&&im.__ld))return;im.__done=true;im.classList.add('is-loaded-visible');setTimeout(function(){im.style.transitionDelay=''},1500)};
     var ld=function(im){im.__ld=true;go(im)};
     var seen=function(im){if(im.__vis)return;im.__vis=true;go(im);setTimeout(function(){ld(im)},2500)};
@@ -1020,7 +1021,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
     setTimeout(isweep,700);
     [].forEach.call(document.querySelectorAll('mark'),function(e){e.classList.add('mk');els.push(e)});
     var show=function(e){e.classList.add('in');if(e.matches('.who>div,.res>*'))setTimeout(function(){e.style.transitionDelay='';e.classList.remove('rv')},1100)};
-    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){show(x.target);io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.01});
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){show(x.target);io.unobserve(x.target)}})},{rootMargin:'0px 0px 80px 0px',threshold:.01});
     document.documentElement.classList.add('js-reveal');
     els.forEach(function(e){io.observe(e)});
     // rete di sicurezza: tutto ciò che è sopra il bordo basso dello schermo si mostra comunque
