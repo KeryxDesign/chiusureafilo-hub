@@ -6,16 +6,17 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<title>Chiusure A FiLO · Home (anteprima)</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
+<title>Chiusure A FiLO® | Chiusure filo muro su misura · COMPASSiN®</title>
+<meta name="description" content="Chiusure filo muro su misura per impianti, spazi residui e porte, progettate da esperti del cantiere a secco. Parla con chi le progetta e le produce.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
 <style>
-/* Layout: griglia svizzera a 12 colonne, sezioni dense in 4/8 con titolo sticky a sinistra,
-   filetti 1px come unica struttura, una sola fascia scura. Look unico (palette Permaline), niente tema scuro. */
+/* Layout: griglia svizzera a 12 colonne, fasce orizzontali su sezioni lunghe, palette Permaline + Instrument Sans titoli. */
 :root{
-  --paper:#FAFAF7; --bone:#F4F3EE; --charcoal:#373A36; --graphite:#595B5E; --mist:#E6E6E3; --accent:#2F6B4A; --cta:#B84B24; --cta-dark:#963B1B; --accent-light:#79B893; --accent-dark:#235238; --alert:#B3362B; --mint:#EEF3F0; --ease:cubic-bezier(.22,1,.36,1); --ease2:cubic-bezier(.16,1,.3,1); --wait:#ECEAE3; --wait-dark:#2C2F2B; --accent-wash:#E9EFEA; --on-green-line:rgba(250,250,247,.24); --accent-tint:rgba(47,107,74,.04);
+  --paper:#FAFAF7; --bone:#F4F3EE; --charcoal:#373A36; --graphite:#595B5E; --mist:#E6E6E3; --accent:#2F6B4A; --cta:#B84B24; --cta-dark:#963B1B; --accent-light:#79B893; --accent-dark:#235238; --alert:#B3362B; --mint:#EEF3F0; --ease:cubic-bezier(.22,1,.36,1); --ease2:cubic-bezier(.16,1,.3,1); --wait:#ECEAE3; --wait-dark:#2C2F2B; --accent-wash:#E9EFEA; --on-dark-line:rgba(250,250,247,.18); --accent-tint:rgba(47,107,74,.04);
   --font:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font-h:"Instrument Sans","Inter",ui-sans-serif,system-ui,-apple-system,sans-serif;
   --gap:32px; --head:64px; --measure:31rem;
-  --sp-sec:clamp(72px,9vw,144px);
+  --sp-sec:clamp(64px,8vw,124px);
   color-scheme:light;
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -31,10 +32,11 @@ a{color:inherit}
 @media(min-width:900px){.wrap{padding-left:max(48px,env(safe-area-inset-left,0px));padding-right:max(48px,env(safe-area-inset-right,0px))}}
 
 /* tipografia */
-h1{font-size:clamp(2.25rem,1.5rem + 3.4vw,4.25rem);line-height:1.04;letter-spacing:-.03em;font-weight:500;text-wrap:balance}
+h1,h2,h3,.brand b,.ft-brand b,.pq p{font-family:var(--font-h)}
+h1{font-size:clamp(2.25rem,1.5rem + 3.4vw,4.15rem);line-height:1.04;letter-spacing:-.03em;font-weight:500;text-wrap:balance}
 h2{font-size:clamp(1.75rem,1.4rem + 1.5vw,2.5rem);line-height:1.12;letter-spacing:-.022em;font-weight:500;text-wrap:balance}
 h3{font-size:1.25rem;line-height:1.25;letter-spacing:-.01em;font-weight:600}
-.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--accent);margin-bottom:20px}
+.eyebrow{font-size:13px;letter-spacing:.06em;font-weight:600;color:var(--accent);margin-bottom:18px}
 .lead{font-size:clamp(1.125rem,1.05rem + .4vw,1.3125rem);line-height:1.5;font-weight:400}
 .muted{color:var(--graphite)}
 .ic{flex:none;width:18px;height:18px;fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
@@ -42,7 +44,7 @@ h3{font-size:1.25rem;line-height:1.25;letter-spacing:-.01em;font-weight:600}
 .hi .ic{margin-top:3px}
 .num .ic{margin-top:4px}
 .dark .ic{stroke:var(--accent-light)}
-mark{--mk:#F5E596;background:linear-gradient(var(--mk),var(--mk)) no-repeat left/100% 100%;color:#373A36;padding:1px 4px;border-radius:1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+mark{--mk:#F5E596;background:linear-gradient(to bottom,transparent 52%,var(--mk) 52%,var(--mk) 92%,transparent 92%) no-repeat left/100% 100%;color:inherit;padding:0 3px;border-radius:1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 p b{font-weight:600}
 .muted b{color:var(--charcoal)}
 .dark p b{color:var(--paper)}
@@ -90,29 +92,36 @@ p b{font-weight:600}
 }
 
 /* hero */
-.hero{padding-block:clamp(56px,8vw,120px) 0}
-.hero-grid{display:grid;gap:40px var(--gap)}
-.hero-copy{display:grid;gap:22px;max-width:36rem}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+.hero{padding-block:clamp(28px,4vw,52px) 0}
+.hero-grid{display:grid;gap:28px var(--gap)}
+.hero-copy{display:grid;gap:18px;max-width:38rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
 @media(min-width:900px){
-  .hero-grid{grid-template-columns:repeat(12,1fr);align-items:end}
+  .hero-grid{grid-template-columns:repeat(12,1fr);align-items:start}
   .hero-grid h1{grid-column:1/8}
   .hero-copy{grid-column:8/13}
 }
-.facts{margin-top:clamp(48px,6vw,88px);border-top:1px solid var(--mist);border-bottom:1px solid var(--mist);display:grid;font-size:12px;line-height:1.4;letter-spacing:.03em;color:var(--charcoal)}
-.facts li{padding:14px 0;display:flex;align-items:center;gap:12px}
-.facts svg{flex:none;width:18px;height:18px;fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.facts-wrap{margin-top:clamp(32px,4vw,52px)}
+.facts-kpi{display:grid;gap:14px}
+@media(min-width:760px){.facts-kpi{grid-template-columns:repeat(3,1fr);gap:20px}}
+.kpi-card{background:var(--charcoal);color:var(--paper);padding:24px 24px 26px;border-radius:2px;display:grid;gap:8px;align-content:start}
+.kpi-num{font-family:var(--font-h);font-size:clamp(2rem,2.6vw,2.65rem);line-height:1;font-weight:500;letter-spacing:-.03em;color:var(--paper);font-variant-numeric:tabular-nums}
+.kpi-line{width:36px;height:2px;background:var(--accent-light);margin:4px 0}
+.kpi-lbl{font-size:13.5px;line-height:1.4;color:rgba(250,250,247,.84)}
+.facts{margin-top:16px;border-top:1px solid var(--mist);border-bottom:1px solid var(--mist);display:grid;font-size:12.5px;line-height:1.4;letter-spacing:.02em;color:var(--charcoal)}
+.facts li{padding:12px 0;display:flex;align-items:center;gap:10px}
+.facts svg{flex:none;width:16px;height:16px;fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .facts li+li{border-top:1px solid var(--mist)}
 @media(min-width:640px){.facts{grid-template-columns:repeat(2,1fr);column-gap:var(--gap)}.facts li:nth-child(2){border-top:0}}
 @media(min-width:1080px){
-  .facts{grid-template-columns:repeat(7,1fr);column-gap:0}
-  .facts li{padding:18px 16px 20px;border-top:0!important;flex-direction:column;align-items:flex-start;gap:12px}
+  .facts{grid-template-columns:repeat(4,1fr);column-gap:0}
+  .facts li{padding:14px 16px;border-top:0!important;align-items:center;gap:10px}
   .facts li+li{border-left:1px solid var(--mist)}
   .facts li:first-child{padding-left:0}
 }
-.hero-photo{margin-top:clamp(32px,4vw,56px)}
-.hero-photo img{width:100%;aspect-ratio:3/2;object-fit:cover}
-@media(min-width:760px){.hero-photo img{aspect-ratio:1942/809}}
+.hero-photo{margin-top:clamp(24px,3vw,36px);aspect-ratio:4/3}
+@media(min-width:760px){.hero-photo{aspect-ratio:16/9}}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
 
 /* sezioni dense 4/8 */
 .sec{padding-block:var(--sp-sec);border-top:1px solid var(--mist)}
@@ -163,11 +172,37 @@ body{counter-reset:sec}
 .err img{width:100%;aspect-ratio:3/4;object-fit:cover;filter:grayscale(1) contrast(1.08)}
 .err .tag{position:absolute;left:0;top:0;background:var(--alert);color:var(--paper);font-size:11px;font-weight:600;letter-spacing:.16em;padding:9px 12px 8px}
 
+/* fasce orizzontali v11 (Perché succede, Non basta, Storia) */
+.sec-head{display:grid;gap:14px;max-width:48rem;margin-bottom:clamp(32px,4vw,52px)}
+.sec-head::before{counter-increment:sec;content:counter(sec,decimal-leading-zero);display:block;width:56px;padding-top:12px;margin-bottom:6px;background:linear-gradient(currentColor,currentColor) no-repeat left top/100% 2px;transition:background-size .6s var(--ease) .15s;font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--accent);font-variant-numeric:tabular-nums}
+.dark .sec-head::before{color:var(--accent-light)}
+.js-reveal .sec-head:not(.in)::before{background-size:0 2px}
+.cards-3,.cards-4{display:grid;gap:20px}
+@media(min-width:820px){.cards-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cards-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(min-width:960px){.cards-4{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}}
+.hcard{min-width:0;background:var(--paper);border:1px solid var(--mist);border-top:2px solid var(--accent);border-radius:2px;padding:24px;display:grid;gap:12px;align-content:start}
+.hcard-num{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--accent);font-variant-numeric:tabular-nums}
+.hcard-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hcard p{font-size:15.5px;line-height:1.58}
+.sec-foot-band{margin-top:clamp(28px,3.5vw,44px);padding-top:28px;border-top:1px solid var(--mist);display:grid;gap:14px;max-width:52rem}
+.story-cols{display:grid;gap:32px var(--gap);align-items:stretch}
+@media(min-width:860px){.story-cols{grid-template-columns:5fr 7fr;gap:48px}}
+.story-cols .ph{height:100%;display:flex;flex-direction:column}
+.story-cols .frame{flex:1;min-height:360px}
+.story-cols .frame img{width:100%;height:100%;object-fit:cover}
+.story-body{display:grid;gap:22px;align-content:center}
+.story-body p{max-width:34rem}
+.dark-link{display:inline-flex;align-items:center;gap:8px;justify-self:start;font-size:15px;font-weight:500;color:var(--paper);text-decoration:none;border-bottom:1px solid var(--accent-light);padding-bottom:3px;margin-top:4px}
+.dark-link::after{content:" →";color:var(--accent-light);transition:transform .2s}
+.dark-link:hover{color:var(--accent-light)}
+.dark-link:hover::after{transform:translateX(3px)}
+
 /* fascia scura */
 .dark{background:var(--charcoal);color:var(--paper)}
 .dark .eyebrow,.dark .side-in::before{color:var(--accent-light)}
 .dark .cap{color:rgba(250,250,247,.74);border-color:var(--accent-light)}
-.dark mark{--mk:#F5E596;color:#373A36}
+.dark mark{--mk:rgba(245,229,150,.28);color:var(--paper)}
 .dark :focus-visible{outline-color:var(--accent-light)}
 .dark-head{display:grid;gap:16px;max-width:44rem;margin-bottom:clamp(40px,5vw,72px)}
 .dark-head p{color:var(--mist)}
@@ -178,15 +213,17 @@ body{counter-reset:sec}
 .dark-head::before{border-color:var(--accent-light);color:var(--accent-light);margin-bottom:8px}
 .tri .txt p{color:var(--mist);font-size:16px}
 .dark .cta{margin-top:clamp(40px,5vw,64px)}
-.dark,.green{border-top:0}
-.green{background:var(--accent);color:var(--paper)}
-.green .side-in::before{border-color:var(--paper);color:var(--paper)}
-.green .pq,.green .who,.green .who>div+div{border-color:var(--on-green-line)}
-.green .pq::before,.green .who>div::before{background:var(--paper)}
-.green .ic{stroke:var(--paper)}
-.green .btn:not(.ghost):not(.light){background:var(--paper);border-color:var(--paper);color:var(--accent)}
-.green .btn:not(.ghost):not(.light):hover{background:var(--accent-wash);border-color:var(--accent-wash);color:var(--accent)}
-.green :focus-visible{outline-color:var(--paper)}
+.dark{border-top:0}
+/* sezione finale Charcoal con 3 schede chiare e CTA terracotta */
+.final-cta .pq{border-color:var(--on-dark-line)}
+.final-cta .pq::before{background:var(--accent-light)}
+.final-cta .who{border:0;gap:24px;margin-top:clamp(32px,4vw,48px)}
+.final-cta .who>div{background:var(--paper);color:var(--charcoal);border:1px solid rgba(250,250,247,.16);border-radius:2px;padding:32px 28px 34px}
+.final-cta .who>div+div{border-left:1px solid rgba(250,250,247,.16);border-top:1px solid rgba(250,250,247,.16)}
+.final-cta .who .ic{stroke:var(--accent)}
+.final-cta .who p{color:var(--graphite)}
+.final-cta .who .btn{background:var(--cta);border-color:var(--cta);color:var(--paper)}
+.final-cta .who .btn:hover{background:var(--cta-dark);border-color:var(--cta-dark);color:var(--paper)}
 
 /* foto con didascalia */
 .ph img{width:100%}
@@ -195,7 +232,7 @@ body{counter-reset:sec}
 /* tabella a confronto */
 .cmp{border-top:1px solid var(--charcoal)}
 .cmp-head,.cmp-row{display:grid;grid-template-columns:2fr 4fr 6fr;column-gap:var(--gap)}
-.cmp-head{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;padding:16px 0;border-bottom:1px solid var(--mist)}
+.cmp-head{font-size:13px;letter-spacing:.04em;font-weight:600;padding:16px 0;border-bottom:1px solid var(--mist)}
 .cmp-head .senza{color:var(--graphite)}
 .cmp-head .con{color:var(--accent)}
 .cmp-row{padding:28px 0;border-bottom:1px solid var(--mist);align-items:start}
@@ -206,7 +243,7 @@ body{counter-reset:sec}
   .cmp-head{display:none}
   .cmp-row{grid-template-columns:1fr;row-gap:16px;padding:28px 0 32px}
   .cmp-row h3{font-size:1.25rem}
-  .cmp-row p::before{content:attr(data-l);display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:6px}
+  .cmp-row p::before{content:attr(data-l);display:block;font-size:12px;letter-spacing:.04em;font-weight:600;margin-bottom:6px}
   .cmp-row .con::before{color:var(--accent)}
   .cmp-row .con{margin-block:0;padding:14px 16px 16px 44px;background-position:14px 15px}
   .cmp-row .senza{padding-left:18px}
@@ -279,20 +316,25 @@ body{counter-reset:sec}
 .res>*{display:grid;grid-template-rows:auto auto 1fr auto;gap:14px;padding:28px 0 32px;text-decoration:none;border-bottom:1px solid var(--mist)}
 /* v10: mockup nelle schede Risorse, tutti 16:10 per tenere allineate le tre colonne */
 .rm{display:block;aspect-ratio:16/10;margin:0 0 10px;border:1px solid var(--mist);border-radius:4px;overflow:hidden;position:relative;background:var(--paper)}
-.rm-win{display:flex;flex-direction:column}
-.rm-win .bar{flex:0 0 22px;display:flex;align-items:center;gap:5px;padding:0 10px;border-bottom:1px solid var(--mist);background:var(--paper)}
-.rm-win .bar i{width:6px;height:6px;border-radius:50%;background:var(--mist)}
-.rm-win .shot{flex:1;min-height:0;overflow:hidden;background:#0f0f0f}
-.rm-win img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform 2.4s var(--ease)}
-.res a:hover .rm-win img{transform:scale(1.06)}
+/* v11: facade YouTube leggera + foto reale Blog */
+.rm-yt{position:relative;padding:0;border:1px solid var(--mist);background:#151614;cursor:pointer;width:100%}
+.rm-yt img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease),opacity .3s}
+.rm-yt:hover img{transform:scale(1.04);opacity:.9}
+.rm-yt .yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:rgba(55,58,54,.88);border:1px solid rgba(250,250,247,.7);display:grid;place-items:center;transition:background .2s,transform .2s}
+.rm-yt:hover .yt-play{background:var(--cta);border-color:var(--cta);transform:translate(-50%,-50%) scale(1.06)}
+.rm-yt .yt-play svg{width:20px;height:20px;fill:var(--paper);margin-left:3px}
+.rm-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .rm-mag{background:var(--wait)}
 .rm-mag img{position:absolute;top:8%;left:50%;translate:-50% 0;display:block;height:84%;width:auto;box-shadow:0 1px 1px rgba(55,58,54,.12),0 5px 10px rgba(55,58,54,.12),0 18px 28px -10px rgba(55,58,54,.26);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
 .res a:hover .rm-mag img{transform:translateY(-5px);box-shadow:0 1px 1px rgba(55,58,54,.12),0 9px 16px rgba(55,58,54,.13),0 28px 36px -12px rgba(55,58,54,.28)}
-.rm-soon{background:var(--bone);display:grid;align-content:center;gap:9px;padding:0 14%}
-.rm-soon i{display:block;height:3px;background:var(--mist);border-radius:1px}
-.rm-soon i:first-child{height:9px;width:58%;background:#D9D8D3;margin-bottom:6px}
-.rm-soon i:nth-child(3){width:92%}.rm-soon i:nth-child(4){width:97%}.rm-soon i:nth-child(5){width:64%}
-.rm-soon .soon{position:absolute;left:14px;bottom:14px;background:var(--paper)}
+.rm-blog{background:var(--wait);position:relative}
+.rm-blog img{width:100%;height:100%;object-fit:cover;filter:saturate(.72) brightness(.86)}
+.rm-blog .soon{position:absolute;left:14px;bottom:14px;background:var(--paper);color:var(--charcoal);border-color:var(--charcoal)}
+.res-card{display:grid;grid-template-rows:auto auto 1fr auto;gap:14px}
+.res-card .go{text-decoration:none;justify-self:start}
+.res-card .go::after{content:" →";color:var(--accent);display:inline-block;transition:transform .2s}
+.res-card .go:hover{color:var(--accent)}
+.res-card .go:hover::after{transform:translateX(4px)}
 .res p{font-size:16px;color:var(--graphite)}
 .res .go{font-size:15px;font-weight:500;color:var(--charcoal)}
 .res a .go::after{content:" →";color:var(--accent)}
@@ -382,22 +424,22 @@ dialog.lb button{position:fixed;top:calc(16px + env(safe-area-inset-top,0px));ri
 .js-reveal .side-in:not(.in)::before,.js-reveal .dark-head:not(.in)::before{background-size:0 2px}
 .pq::before{transform-origin:left;transition:transform .6s var(--ease) .15s}
 .js-reveal .pq:not(.in)::before{transform:scaleX(0)}
-.zoom,.tri figure,.cat figure,.err,.hero-photo{overflow:hidden}
-.zoom img,.tri figure img,.cat figure img,.err img,.hero-photo img{transition:transform .6s ease}
+.zoom,.tri figure,.err,.hero-photo{overflow:hidden}
+.zoom img,.tri figure img,.frame img,.err img,.hero-photo img{transition:transform .6s ease}
 .zoom:hover img{opacity:1}
-.zoom:hover img,.tri figure:hover img,.cat figure:hover img,.err:hover img,.hero-photo:hover img{transform:scale(1.03)}
+.zoom:hover img,.tri figure:hover img,.frame:hover img,.err:hover img,.hero-photo:hover img{transform:scale(1.03)}
 .cmp-row{transition:background-color .25s}
 .cmp-row:hover{background-color:rgba(47,107,74,.035)}
 /* v8: reveal fotografico a taglio, parallax, evidenziazioni tracciate, micro-interazioni */
 .frame{overflow:hidden}
 /* v9: entrata morbida delle foto, solo quando sono caricate e in vista */
-.hero-photo,.err,.tri figure,.frame,.cat figure,.zoom{background:var(--wait);overflow:hidden}
+.hero-photo,.err,.tri figure,.frame,.zoom{background:var(--wait);overflow:hidden}
 .dark .tri figure,.dark .frame{background:var(--wait-dark)}
-.js-img :is(.hero-photo,.err,.tri figure,.frame,.cat figure,.zoom) img{opacity:0;transform:scale(1.04);filter:blur(4px);transition:opacity .75s var(--ease),transform 1s var(--ease),filter .75s ease}
-.js-img :is(.hero-photo,.err,.tri figure,.frame,.cat figure,.zoom) img.is-loaded-visible{opacity:1;transform:scale(1);filter:blur(0)}
+.js-img :is(.hero-photo,.err,.tri figure,.frame,.zoom) img{opacity:0;transform:scale(1.04);filter:blur(4px);transition:opacity .75s var(--ease),transform 1s var(--ease),filter .75s ease}
+.js-img :is(.hero-photo,.err,.tri figure,.frame,.zoom) img.is-loaded-visible{opacity:1;transform:scale(1);filter:blur(0)}
 .js-img figure.err img{filter:grayscale(1) contrast(1.08) blur(4px)}
 .js-img figure.err img.is-loaded-visible{filter:grayscale(1) contrast(1.08) blur(0)}
-.js-img :is(.hero-photo,.err,.tri figure,.frame,.cat figure,.zoom):hover img.is-loaded-visible{transform:scale(1.03)}
+.js-img :is(.hero-photo,.err,.tri figure,.frame,.zoom):hover img.is-loaded-visible{transform:scale(1.03)}
 .js-img.js-par .par img{transform:scale(1.12)}
 .js-img.js-par .par img.is-loaded-visible{transform:scale(1.08)}
 .js-img.js-par .par:hover img.is-loaded-visible{transform:scale(1.1)}
@@ -450,7 +492,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
     <div class="hero-grid">
       <h1>Chiusure A FiLO® progettate da esperti del cantiere a secco</h1>
       <div class="hero-copy">
-        <p class="lead">Progettiamo e produciamo su misura chiusure filo muro per impianti, spazi residui e passaggi tra ambienti. Per interni ad alta finitura, dove il dettaglio non si negozia.</p>
+        <p class="lead">Botole d'ispezione, sportelli e ante per gli impianti, chiusure per gli spazi residui, porte filo muro per il cartongesso. COMPASSiN® le progetta e le produce su misura, perché prima le ha posate per <b>25 anni</b>. Per interni ad alta finitura, dove il dettaglio non si negozia.</p>
         <p class="muted">Il filo muro non è un pezzo da catalogo: è un <b>processo costruttivo</b>. Prima di produrre leggiamo progetto e cantiere. Così il filo muro risolve quello che serve senza complicare il lavoro, e alla fine <b><em>resta solo una linea di matita</em></b>.</p>
         <div class="hero-cta">
           <a class="btn" href="./contatti/" data-go="Contatti">Parla con un esperto del cantiere</a>
@@ -458,16 +500,32 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         </div>
       </div>
     </div>
-    <ul class="facts">
-      <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 15.5v-13l13 13z"/><path d="M5.5 12.5v-3.2l3.2 3.2z"/></svg><span>Progettate da chi le posava</span></li>
-      <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.5l6.5 3.2L9 9 2.5 5.7z"/><path d="M2.5 9L9 12.3 15.5 9"/><path d="M2.5 12.3L9 15.5l6.5-3.2"/></svg><span>Dal secco, per il secco</span></li>
-      <li><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="2.5" y="3.5" width="13" height="12"/><path d="M2.5 7.5h13M6 2v3M12 2v3"/></svg><span><span class="cnt" data-to="25">25</span> anni di cantiere a secco</span></li>
-      <li><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="6.5" cy="6" r="2.5"/><path d="M2 15.5c0-2.5 2-4.5 4.5-4.5s4.5 2 4.5 4.5"/><path d="M11.5 3.7a2.5 2.5 0 010 4.6M13 11.3c1.8.6 3 2.2 3 4.2"/></svg><span>Più di <span class="cnt" data-to="1500">1.500</span> professionisti supportati in <span class="cnt" data-to="3">3</span> anni</span></li>
-      <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 4.5C7.5 3.4 5.2 3 2.5 3v10.5c2.7 0 5 .4 6.5 1.5 1.500-1.100 3.800-1.500 6.500-1.500V3C12.800 3 10.500 3.400 9 4.500z"/><path d="M9 4.500V15"/></svg><span>Seminari agli Ordini degli Architetti di Milano e Brescia</span></li>
-      <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 3.5h13v9h-7l-3.500 3v-3h-2.500z"/><path d="M5.500 6.700h7M5.500 9.300h4.500"/></svg><span>Parli direttamente con chi progetta e produce</span></li>
-      <li><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.500"/><path d="M9 5.200V9l2.600 1.700"/></svg><span>Il supporto tecnico risponde in tempo reale</span></li>
-    </ul>
-    <figure class="hero-photo"><img src="./img/f-1.jpg" alt="FOTO 1. Interno finito con chiusure filo muro: ante bianche, passaggio e soggiorno." width="1800" height="750"></figure>
+    <figure class="hero-photo"><img src="./img/f-1.jpg" alt="FOTO 1. Interno finito con chiusure filo muro: ante bianche, passaggio e soggiorno." width="1800" height="1012"></figure>
+    <div class="facts-wrap">
+      <div class="facts-kpi" aria-label="Numeri verificabili">
+        <div class="kpi-card">
+          <span class="kpi-num"><span class="cnt" data-to="6">6</span></span>
+          <span class="kpi-line" aria-hidden="true"></span>
+          <span class="kpi-lbl">brevetti depositati</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-num">5,0</span>
+          <span class="kpi-line" aria-hidden="true"></span>
+          <span class="kpi-lbl">su Google, con <span class="cnt" data-to="99">99</span> recensioni</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-num"><span class="cnt" data-to="1500">1.500</span>+</span>
+          <span class="kpi-line" aria-hidden="true"></span>
+          <span class="kpi-lbl">professionisti supportati in 3 anni</span>
+        </div>
+      </div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 15.5v-13l13 13z"/><path d="M5.5 12.5v-3.2l3.2 3.2z"/></svg><span>Progettate da chi le posava</span></li>
+        <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 4.5C7.5 3.4 5.2 3 2.5 3v10.5c2.7 0 5 .4 6.5 1.5 1.500-1.100 3.800-1.500 6.500-1.500V3C12.800 3 10.500 3.400 9 4.500z"/><path d="M9 4.500V15"/></svg><span>Seminari presso le Fondazioni degli Ordini degli Architetti</span></li>
+        <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 3.5h13v9h-7l-3.500 3v-3h-2.500z"/><path d="M5.500 6.700h7M5.500 9.300h4.500"/></svg><span>Parli direttamente con chi progetta e produce</span></li>
+        <li><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.500"/><path d="M9 5.200V9l2.600 1.700"/></svg><span>Il supporto tecnico risponde in tempo reale</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -507,20 +565,30 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 <!-- PERCHÉ SUCCEDE -->
 <section class="sec bone">
   <div class="wrap">
-    <div class="split">
-      <div class="side"><div class="side-in">
-        <h2>Perché succede</h2>
-      </div></div>
-      <div class="main">
-        <p class="lead">Una posa a regola d'arte è la condizione di partenza di ogni lavoro ben fatto, e la diamo per scontata. Detto questo, le cause sono <b>quasi sempre tre</b>.</p>
-        <ol class="num">
-          <li><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.200V9l2.600 1.700"/></svg><p><b>Il momento sbagliato.</b> Se il filo muro si decide quando le pareti sono già chiuse, <b>non si progetta più: si adatta</b>. È la causa che porta a sbagliare di più.</p></li>
-          <li><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500h8v8h-8z"/><circle cx="12" cy="12" r="3.500"/></svg><p><b>La chiusura sbagliata per quella situazione.</b> Se la tipologia non corrisponde a quello che c'è da chiudere, <em>per esempio una botola dove serviva un'anta tecnica</em>, si forza tutto il resto.</p></li>
-          <li><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="3.500" r="1.500"/><path d="M8.300 4.800L4.500 15.500M9.700 4.800l3.800 10.700M5.800 11.500c2 1.400 4.400 1.400 6.400 0"/></svg><p><b>Una chiusura senza tecnica.</b> Se dietro la chiusura non c'è ricerca, la posa diventa una lotta, e nemmeno il posatore più bravo può sempre rimediare.</p></li>
-        </ol>
-        <p>Succede spesso: <b>i limiti di una chiusura vengono trasmessi come conoscenza tecnica</b>. Si insegna come aggirarli, ci si organizza per gestirli, si accetta che facciano parte del lavoro. A un certo punto <em>nessuno si chiede più perché esistano</em>.</p>
-        <p>Le Chiusure A FiLO® nascono proprio per questo: <mark>con la chiusura giusta, nel momento giusto, quegli accorgimenti non servono.</mark></p>
+    <div class="sec-head">
+      <h2>Perché succede</h2>
+      <p class="lead">Una posa a regola d'arte è la condizione di partenza di ogni lavoro ben fatto, e la diamo per scontata. Detto questo, le cause sono <b>quasi sempre tre</b>.</p>
+    </div>
+    <div class="cards-3">
+      <div class="hcard">
+        <div class="hcard-top"><span class="hcard-num">01</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.200V9l2.600 1.700"/></svg></div>
+        <h3>Il momento sbagliato.</h3>
+        <p>Se il filo muro si decide quando le pareti sono già chiuse, <b>non si progetta più: si adatta</b>. È la causa che porta a sbagliare di più.</p>
       </div>
+      <div class="hcard">
+        <div class="hcard-top"><span class="hcard-num">02</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500h8v8h-8z"/><circle cx="12" cy="12" r="3.500"/></svg></div>
+        <h3>La chiusura sbagliata per quella situazione.</h3>
+        <p>Se la tipologia non corrisponde a quello che c'è da chiudere, <em>per esempio una botola dove serviva un'anta tecnica</em>, si forza tutto il resto.</p>
+      </div>
+      <div class="hcard">
+        <div class="hcard-top"><span class="hcard-num">03</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="3.500" r="1.500"/><path d="M8.300 4.800L4.500 15.500M9.700 4.800l3.800 10.700M5.800 11.500c2 1.400 4.400 1.400 6.400 0"/></svg></div>
+        <h3>Una chiusura senza tecnica.</h3>
+        <p>Se dietro la chiusura non c'è ricerca, la posa diventa una lotta, e nemmeno il posatore più bravo può sempre rimediare.</p>
+      </div>
+    </div>
+    <div class="sec-foot-band">
+      <p>Succede spesso: <b>i limiti di una chiusura vengono trasmessi come conoscenza tecnica</b>. Si insegna come aggirarli, ci si organizza per gestirli, si accetta che facciano parte del lavoro. A un certo punto <em>nessuno si chiede più perché esistano</em>.</p>
+      <p>Le Chiusure A FiLO® nascono proprio per questo: <mark>con la chiusura giusta, nel momento giusto, quegli accorgimenti non servono.</mark></p>
     </div>
   </div>
 </section>
@@ -528,25 +596,35 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 <!-- NON BASTA UNA BUONA CHIUSURA -->
 <section class="sec bone">
   <div class="wrap">
-    <div class="split">
-      <div class="side"><div class="side-in">
-        <h2>Non basta una buona chiusura</h2>
-      </div></div>
-      <div class="main">
-        <p class="lead">Il filo muro è una tecnologia costruttiva: conta come è progettata la chiusura, <b>al millimetro</b>. <em>Ma da sola non basta.</em> <mark>Il filo muro funziona quando quattro cose stanno insieme:</mark></p>
-        <ol class="num">
-          <li><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500v13M5 5h6M7.500 9h7M5 13h4.500"/></svg><p><b>il momento giusto</b>, deciso con il progetto e con il cronoprogramma del cantiere;</p></li>
-          <li><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 6.500h14v5H2z"/><path d="M5 6.500v2M8 6.500v3M11 6.500v2M14 6.500v2"/></svg><p><b>la chiusura giusta</b> per quella situazione, <em>non la più vicina a catalogo</em>;</p></li>
-          <li><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500h13v13h-13z"/><path d="M6 6h6v6H6z"/></svg><p><b>una chiusura progettata da chi la posa</b>, pensata per entrare nella costruzione senza lavorazioni in più;</p></li>
-          <li><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="7" cy="6" r="2.500"/><path d="M2.500 15c0-2.500 2-4.500 4.500-4.500s4.500 2 4.500 4.500M12.500 7.500L14 9l2.500-3"/></svg><p><b>qualcuno che conosce il cantiere</b> e ti segue dalla prima idea all'ultima regolazione.</p></li>
-        </ol>
-        <p>Questo insieme ha un nome: <b>Metodo A FiLO</b>. Niente richiami, cantiere che non aspetta, nessuna scelta da fare da solo.</p>
+    <div class="sec-head">
+      <h2>Non basta una buona chiusura</h2>
+      <p class="lead">Il filo muro è una tecnologia costruttiva: conta come è progettata la chiusura, <b>al millimetro</b>. <em>Ma da sola non basta.</em> Il filo muro funziona quando quattro cose stanno insieme:</p>
+    </div>
+    <div class="cards-4">
+      <div class="hcard">
+        <div class="hcard-top"><span class="hcard-num">01</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500v13M5 5h6M7.500 9h7M5 13h4.500"/></svg></div>
+        <p><b>Il momento giusto</b>, deciso con il progetto e con il cronoprogramma del cantiere;</p>
       </div>
+      <div class="hcard">
+        <div class="hcard-top"><span class="hcard-num">02</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 6.500h14v5H2z"/><path d="M5 6.500v2M8 6.500v3M11 6.500v2M14 6.500v2"/></svg></div>
+        <p><b>La chiusura giusta</b> per quella situazione, <em>non la più vicina a catalogo</em>;</p>
+      </div>
+      <div class="hcard">
+        <div class="hcard-top"><span class="hcard-num">03</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500h13v13h-13z"/><path d="M6 6h6v6H6z"/></svg></div>
+        <p><b>Una chiusura progettata da chi la posa</b>, pensata per entrare nella costruzione senza lavorazioni in più;</p>
+      </div>
+      <div class="hcard">
+        <div class="hcard-top"><span class="hcard-num">04</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="7" cy="6" r="2.500"/><path d="M2.500 15c0-2.500 2-4.500 4.500-4.500s4.500 2 4.500 4.500M12.500 7.500L14 9l2.500-3"/></svg></div>
+        <p><b>Qualcuno che conosce il cantiere</b> e ti segue dalla prima idea all'ultima regolazione.</p>
+      </div>
+    </div>
+    <div class="sec-foot-band" data-logo-slot="metodo-inline">
+      <p><mark>Questo insieme ha un nome: <b>Metodo A FiLO</b>.</mark> Niente richiami, cantiere che non aspetta, nessuna scelta da fare da solo.</p>
     </div>
   </div>
 </section>
 
-<!-- QUELLO CHE TROVI SOLO QUI: unica fascia scura -->
+<!-- QUELLO CHE TROVI SOLO QUI: fascia scura -->
 <section class="sec dark">
   <div class="wrap">
     <div class="dark-head">
@@ -561,11 +639,11 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
           <p>Ogni Chiusura A FiLO nasce dalla stessa esperienza di cantiere e fa parte dello stesso sistema. Situazioni diverse, soluzioni diverse, ma una logica comune: chi posa sa già cosa aspettarsi, chi progetta sa già cosa può risolvere e che risultato otterrà. <b><em>Conosci una Chiusura A FiLO, e le conosci tutte.</em></b></p>
         </div>
       </div>
-      <div>
+      <div data-logo-slot="tecnologia">
         <figure><img style="object-position:50% 0" src="./img/f-6.jpg" alt="FOTO 6. Dettaglio del telaio in alluminio con il meccanismo di chiusura." loading="lazy"></figure>
         <div class="txt">
           <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2l5.500 2v4.500c0 3.500-2.300 6-5.500 7.500-3.200-1.500-5.500-4-5.500-7.500V4z"/><path d="M6.500 8.800l1.800 1.800 3.200-3.400"/></svg>Tecnologia nostra, dentro ogni chiusura.</h3>
-          <p><b>Soluzioni brevettate</b> e componenti progettati da noi, uno per uno: telai, ante, meccanismi, accessori. <em>Non assembliamo pezzi da catalogo</em>: ogni dettaglio è pensato per funzionare, durare e sparire esattamente come lo abbiamo voluto. E lavora così perché lavora insieme a tutti gli altri.</p>
+          <p><b>Sei brevetti depositati</b> e una regola che vale per ogni pezzo che progettiamo: <b>il risultato lo decide il pezzo, non l’aggiustamento in cantiere</b>. Telai, ante e meccanismi nascono da quello che abbiamo visto posando: il lavoro che prima faceva il posatore <em>l’abbiamo spostato dentro il pezzo</em>.</p>
         </div>
       </div>
       <div>
@@ -584,7 +662,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 <section class="sec">
   <div class="wrap">
     <div class="split">
-      <div class="side long"><div class="side-in">
+      <div class="side long"><div class="side-in" data-logo-slot="metodo">
         <p class="eyebrow">Il Metodo A FiLO</p>
         <h2><em>Non è il progetto che si adatta al filo muro.</em> È il filo muro che si adatta al progetto.</h2>
       </div></div>
@@ -632,16 +710,17 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 <!-- DAL SECCO, PER IL SECCO -->
 <section class="sec dark">
   <div class="wrap">
-    <div class="split">
-      <div class="side"><div class="side-in">
-        <p class="eyebrow">Dal secco, per il secco</p>
-        <h2>Il filo muro lo abbiamo posato, prima di produrlo</h2>
-      </div></div>
-      <div class="main">
+    <div class="sec-head">
+      <p class="eyebrow">Dal secco, per il secco</p>
+      <h2>Il filo muro lo abbiamo posato, prima di produrlo</h2>
+    </div>
+    <div class="story-cols">
+      <figure><div class="frame"><img src="./img/f-9-1.jpg" alt="FOTO 9. Foto storica: un posatore avvita una parete curva in cartongesso con aperture vetrate." loading="lazy" style="aspect-ratio:4/5;object-fit:cover"></div><figcaption class="cap">Foto storica</figcaption></figure>
+      <div class="story-body">
         <p class="lead">Gheorghe Cazan e la sua squadra hanno lavorato <b>25 anni</b> nel cantiere a secco, in negozi, uffici e appartamenti di alto livello. Il filo muro lo hanno posato, ne hanno vissuto i limiti e <b>hanno deciso di riprogettarlo</b>.</p>
         <p>Oggi COMPASSiN® la guidano Gheorghe ed Ecaterina Cazan, architetto: <em>il cantiere e il progetto allo stesso tavolo</em>. Da questo incontro nasce il metodo, perché la chiusura giusta risolve molto, ma non tutto: serve anche decidere quando e come entra in cantiere.</p>
         <p><mark>Per te significa parlare con qualcuno che conosce sia il tuo disegno sia il tuo cantiere.</mark></p>
-        <figure class="ph"><div class="frame" style="max-width:31rem"><img src="./img/f-9-1.jpg" alt="FOTO 9. Foto storica: un posatore avvita una parete curva in cartongesso con aperture vetrate." loading="lazy" style="aspect-ratio:4/5;object-fit:cover"></div><figcaption class="cap">Foto storica</figcaption></figure>
+        <p><a class="dark-link" href="https://www.compassin.it/chi-siamo/" target="_blank" rel="noopener">Chi siamo e dove produciamo</a></p>
       </div>
     </div>
   </div>
@@ -675,7 +754,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 
     <div class="car riv" data-car>
       <div class="car-head">
-        <div><h3>Pubblicati su</h3><p>Articoli tecnici scritti da noi e casi studio realizzati con architetti e imprese, pubblicati sulle riviste di settore.</p></div>
+        <div><h3>Pubblicati su</h3><p>Su Casa&amp;Clima, Modulo, Il Bagno, Tutto Casa e altre riviste di settore: articoli tecnici scritti da noi e casi studio realizzati con architetti e imprese.</p></div>
         <div class="car-ctl"><button type="button" data-prev aria-label="Rivista precedente">←</button><output>01 / 13</output><button type="button" data-next aria-label="Rivista successiva">→</button></div>
       </div>
       <div class="track" tabindex="0" aria-label="Pubblicati su">
@@ -709,7 +788,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <figure class="q"><blockquote>«Ti puoi confrontare anche su WhatsApp: mandi una foto e arrivi velocemente a risolvere il problema.»</blockquote><footer><img src="./img/t-paolo-ravasio-record.jpg" alt="" loading="lazy"><div><b>Paolo Ravasio</b><span>Record sas</span></div></footer></figure>
         <figure class="q"><blockquote>«È bello poter parlare con qualcuno che ne capisce, anziché mandare e-mail o compilare moduli. In questo modo non si sbaglia niente.»</blockquote><footer><img src="./img/t-pietro-damiani.jpg" alt="" loading="lazy"><div><b>Geom. Pietro Damiani</b><span>Res Contract srl</span></div></footer></figure>
       </div>
-      <p class="proto" style="margin-top:40px">Segnaposto del prototipo · Spazio per recensioni estese, aggiornabile dal pannello. Nessun testo fornito.</p>
+      <!-- Slot futuro: widget compatto Trustindex Google -->
     </div>
   </div>
 </section>
@@ -718,38 +797,37 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 <section class="sec mint">
   <div class="wrap">
     <div class="split">
-      <div class="side"><div class="side-in">
-        <p class="eyebrow">La grammatica del filo muro</p>
+      <div class="side"><div class="side-in" data-logo-slot="grammatica">
+        <p class="eyebrow">Grammatica del filo muro</p>
         <h2>Non esiste la chiusura universale</h2>
       </div></div>
       <div class="main">
-        <p class="lead">Ogni chiusura nasce per una situazione precisa: un impianto da raggiungere per la manutenzione, un accesso da usare ogni giorno, uno spazio di risulta da trasformare in funzione. Per questo una parola generica, <em>«botola», «sportello», «porta»</em>, conduce quasi sempre a una scelta altrettanto generica.</p>
-        <p>Per togliere questa ambiguità abbiamo dato un ordine al filo muro: <b>la grammatica del filo muro</b>. Nomi, funzioni e categorie chiare, per capire cosa il filo muro può risolvere in ogni progetto e in ogni cantiere, e decidere con consapevolezza <em>invece che per approssimazione</em>.</p>
+        <p class="lead">Botola, sportello, porta: le parole sono sempre le stesse, le situazioni no. Un impianto da raggiungere per la manutenzione, un accesso da usare ogni giorno, uno spazio di risulta da trasformare in funzione: ognuna chiede la sua chiusura. Con una parola generica si arriva quasi sempre a una scelta generica.</p>
+        <p>Per togliere questa ambiguità <mark>abbiamo dato un ordine al filo muro: la <b>Grammatica del filo muro</b>.</mark> Nomi, funzioni e categorie chiare, per capire cosa il filo muro può risolvere in ogni progetto e in ogni cantiere, e decidere con consapevolezza <em>invece che per approssimazione</em>.</p>
       </div>
     </div>
     <div class="full">
       <div class="cat">
         <div>
-          <figure><img src="./img/f-16.jpg" alt="FOTO 16. Botola filo muro a soffitto accanto a un taglio di luce." loading="lazy"></figure>
-          <div class="txt"><h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 4h13v10h-13z"/><path d="M5 7h8M5 9h8M5 11h8"/></svg>Impianti.</h3><p>Non esiste «l'impianto»: esistono macchine e apparati diversi, a soffitto o a parete, grandi e piccoli, ognuno con le sue esigenze di accesso e manutenzione. Anche qui, <b>nessuna chiusura vale per tutti</b>.</p></div>
+          <figure><div class="frame"><img src="./img/f-16.jpg" alt="FOTO 16. Botola filo muro a soffitto accanto a un taglio di luce." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+          <div class="txt"><h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 4h13v10h-13z"/><path d="M5 7h8M5 9h8M5 11h8"/></svg>Impianti.</h3><p>Non esiste «l'impianto»: ci sono la VMC e il condizionatore canalizzato nel controsoffitto, boiler e gruppi impiantistici in parete, collettori, centralini, valvole e scatole di derivazione. Ognuno ha le sue esigenze di accesso e manutenzione, e per ognuno abbiamo progettato una chiusura diversa: botola d'ispezione, anta tecnica, sportello. <b>Nessuna vale per tutti.</b></p></div>
         </div>
         <div>
-          <figure><img src="./img/f-17.jpg" alt="FOTO 17. Ante filo muro a tutta altezza accanto a una cucina." loading="lazy"></figure>
+          <figure><div class="frame"><img src="./img/f-17.jpg" alt="FOTO 17. Ante filo muro a tutta altezza accanto a una cucina." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
           <div class="txt"><h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 15.500v-4h4.300V7.200h4.300V2.900h4.400v12.600z"/></svg>Spazi residui.</h3><p>Nicchie, sottoscala, ripostigli in quota: <b>da spazi di risulta a spazi utili</b>, definiti mentre si costruisce.</p></div>
         </div>
         <div>
-          <figure><img src="./img/f-18.jpg" alt="FOTO 18. Porta filo muro rivestita con la stessa carta da parati della parete." loading="lazy"></figure>
-          <div class="txt"><h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M4.500 15.500v-13h9v13M2.500 15.500h13M11 9v.1"/></svg>Passaggi tra ambienti.</h3><p>Porte filo muro su misura, anche a tutta altezza. <em>Il passaggio resta, la cornice sparisce.</em></p></div>
+          <figure><div class="frame"><img src="./img/f-18.jpg" alt="FOTO 18. Porta filo muro rivestita con la stessa carta da parati della parete." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+          <div class="txt"><h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M4.500 15.500v-13h9v13M2.500 15.500h13M11 9v.1"/></svg>Passaggi tra ambienti.</h3><p>Porte filo muro su misura per pareti in cartongesso, anche a tutta altezza. <em>Il passaggio resta, la cornice sparisce.</em></p></div>
         </div>
       </div>
-      <p class="cap">Foto reale di cantiere, non render.</p>
       <p style="margin-top:40px"><a class="btn ghost" href="./cosa-risolvi/" data-go="Cosa risolvi">Scopri cosa puoi risolvere</a></p>
     </div>
   </div>
 </section>
 
 <!-- HAI UN PROGETTO O UN CANTIERE -->
-<section class="sec green">
+<section class="sec dark final-cta">
   <div class="wrap">
     <div class="split">
       <div class="side"><div class="side-in">
@@ -787,12 +865,12 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       <div class="side"><div class="side-in"><h2>Risorse sul filo muro</h2></div></div>
     </div>
     <div class="res">
-      <a href="https://www.youtube.com/@AFILOdiCOMPASSiN" target="_blank" rel="noopener">
-        <span class="rm rm-win"><span class="bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="shot"><img src="./img/youtube-channel.jpg" alt="Il canale YouTube Chiusure A FiLO di COMPASSiN." width="1024" height="576" loading="lazy"></span></span>
-        <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M7.500 6.800l4 2.200-4 2.200z"/></svg>YouTube</h3>
-        <p>Video dal cantiere: come si progetta, si coordina e si posa il filo muro.</p>
-        <span class="go">Guarda i video</span>
-      </a>
+      <div class="res-card">
+        <button type="button" class="rm rm-yt" data-yt="DKvUfMU_jYI" aria-label="Riproduci video: Il filo muro non è solo per le porte"><img src="./img/youtube-thumb.jpg" alt="Anteprima video: Il filo muro non è solo per le porte" width="480" height="360" loading="lazy"><span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M7.500 6.800l4 2.200-4 2.200z"/></svg>Il filo muro non è solo per le porte</h3>
+        <p>Impianti, spazi residui, passaggi tra ambienti: perché oggi il filo muro si decide in progetto, e non più alla fine. Per chi progetta e per chi costruisce.</p>
+        <a class="go" href="https://www.youtube.com/@AFILOdiCOMPASSiN" target="_blank" rel="noopener">Guarda tutti i video</a>
+      </div>
       <a href="https://ambientecontinuo.com" target="_blank" rel="noopener">
         <span class="rm rm-mag"><img src="./img/ambi16-cover.jpg" alt="La copertina di AMBiENTECONTiNUO 16." width="800" height="1161" loading="lazy"></span>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 4.500C7.500 3.400 5.200 3 2.500 3v10.500c2.700 0 5 .4 6.500 1.500 1.500-1.100 3.800-1.500 6.500-1.500V3c-2.700 0-5 .4-6.500 1.500z"/><path d="M9 4.500V15"/></svg>AMBiENTECONTiNUO</h3>
@@ -800,7 +878,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <span class="go">Scopri AMBiENTECONTiNUO</span>
       </a>
       <div class="off">
-        <span class="rm rm-soon"><i></i><i></i><i></i><i></i><i></i><span class="soon">A breve disponibile</span></span>
+        <span class="rm rm-blog"><img src="./img/f-8.jpg" alt="Cantiere a secco in costruzione" loading="lazy"><span class="soon">A breve disponibile</span></span>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 15l.8-3.300L12.500 3 15 5.500l-8.700 8.700z"/><path d="M10.800 4.700l2.500 2.500"/></svg>Blog</h3>
         <p>Articoli tecnici e risposte alle domande che arrivano ogni giorno da progetto e cantiere.</p>
         <span></span>
@@ -821,7 +899,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       <div>
         <p class="ft-brand"><b>Chiusure A FiLO®</b><span>di COMPASSiN®</span></p>
         <p class="ft-own">Le Chiusure A FiLO® sono di COMPASSiN®: l'azienda che le progetta, le produce e le garantisce.</p>
-        <p class="ft-pay">Le chiusure a filo che prima non esistevano.</p>
+        <p class="ft-pay">Le Chiusure A FiLO® che prima non esistevano.</p>
       </div>
       <a class="ft-ext" href="https://www.compassin.it" target="_blank" rel="noopener">Conosci COMPASSiN <span aria-hidden="true">↗</span></a>
     </div>
@@ -840,15 +918,12 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       <div>
         <h3>Le marche</h3>
         <ul>
-          <li>PERMALINE®</li>
-          <li>KAMAFILO®</li>
-          <li>SCALENO®</li>
-        </ul>
-        <p class="ft-sub">In arrivo</p>
-        <ul class="ft-soon">
-          <li>GIGAbotola®</li>
-          <li>ANTECHA®</li>
-          <li>ECA®</li>
+          <li><a href="https://permaline.it" target="_blank" rel="noopener">PERMALINE®</a></li>
+          <li><a href="./kamafilo/" data-go="Kamafilo">KAMAFILO®</a></li>
+          <li><a href="./cosa-risolvi/#gigabotola" data-go="Cosa risolvi (GIGAbotola)">GIGAbotola®</a></li>
+          <li><a href="./cosa-risolvi/#antecha" data-go="Cosa risolvi (ANTECHA)">ANTECHA®</a></li>
+          <li><a href="./cosa-risolvi/#eca" data-go="Cosa risolvi (ECA)">ECA®</a></li>
+          <li><a href="./cosa-risolvi/#noa" data-go="Cosa risolvi (NOA)">NOA</a></li>
         </ul>
       </div>
       <div>
@@ -865,9 +940,9 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       </div>
     </div>
     <div class="ft-c">
-      <p class="ft-co"><span>COMPASSiN S.r.l.</span><span>Via del Tecchione 13, 20098 San Giuliano Milanese (MI)</span><span>C.F./P.IVA 09356150962</span></p>
+      <p class="ft-co"><span>COMPASS IN S.R.L.</span><span>Via del Tecchione 13, 20098 San Giuliano Milanese (MI)</span><span>C.F., P.IVA e n. iscrizione Registro Imprese di Milano Monza Brianza Lodi 09356150962</span><span>REA MI-2084882</span><span>Capitale sociale € 15.200,00 i.v.</span></p>
       <p class="ft-leg"><a href="#" data-go="Privacy">Privacy</a><a href="#" data-go="Cookie">Cookie</a><a href="#" data-go="Condizioni d'uso">Condizioni d'uso</a></p>
-      <p class="ft-copy">© 2026 Compass In srl – Tutti i diritti riservati</p>
+      <p class="ft-copy">© 2026 COMPASS IN S.R.L. – Tutti i diritti riservati</p>
     </div>
   </div>
 </footer>
@@ -915,11 +990,18 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
   var prog=document.getElementById('prog');
   var onS=function(){var m=document.documentElement.scrollHeight-window.innerHeight;prog.style.transform='scaleX('+(m>0?Math.min(1,window.scrollY/m):0)+')'};
   window.addEventListener('scroll',onS,{passive:true});window.addEventListener('resize',onS);onS();
+  // facade YouTube leggera (carica iframe solo al click)
+  document.querySelectorAll('[data-yt]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var id=btn.getAttribute('data-yt');
+      btn.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="Il filo muro non è solo per le porte" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+    },{once:true});
+  });
   // scroll-reveal: attivo solo con IntersectionObserver e senza reduced-motion
   var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(!rm&&'IntersectionObserver' in window){
-    var els=[].slice.call(document.querySelectorAll('.side-in,.main>*,.dark-head,.tri>div,.cat>div,.who>div,.res>*,.pq,.car,.errs>figure,.cmp,.band .after-pq'));
-    document.querySelectorAll('.tri,.cat,.who,.res,.errs').forEach(function(g){[].forEach.call(g.children,function(c,i){c.style.transitionDelay=(i*70)+'ms'})});
+    var els=[].slice.call(document.querySelectorAll('.side-in,.sec-head,.main>*,.dark-head,.tri>div,.cat>div,.who>div,.res>*,.pq,.car,.errs>figure,.cmp,.band .after-pq,.hcard,.kpi-card,.story-cols>*'));
+    document.querySelectorAll('.tri,.cat,.who,.res,.errs,.cards-3,.cards-4,.facts-kpi').forEach(function(g){[].forEach.call(g.children,function(c,i){c.style.transitionDelay=(i*70)+'ms'})});
     els.forEach(function(e){e.classList.add('rv')});
     // foto: entrano solo quando sono caricate E in vista
     window.__imgReady=true;
@@ -954,7 +1036,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par();
     }
     // count-up sui numeri della trustbar, una sola volta
-    var facts=document.querySelector('.facts');
+    var facts=document.querySelector('.facts-wrap');
     if(facts){
       var fmt=function(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')};
       var cio=new IntersectionObserver(function(en){
