@@ -4,11 +4,59 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <title>Chiusure A FiLO® | Chiusure filo muro su misura · COMPASSiN®</title>
 <meta name="description" content="Chiusure filo muro su misura per impianti, spazi residui e porte, progettate da esperti del cantiere a secco. Parla con chi le progetta e le produce.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Chiusure A FiLO® · COMPASSiN®">
+<meta property="og:title" content="Chiusure A FiLO® | Chiusure filo muro su misura · COMPASSiN®">
+<meta property="og:description" content="Chiusure filo muro su misura per impianti, spazi residui e porte, progettate da esperti del cantiere a secco. Parla con chi le progetta e le produce.">
+<meta property="og:image" content="https://keryxdesign.github.io/chiusureafilo-hub/img/f-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="./fonts/fonts.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.compassin.it/#organization",
+      "name": "COMPASSiN",
+      "alternateName": "Compass In",
+      "legalName": "COMPASS IN S.R.L.",
+      "vatID": "IT09356150962",
+      "url": "https://www.compassin.it/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Via del Tecchione 13",
+        "postalCode": "20098",
+        "addressLocality": "San Giuliano Milanese",
+        "addressRegion": "MI",
+        "addressCountry": "IT"
+      },
+      "sameAs": [
+        "https://www.compassin.it/",
+        "https://www.youtube.com/@AFILOdiCOMPASSiN",
+        "https://www.instagram.com/chiusure_a_filo_compassin/"
+      ]
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://chiusureafilo.it/#brand",
+      "name": "Chiusure A FiLO®",
+      "url": "https://chiusureafilo.it/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://chiusureafilo.it/#website",
+      "url": "https://chiusureafilo.it/",
+      "name": "Chiusure A FiLO®",
+      "inLanguage": "it-IT",
+      "publisher": {"@id": "https://www.compassin.it/#organization"}
+    }
+  ]
+}
+</script>
 <style>
 /* Layout: griglia svizzera a 12 colonne, fasce orizzontali su sezioni lunghe, palette Permaline + Instrument Sans titoli. */
 :root{
@@ -34,6 +82,7 @@ a{color:inherit}
 /* tipografia */
 h1,h2,h3,.brand b,.ft-brand b,.pq p{font-family:var(--font-h)}
 h1{font-size:clamp(2.25rem,1.5rem + 3.4vw,4.15rem);line-height:1.04;letter-spacing:-.03em;font-weight:500;text-wrap:balance}
+h1 sup{font-size:.42em;vertical-align:.48em;font-weight:400;margin-left:.03em;line-height:0}
 h2{font-size:clamp(1.75rem,1.4rem + 1.5vw,2.5rem);line-height:1.12;letter-spacing:-.022em;font-weight:500;text-wrap:balance}
 h3{font-size:1.25rem;line-height:1.25;letter-spacing:-.01em;font-weight:600}
 .eyebrow{font-size:13px;letter-spacing:.06em;font-weight:600;color:var(--accent);margin-bottom:18px}
@@ -103,13 +152,18 @@ p b{font-weight:600}
   .hero-grid h1{grid-column:1/8}
   .hero-copy{grid-column:8/13}
 }
-.facts-wrap{margin-top:clamp(32px,4vw,52px)}
-.facts-kpi{display:grid;gap:14px}
-@media(min-width:760px){.facts-kpi{grid-template-columns:repeat(3,1fr);gap:20px}}
-.kpi-card{background:var(--charcoal);color:var(--paper);padding:24px 24px 26px;border-radius:2px;display:grid;gap:8px;align-content:start}
-.kpi-num{font-family:var(--font-h);font-size:clamp(2rem,2.6vw,2.65rem);line-height:1;font-weight:500;letter-spacing:-.03em;color:var(--paper);font-variant-numeric:tabular-nums}
-.kpi-line{width:36px;height:2px;background:var(--accent-light);margin:4px 0}
-.kpi-lbl{font-size:13.5px;line-height:1.4;color:rgba(250,250,247,.84)}
+.facts-wrap{margin-top:clamp(24px,4vw,48px)}
+.facts-kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media(min-width:760px){.facts-kpi{gap:20px}}
+.kpi-card{background:var(--charcoal);color:var(--paper);padding:12px 10px 14px;border-radius:2px;display:grid;gap:6px;align-content:start}
+.kpi-num{font-family:var(--font-h);font-size:clamp(1.35rem,3vw,2.65rem);line-height:1;font-weight:500;letter-spacing:-.03em;color:var(--paper);font-variant-numeric:tabular-nums}
+.kpi-line{width:24px;height:2px;background:var(--accent-light);margin:2px 0}
+.kpi-lbl{font-size:11px;line-height:1.3;color:rgba(250,250,247,.84)}
+@media(min-width:760px){
+  .kpi-card{padding:24px 24px 26px;gap:8px}
+  .kpi-line{width:36px;margin:4px 0}
+  .kpi-lbl{font-size:13.5px;line-height:1.4}
+}
 .facts{margin-top:16px;border-top:1px solid var(--mist);border-bottom:1px solid var(--mist);display:grid;font-size:12.5px;line-height:1.4;letter-spacing:.02em;color:var(--charcoal)}
 .facts li{padding:12px 0;display:flex;align-items:center;gap:10px}
 .facts svg{flex:none;width:16px;height:16px;fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
@@ -121,9 +175,19 @@ p b{font-weight:600}
   .facts li+li{border-left:1px solid var(--mist)}
   .facts li:first-child{padding-left:0}
 }
-.hero-photo{margin-top:clamp(24px,3vw,36px);width:100%;aspect-ratio:4/3}
-@media(min-width:760px){.hero-photo{aspect-ratio:auto;height:clamp(340px,36vw,480px)}}
+.hero-photo{display:none;margin-top:clamp(24px,3vw,36px);width:100%}
 .hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-slider{margin-top:24px}
+.hero-slider-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;border-radius:2px}
+.hero-slider-track::-webkit-scrollbar{display:none}
+.hero-slider-track img{flex:0 0 100%;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;scroll-snap-align:start}
+.hero-slider-dots{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px}
+.hero-slider-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:var(--mist);cursor:pointer;transition:background .2s,width .2s}
+.hero-slider-dots button[aria-current="true"]{background:var(--accent);width:22px;border-radius:4px}
+@media(min-width:760px){
+  .hero-photo{display:block;aspect-ratio:16/9}
+  .hero-slider{display:none}
+}
 
 /* sezioni dense 4/8 */
 .sec{padding-block:var(--sp-sec);border-top:1px solid var(--mist)}
@@ -476,13 +540,13 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
     <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="nav" id="menu" aria-label="Menu principale">
       <ul>
-        <li><a href="./cosa-risolvi/" data-go="Cosa risolvi">Cosa risolvi</a></li>
-        <li><a href="./a-filo-lab/" data-go="Metodo, indirizzo /a-filo-lab/">Metodo</a></li>
-        <li><a href="./casi-studio/" data-go="Casi studio">Casi studio</a></li>
-        <li><a href="./blog/" data-go="Blog">Blog</a></li>
-        <li><a href="./faq/" data-go="FAQ">FAQ</a></li>
-        <li><a href="./ambientecontinuo/" data-go="AMBiENTECONTiNUO">AMBiENTECONTiNUO</a></li>
-        <li><a href="./contatti/" data-go="Contatti">Contatti</a></li>
+        <li><a href="./cosa-risolvi/">Cosa risolvi</a></li>
+        <li><a href="./a-filo-lab/">Metodo</a></li>
+        <li><a href="./casi-studio/" data-go="Casi studio (in arrivo nella Fase B)">Casi studio</a></li>
+        <li><a href="./blog/" data-go="Blog (in arrivo nella Fase B)">Blog</a></li>
+        <li><a href="./faq/" data-go="FAQ (in arrivo nella Fase B)">FAQ</a></li>
+        <li><a href="https://ambientecontinuo.com" target="_blank" rel="noopener">AMBiENTECONTiNUO</a></li>
+        <li><a href="./contatti/">Contatti</a></li>
       </ul>
     </nav>
   </div>
@@ -494,17 +558,29 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 <section class="hero">
   <div class="wrap">
     <div class="hero-grid">
-      <h1>Chiusure A FiLO® progettate da esperti del cantiere a secco</h1>
+      <h1>Chiusure A FiLO<sup>®</sup> progettate da esperti del cantiere a secco</h1>
       <div class="hero-copy">
         <p class="lead">Botole d'ispezione, sportelli e ante per gli impianti, chiusure per gli spazi residui, porte filo muro per il cartongesso. COMPASSiN® le progetta e le produce su misura, perché prima le ha posate per <b>25 anni</b>. Per interni ad alta finitura, dove il dettaglio non si negozia.</p>
         <p class="muted">Il filo muro non è un pezzo da catalogo: è un <b>processo costruttivo</b>. Prima di produrre leggiamo progetto e cantiere. Così il filo muro risolve quello che serve senza complicare il lavoro, e alla fine <b><em>resta solo una linea di matita</em></b>.</p>
         <div class="hero-cta">
-          <a class="btn" href="./contatti/" data-go="Contatti">Parla con un esperto del cantiere</a>
-          <a class="tlink" href="./cosa-risolvi/" data-go="Cosa risolvi">Scopri cosa puoi risolvere</a>
+          <a class="btn" href="./contatti/">Parla con un esperto del cantiere</a>
+          <a class="tlink" href="./cosa-risolvi/">Scopri cosa puoi risolvere</a>
         </div>
       </div>
     </div>
-    <figure class="hero-photo"><img src="./img/f-1.jpg" alt="FOTO 1. Interno finito con chiusure filo muro: ante bianche, passaggio e soggiorno." width="1800" height="1012" fetchpriority="high"></figure>
+    <figure class="hero-photo"><img src="./img/f-1.jpg" alt="Interni ad alta finitura con chiusure filo muro su misura per impianti, spazi residui e passaggi." width="1672" height="941" fetchpriority="high"></figure>
+    <div class="hero-slider" data-hslider aria-label="Galleria chiusure filo muro">
+      <div class="hero-slider-track">
+        <img src="./img/hero-m-1.jpg" alt="Chiusure filo muro in un interno ad alta finitura: vista 1." width="1200" height="900" fetchpriority="high">
+        <img src="./img/hero-m-2.jpg" alt="Chiusure filo muro in un interno ad alta finitura: vista 2." width="1200" height="900" loading="lazy">
+        <img src="./img/hero-m-3.jpg" alt="Chiusure filo muro in un interno ad alta finitura: vista 3." width="1200" height="900" loading="lazy">
+      </div>
+      <div class="hero-slider-dots" role="tablist" aria-label="Seleziona foto">
+        <button type="button" aria-label="Foto 1 di 3" aria-current="true"></button>
+        <button type="button" aria-label="Foto 2 di 3"></button>
+        <button type="button" aria-label="Foto 3 di 3"></button>
+      </div>
+    </div>
     <div class="facts-wrap">
       <div class="facts-kpi" aria-label="Numeri verificabili">
         <div class="kpi-card">
@@ -557,9 +633,9 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
     </div>
     <div class="full">
       <div class="errs">
-        <figure class="err"><img src="./img/f-2.jpg" alt="FOTO 2. Crepe sull'angolo di una chiusura filo muro." loading="lazy"><span class="tag">✕ DA EVITARE</span></figure>
-        <figure class="err"><img src="./img/f-3.jpg" alt="FOTO 3. Fuga scura a vista lungo il bordo di una chiusura." loading="lazy"><span class="tag">✕ DA EVITARE</span></figure>
-        <figure class="err"><img src="./img/f-4.jpg" alt="FOTO 4. Botola a soffitto con il bordo che si apre." loading="lazy"><span class="tag">✕ DA EVITARE</span></figure>
+        <figure class="err"><img src="./img/f-2.jpg" alt="Crepe sull'angolo di una chiusura filo muro." loading="lazy"><span class="tag">✕ DA EVITARE</span></figure>
+        <figure class="err"><img src="./img/f-3.jpg" alt="Fuga scura a vista lungo il bordo di una chiusura." loading="lazy"><span class="tag">✕ DA EVITARE</span></figure>
+        <figure class="err"><img src="./img/f-4.jpg" alt="Botola a soffitto con il bordo che si apre." loading="lazy"><span class="tag">✕ DA EVITARE</span></figure>
       </div>
       <p class="cap">Errore reale di cantiere: cosa succede senza metodo.</p>
     </div>
@@ -637,28 +713,28 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
     </div>
     <div class="tri">
       <div>
-        <figure><img src="./img/f-5.jpg" alt="FOTO 5. Il sistema in posa: una mano avvita il telaio a soffitto." loading="lazy"></figure>
+        <figure><img src="./img/f-5.jpg" alt="Il sistema in posa: una mano avvita il telaio a soffitto." loading="lazy"></figure>
         <div class="txt">
           <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500H8V8H2.500zM10 2.500h5.500V8H10zM2.500 10H8v5.500H2.500zM10 10h5.500v5.500H10z"/></svg>Progettate da chi le posava.</h3>
           <p>Ogni Chiusura A FiLO nasce dalla stessa esperienza di cantiere e fa parte dello stesso sistema. Situazioni diverse, soluzioni diverse, ma una logica comune: chi posa sa già cosa aspettarsi, chi progetta sa già cosa può risolvere e che risultato otterrà. <b><em>Conosci una Chiusura A FiLO, e le conosci tutte.</em></b></p>
         </div>
       </div>
       <div data-logo-slot="tecnologia">
-        <figure><img style="object-position:50% 0" src="./img/f-6.jpg" alt="FOTO 6. Dettaglio del telaio in alluminio con il meccanismo di chiusura." loading="lazy"></figure>
+        <figure><img style="object-position:50% 0" src="./img/f-6.jpg" alt="Dettaglio del telaio in alluminio con il meccanismo di chiusura." loading="lazy"></figure>
         <div class="txt">
           <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2l5.500 2v4.500c0 3.500-2.300 6-5.500 7.500-3.200-1.500-5.500-4-5.500-7.500V4z"/><path d="M6.500 8.800l1.800 1.800 3.200-3.400"/></svg>Tecnologia nostra, dentro ogni chiusura.</h3>
           <p><b>Sei brevetti depositati</b> e una regola che vale per ogni pezzo che progettiamo: <b>il risultato lo decide il pezzo, non l’aggiustamento in cantiere</b>. Telai, ante e meccanismi nascono da quello che abbiamo visto posando: il lavoro che prima faceva il posatore <em>l’abbiamo spostato dentro il pezzo</em>.</p>
         </div>
       </div>
       <div>
-        <figure><img src="./img/f-7.jpg" alt="FOTO 7. Ante filo muro sotto un soffitto in legno: resta solo la linea." loading="lazy"></figure>
+        <figure><img src="./img/f-7.jpg" alt="Ante filo muro sotto un soffitto in legno: resta solo la linea." loading="lazy"></figure>
         <div class="txt">
           <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 12l.6-2.600L11 2l2 2-7.400 7.400z"/><path d="M2.500 15.500h13"/></svg>La linea di matita.</h3>
           <p>Alla fine resta solo questa: <b>uno scuretto sottile e costante su tutto il perimetro</b>, che resta tale nel tempo, apertura dopo apertura.</p>
         </div>
       </div>
     </div>
-    <p class="cta"><a class="btn light" href="./a-filo-lab/" data-go="Metodo, indirizzo /a-filo-lab/">Scopri come lavoriamo</a></p>
+    <p class="cta"><a class="btn light" href="./a-filo-lab/">Scopri come lavoriamo</a></p>
   </div>
 </section>
 
@@ -674,7 +750,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <p class="lead">E in cantiere non serve stravolgere nulla: serve <b>la sequenza giusta</b>.</p>
         <p>Noi nasciamo dal secco, per il secco. Il filo muro nasce per la costruzione a secco e funziona al meglio con lei. Condividono la stessa logica: <b>si progetta prima, si coordina con precisione, non si improvvisa</b>. <mark>Le chiusure entrano mentre si costruisce</mark>: si fissano alla struttura, si chiudono con le lastre: impianti, spazi residui e passaggi sono risolti dentro la costruzione, <em>non dopo</em>.</p>
         <p><b>Se puoi scegliere, scegli il secco.</b> Quando bisogna convivere con la muratura, il filo muro funziona anche lì.</p>
-        <figure class="ph r32"><div class="frame"><img src="./img/f-8.jpg" alt="FOTO 8. Cantiere a secco con il vano di un passaggio in costruzione." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure class="ph r32"><div class="frame"><img src="./img/f-8.jpg" alt="Cantiere a secco con il vano di un passaggio in costruzione." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
       </div>
     </div>
 
@@ -707,7 +783,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 <section class="band mint">
   <div class="wrap">
     <div class="pq"><p>Nel filo muro, <b>il supporto vale più del prodotto</b>.</p></div>
-    <p class="after-pq"><a class="btn" href="./contatti/" data-go="Contatti">Parla con un esperto del cantiere</a></p>
+    <p class="after-pq"><a class="btn" href="./contatti/">Parla con un esperto del cantiere</a></p>
   </div>
 </section>
 
@@ -719,7 +795,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       <h2>Il filo muro lo abbiamo posato, prima di produrlo</h2>
     </div>
     <div class="story-cols">
-      <figure><div class="frame"><img src="./img/f-9-1.jpg" alt="FOTO 9. Foto storica: un posatore avvita una parete curva in cartongesso con aperture vetrate." loading="lazy" style="aspect-ratio:4/5;object-fit:cover"></div><figcaption class="cap">Foto storica</figcaption></figure>
+      <figure><div class="frame"><img src="./img/f-9-1.jpg" alt="Foto storica: un posatore avvita una parete curva in cartongesso con aperture vetrate." loading="lazy" style="aspect-ratio:4/5;object-fit:cover"></div><figcaption class="cap">Foto storica</figcaption></figure>
       <div class="story-body">
         <p class="lead">Gheorghe Cazan e la sua squadra hanno lavorato <b>25 anni</b> nel cantiere a secco, in negozi, uffici e appartamenti di alto livello. Il filo muro lo hanno posato, ne hanno vissuto i limiti e <b>hanno deciso di riprogettarlo</b>.</p>
         <p>Oggi COMPASSiN® la guidano Gheorghe ed Ecaterina Cazan, architetto: <em>il cantiere e il progetto allo stesso tavolo</em>. Da questo incontro nasce il metodo, perché la chiusura giusta risolve molto, ma non tutto: serve anche decidere quando e come entra in cantiere.</p>
@@ -744,12 +820,12 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <div class="car-ctl"><button type="button" data-prev aria-label="Foto precedente">←</button><output>01 / 06</output><button type="button" data-next aria-label="Foto successiva">→</button></div>
       </div>
       <div class="track" tabindex="0" aria-label="Lavori finiti">
-        <figure><button class="zoom" type="button"><img src="./img/f-10.jpg" alt="FOTO 10. Cucina con anta filo muro a tutta altezza." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
-        <figure><button class="zoom" type="button"><img src="./img/f-11.jpg" alt="FOTO 11. Botola microforata a soffitto accanto a un taglio di luce." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
-        <figure><button class="zoom" type="button"><img src="./img/f-12.jpg" alt="FOTO 12. Ante filo muro bianche in un ingresso con parquet a spina." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
-        <figure><button class="zoom" type="button"><img src="./img/f-13.jpg" alt="FOTO 13. Porta filo muro verde su parete con carta da parati." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
-        <figure><button class="zoom" type="button"><img src="./img/f-14-jpg.jpg" alt="FOTO 14. Zona pranzo con porta filo muro e cucina." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
-        <figure><button class="zoom" type="button"><img src="./img/f-15.jpg" alt="FOTO 15. Bagno con soffitto e tagli di luce." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" type="button"><img src="./img/f-10.jpg" alt="Cucina con anta filo muro a tutta altezza." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" type="button"><img src="./img/f-11.jpg" alt="Botola microforata a soffitto accanto a un taglio di luce." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" type="button"><img src="./img/f-12.jpg" alt="Ante filo muro bianche in un ingresso con parquet a spina." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" type="button"><img src="./img/f-13.jpg" alt="Porta filo muro verde su parete con carta da parati." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" type="button"><img src="./img/f-14-jpg.jpg" alt="Zona pranzo con porta filo muro e cucina." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" type="button"><img src="./img/f-15.jpg" alt="Bagno con soffitto e tagli di luce." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
       </div>
     </div>
 
@@ -759,19 +835,19 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <div class="car-ctl"><button type="button" data-prev aria-label="Rivista precedente">←</button><output>01 / 13</output><button type="button" data-next aria-label="Rivista successiva">→</button></div>
       </div>
       <div class="track" tabindex="0" aria-label="Pubblicati su">
-        <figure><button class="zoom" type="button"><img src="./img/r-casa-clima-il-corridoio-come-infrastruttura.jpg" alt="Cartolina: Casa&amp;Clima, il corridoio come infrastruttura." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-modulo-post.jpg" alt="Cartolina: Modulo, la linea che non si vede." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-copertina-e-spread-di-il-bagno-348.25.jpg" alt="Cartolina: Il Bagno, copertina e pagina aperta." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-tutto-casa-architettura-e-porte-a-filo.jpg" alt="Cartolina: Tutto Casa, architettura e porte a filo." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-economia-magazine-sul-marmo-carrara.jpg" alt="Cartolina: Economia Magazine." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-casa-clima-su-alluminio-satinato.jpg" alt="Cartolina: Casa&amp;Clima, come integrare gli impianti." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-modulo-post1.jpg" alt="Cartolina: Modulo, ventilazione meccanica controllata." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-il-bagno-oggi-e-domani-su-alluminio-satinato.jpg" alt="Cartolina: Il Bagno oggi e domani." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-quattro-pagine-tuttocasa-su-marmo-carrara.jpg" alt="Cartolina: Tutto Casa, quattro pagine." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-microspazio-maxi-comfort-su-marmo.jpg" alt="Cartolina: Casa&amp;Clima, microspazio maxi comfort." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-doppia-pagina-su-alluminio-satinato.jpg" alt="Cartolina: doppia pagina, impianti da chiudere." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-riviste-di-architettura-su-marmo-carrara.jpg" alt="Cartolina: Casa&amp;Clima, VMC." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-servizio-editoriale-casa-clima-su-alluminio-satinato.jpg" alt="Cartolina: Casa&amp;Clima, servizio editoriale." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-casa-clima-il-corridoio-come-infrastruttura.jpg" alt="Articolo su Casa&amp;Clima, il corridoio come infrastruttura." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-modulo-post.jpg" alt="Articolo su Modulo, la linea che non si vede." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-copertina-e-spread-di-il-bagno-348.25.jpg" alt="Articolo su Il Bagno, copertina e pagina aperta." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-tutto-casa-architettura-e-porte-a-filo.jpg" alt="Articolo su Tutto Casa, architettura e porte a filo." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-economia-magazine-sul-marmo-carrara.jpg" alt="Articolo su Economia Magazine." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-casa-clima-su-alluminio-satinato.jpg" alt="Articolo su Casa&amp;Clima, come integrare gli impianti." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-modulo-post1.jpg" alt="Articolo su Modulo, ventilazione meccanica controllata." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-il-bagno-oggi-e-domani-su-alluminio-satinato.jpg" alt="Articolo su Il Bagno oggi e domani." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-quattro-pagine-tuttocasa-su-marmo-carrara.jpg" alt="Articolo su Tutto Casa, quattro pagine." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-microspazio-maxi-comfort-su-marmo.jpg" alt="Articolo su Casa&amp;Clima, microspazio maxi comfort." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-doppia-pagina-su-alluminio-satinato.jpg" alt="Articolo su doppia pagina, impianti da chiudere." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-riviste-di-architettura-su-marmo-carrara.jpg" alt="Articolo su Casa&amp;Clima, VMC." loading="lazy"></button></figure>
+        <figure><button class="zoom" type="button"><img src="./img/r-servizio-editoriale-casa-clima-su-alluminio-satinato.jpg" alt="Articolo su Casa&amp;Clima, servizio editoriale." loading="lazy"></button></figure>
       </div>
     </div>
 
@@ -810,19 +886,19 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
     <div class="full">
       <div class="cat">
         <div>
-          <figure><div class="frame"><img src="./img/f-16.jpg" alt="FOTO 16. Botola filo muro a soffitto accanto a un taglio di luce." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+          <figure><div class="frame"><img src="./img/f-16.jpg" alt="Botola filo muro a soffitto accanto a un taglio di luce." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
           <div class="txt"><h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 4h13v10h-13z"/><path d="M5 7h8M5 9h8M5 11h8"/></svg>Impianti.</h3><p>Non esiste «l'impianto»: ci sono la VMC e il condizionatore canalizzato nel controsoffitto, boiler e gruppi impiantistici in parete, collettori, centralini, valvole e scatole di derivazione. Ognuno ha le sue esigenze di accesso e manutenzione, e per ognuno abbiamo progettato una chiusura diversa: botola d'ispezione, anta tecnica, sportello. <b>Nessuna vale per tutti.</b></p></div>
         </div>
         <div>
-          <figure><div class="frame"><img src="./img/f-17.jpg" alt="FOTO 17. Ante filo muro a tutta altezza accanto a una cucina." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+          <figure><div class="frame"><img src="./img/f-17.jpg" alt="Ante filo muro a tutta altezza accanto a una cucina." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
           <div class="txt"><h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 15.500v-4h4.300V7.200h4.300V2.900h4.400v12.600z"/></svg>Spazi residui.</h3><p>Nicchie, sottoscala, ripostigli in quota: <b>da spazi di risulta a spazi utili</b>, definiti mentre si costruisce.</p></div>
         </div>
         <div>
-          <figure><div class="frame"><img src="./img/f-18.jpg" alt="FOTO 18. Porta filo muro rivestita con la stessa carta da parati della parete." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+          <figure><div class="frame"><img src="./img/f-18.jpg" alt="Porta filo muro rivestita con la stessa carta da parati della parete." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
           <div class="txt"><h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M4.500 15.500v-13h9v13M2.500 15.500h13M11 9v.1"/></svg>Passaggi tra ambienti.</h3><p>Porte filo muro su misura per pareti in cartongesso, anche a tutta altezza. <em>Il passaggio resta, la cornice sparisce.</em></p></div>
         </div>
       </div>
-      <p style="margin-top:40px"><a class="btn ghost" href="./cosa-risolvi/" data-go="Cosa risolvi">Scopri cosa puoi risolvere</a></p>
+      <p style="margin-top:40px"><a class="btn ghost" href="./cosa-risolvi/">Scopri cosa puoi risolvere</a></p>
     </div>
   </div>
 </section>
@@ -843,17 +919,17 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 2.5h13v13h-13z"/><path d="M2.5 8h6M11.500 2.500v6M8.500 15.500v-4"/></svg>Se progetti</h3>
         <p>Porti la pianta, le tue idee e la situazione del cantiere. Insieme capiamo cosa risolvere con il filo muro e quando deciderlo, progettiamo le chiusure su misura e ti aiutiamo a coordinare impresa e impiantisti. Il filo muro resta al servizio del tuo progetto, non il contrario.</p>
-        <a class="btn" href="./contatti/" data-go="Contatti, con «Progettista» già selezionato">Porta il tuo progetto</a>
+        <a class="btn" href="./contatti/?chi=progettista">Porta il tuo progetto</a>
       </div>
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 4h13v10h-13z"/><path d="M2.5 7.300h13M2.500 10.700h13M7 4v3.300M11.500 7.300v3.400M7 10.700V14"/></svg>Se costruisci</h3>
         <p>Ci mandi la richiesta e le informazioni sul cantiere. Facciamo la diagnosi, ti diciamo cosa serve e quando, e ti aiutiamo a realizzare quello che il progetto prevede e il committente si aspetta. Quando serve, un tecnico risponde: il cantiere non si ferma ad aspettare.</p>
-        <a class="btn" href="./contatti/" data-go="Contatti, con «Impresa / posatore» già selezionato">Porta il tuo cantiere</a>
+        <a class="btn" href="./contatti/?chi=impresa">Porta il tuo cantiere</a>
       </div>
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="3.500" r="1.500"/><circle cx="3.500" cy="14" r="1.500"/><circle cx="14.500" cy="14" r="1.500"/><path d="M9 5v4M9 9l-4.400 3.900M9 9l4.400 3.900"/></svg>Se coordini cantieri complessi</h3>
         <p>Impianti, spazi residui e passaggi con un solo interlocutore, dal progetto alla chiusura lavori. Leggiamo con te il cronoprogramma e teniamo allineati progettista, impresa e impiantisti: meno fornitori da coordinare, meno passaggi in cui sbagliare.</p>
-        <a class="btn" href="./contatti/" data-go="Contatti, con «General contractor / studio tecnico» già selezionato">Parliamo del tuo cantiere</a>
+        <a class="btn" href="./contatti/?chi=general-contractor">Parliamo del tuo cantiere</a>
       </div>
     </div>
   </div>
@@ -908,11 +984,11 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       <nav aria-label="Esplora">
         <h3>Esplora</h3>
         <ul>
-          <li><a href="./cosa-risolvi/" data-go="Cosa risolvi">Cosa risolvi</a></li>
-          <li><a href="./a-filo-lab/" data-go="Metodo, indirizzo /a-filo-lab/">Metodo</a></li>
-          <li><a href="./casi-studio/" data-go="Casi studio">Casi studio</a></li>
-          <li><a href="./blog/" data-go="Blog">Blog</a> <span class="ft-tag">A breve</span></li>
-          <li><a href="./faq/" data-go="FAQ">FAQ</a></li>
+          <li><a href="./cosa-risolvi/">Cosa risolvi</a></li>
+          <li><a href="./a-filo-lab/">Metodo</a></li>
+          <li><a href="./casi-studio/" data-go="Casi studio (in arrivo nella Fase B)">Casi studio</a></li>
+          <li><a href="./blog/" data-go="Blog (in arrivo nella Fase B)">Blog</a> <span class="ft-tag">A breve</span></li>
+          <li><a href="./faq/" data-go="FAQ (in arrivo nella Fase B)">FAQ</a></li>
           <li><a href="https://ambientecontinuo.com" target="_blank" rel="noopener">AMBiENTECONTiNUO</a></li>
         </ul>
       </nav>
@@ -920,11 +996,11 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <h3>Le marche</h3>
         <ul>
           <li><a href="https://permaline.it" target="_blank" rel="noopener">PERMALINE®</a></li>
-          <li><a href="./kamafilo/" data-go="Kamafilo">KAMAFILO®</a></li>
-          <li><a href="./cosa-risolvi/#gigabotola" data-go="Cosa risolvi (GIGAbotola)">GIGAbotola®</a></li>
-          <li><a href="./cosa-risolvi/#antecha" data-go="Cosa risolvi (ANTECHA)">ANTECHA®</a></li>
-          <li><a href="./cosa-risolvi/#eca" data-go="Cosa risolvi (ECA)">ECA®</a></li>
-          <li><a href="./cosa-risolvi/#noa" data-go="Cosa risolvi (NOA)">NOA</a></li>
+          <li><a href="./kamafilo/">KAMAFILO®</a></li>
+          <li><a href="./cosa-risolvi/#gigabotola">GIGAbotola®</a></li>
+          <li><a href="./cosa-risolvi/#antecha">ANTECHA®</a></li>
+          <li><a href="./cosa-risolvi/#eca">ECA®</a></li>
+          <li><a href="./cosa-risolvi/#noa">NOA</a></li>
         </ul>
       </div>
       <div>
@@ -965,6 +1041,14 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
     toast.textContent='Prototipo: questo link porta a '+a.getAttribute('data-go')+'.';
     toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},2600);
   });
+  // slider mobile Hero (3 foto 4:3)
+  var hs=document.querySelector('[data-hslider]');
+  if(hs){
+    var htr=hs.querySelector('.hero-slider-track'),hdots=[].slice.call(hs.querySelectorAll('.hero-slider-dots button'));
+    var setDot=function(i){hdots.forEach(function(b,j){b.setAttribute('aria-current',j===i?'true':'false')})};
+    hdots.forEach(function(b,i){b.addEventListener('click',function(){htr.scrollTo({left:i*htr.clientWidth,behavior:'smooth'});setDot(i)})});
+    htr.addEventListener('scroll',function(){var i=Math.round(htr.scrollLeft/(htr.clientWidth||1));setDot(Math.max(0,Math.min(hdots.length-1,i)))},{passive:true});
+  }
   // caroselli con frecce e contatore
   document.querySelectorAll('[data-car]').forEach(function(c){
     var t=c.querySelector('.track'),out=c.querySelector('output'),n=t.children.length;

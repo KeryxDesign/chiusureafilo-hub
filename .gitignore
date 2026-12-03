@@ -1,3 +1,5 @@
 # database e file caricati: fuori da git, si salvano col backup
 dati/
 .DS_Store
+wp-prova/wp-data/
+wp-prova/
