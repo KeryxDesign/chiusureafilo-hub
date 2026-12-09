@@ -553,6 +553,25 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 .ft-ext{min-height:44px;display:inline-flex;align-items:center;padding:8px 0}
 .ft-b li{padding:0}
 .ft-b a,.ft-leg a,.ft-ct a{display:inline-flex;align-items:center;min-height:44px;padding:4px 0}
+
+/* === Visual Semantics: Red for Negative Examples / Errors vs Green for Approved Solution === */
+.err{border:1px solid rgba(179,54,43,.34);border-top:3px solid var(--alert);border-radius:2px;background:rgba(179,54,43,.035)}
+.err .tag{z-index:2;background:var(--alert);color:#FAFAF7;font-weight:700}
+.err .cap{border-left:2px solid var(--alert);color:#6E2019;font-weight:500}
+.pair>div{border-top:2px solid var(--alert);padding-top:16px}
+.pair .ic{stroke:var(--alert)}
+.cmp-head .senza{color:var(--alert)}
+.cmp-row .senza{
+  color:var(--charcoal);
+  border-left:3px solid var(--alert);
+  padding:16px 18px 16px 44px;
+  background:rgba(179,54,43,.055) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%23B3362B' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 4.5l9 9M13.5 4.5l-9 9'/%3E%3C/svg%3E") no-repeat 14px 19px/17px 17px;
+  border-radius:0 2px 2px 0;
+}
+.cmp-row .senza::before{color:var(--alert)!important}
+@media(min-width:760px){
+  .cmp-row .senza{margin-block:-16px}
+}
 </style>
 </head>
 <body>
