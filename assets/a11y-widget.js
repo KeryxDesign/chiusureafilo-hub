@@ -142,8 +142,59 @@
     nav.className = 'ab-switch';
     nav.setAttribute('aria-label', 'Confronta versione sito');
     nav.innerHTML =
-      '<a href="' + urlA + '"' + (!isIntegrale ? ' aria-current="page"' : '') + '>A · Sintetica</a>' +
-      '<a href="' + urlB + '"' + (isIntegrale ? ' aria-current="page"' : '') + '>B · Integrale</a>';
+      '<a href="' + urlA + '" data-ab-link="A"' + (!isIntegrale ? ' aria-current="page"' : '') + '>A · Sintetica</a>' +
+      '<a href="' + urlB + '" data-ab-link="B"' + (isIntegrale ? ' aria-current="page"' : '') + '>B · Integrale</a>';
     document.body.appendChild(nav);
+
+    var SCROLL_KEY = 'caf_ab_scroll_v1';
+
+    // Save current section index + offset inside section before switching
+    nav.addEventListener('click', function(e){
+      var a = e.target.closest('a[data-ab-link]');
+      if (!a || a.getAttribute('aria-current') === 'page') return;
+      try {
+        var secs = Array.prototype.slice.call(document.querySelectorAll('main section, footer.ft'));
+        var y = window.scrollY || 0;
+        var bestIdx = 0, bestOff = 0;
+        for (var i = 0; i < secs.length; i++) {
+          var rect = secs[i].getBoundingClientRect();
+          var topAbs = rect.top + y;
+          if (topAbs <= y + 90) {
+            bestIdx = i;
+            bestOff = Math.max(0, y - topAbs);
+          } else {
+            break;
+          }
+        }
+        var h = secs[bestIdx] ? Math.max(1, secs[bestIdx].offsetHeight) : 1;
+        sessionStorage.setItem(SCROLL_KEY, JSON.stringify({
+          idx: bestIdx,
+          ratio: Math.min(0.95, bestOff / h),
+          ts: Date.now()
+        }));
+      } catch (err) {}
+    });
+
+    // Restore exact section immediately after switch
+    try {
+      var raw = sessionStorage.getItem(SCROLL_KEY);
+      if (raw) {
+        sessionStorage.removeItem(SCROLL_KEY);
+        var st = JSON.parse(raw);
+        if (st && (Date.now() - st.ts) < 15000) {
+          var restore = function() {
+            var secs = document.querySelectorAll('main section, footer.ft');
+            var el = secs[st.idx];
+            if (el) {
+              var targetY = el.getBoundingClientRect().top + (window.scrollY || 0) + Math.round(el.offsetHeight * (st.ratio || 0));
+              window.scrollTo({ top: Math.max(0, targetY), behavior: 'instant' });
+            }
+          };
+          restore();
+          requestAnimationFrame(restore);
+          window.addEventListener('load', restore, { once: true });
+        }
+      }
+    } catch (err) {}
   }
 })();
