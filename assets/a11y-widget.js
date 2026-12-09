@@ -116,4 +116,34 @@
   });
 
   apply();
+
+  // Preview-only Version A / B quick switcher (bottom-right)
+  var host = location.hostname || '';
+  if (host.indexOf('github.io') >= 0 || host === '127.0.0.1' || host === 'localhost') {
+    var path = location.pathname || '/';
+    var isIntegrale = path.indexOf('/v-integrale/') >= 0;
+    var basePrefix = path.indexOf('/chiusureafilo-hub/') >= 0 ? '/chiusureafilo-hub/' : '/';
+    var rel = path.replace(basePrefix, '').replace(/^v-integrale\//, '');
+    // Pages that have both versions: Home ('', 'index.html'), cosa-risolvi/, contatti/
+    var hasMirror = (rel === '' || rel === 'index.html' || rel.indexOf('cosa-risolvi') === 0 || rel.indexOf('contatti') === 0);
+    var urlA = basePrefix + (hasMirror ? rel : '');
+    var urlB = basePrefix + 'v-integrale/' + (hasMirror ? rel : '');
+
+    var abStyle = document.createElement('style');
+    abStyle.textContent =
+      '.ab-switch{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:90;display:inline-flex;align-items:center;gap:4px;padding:4px;background:#373A36;border:2px solid #FAFAF7;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.24);font-family:var(--font,system-ui,sans-serif)}' +
+      '.ab-switch a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 12px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.01em;text-decoration:none;color:rgba(250,250,247,.82);transition:background .18s,color .18s;white-space:nowrap}' +
+      '.ab-switch a:hover{color:#FAFAF7}' +
+      '.ab-switch a[aria-current="page"]{background:#2F6B4A;color:#FAFAF7}' +
+      '.ab-switch a:focus-visible{outline:2px solid #79B893;outline-offset:2px}';
+    document.head.appendChild(abStyle);
+
+    var nav = document.createElement('nav');
+    nav.className = 'ab-switch';
+    nav.setAttribute('aria-label', 'Confronta versione sito');
+    nav.innerHTML =
+      '<a href="' + urlA + '"' + (!isIntegrale ? ' aria-current="page"' : '') + '>A · Sintetica</a>' +
+      '<a href="' + urlB + '"' + (isIntegrale ? ' aria-current="page"' : '') + '>B · Integrale</a>';
+    document.body.appendChild(nav);
+  }
 })();
