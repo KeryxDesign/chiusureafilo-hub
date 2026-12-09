@@ -563,6 +563,65 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
   .sec-head{margin-bottom:24px}
   .hcard,.err,.res,.q,.card{padding:20px}
 }
+
+/* === Versione A Mobile Compact: Horizontal Swipe Carousels (< 760px) === */
+@media(max-width:759px){
+  .errs,.cards-3,.cards-4,.tri,.cat,.who,.res,.pair{
+    display:grid!important;
+    grid-template-columns:none!important;
+    grid-auto-flow:column!important;
+    grid-auto-columns:84%!important;
+    gap:14px!important;
+    overflow-x:auto!important;
+    overflow-y:visible!important;
+    scroll-snap-type:x mandatory!important;
+    -webkit-overflow-scrolling:touch;
+    padding-bottom:14px!important;
+    margin-inline:-20px!important;
+    padding-inline:20px!important;
+    scroll-padding-inline:20px!important;
+    scrollbar-width:thin;
+    scrollbar-color:var(--accent) transparent;
+  }
+  .errs>*,.cards-3>*,.cards-4>*,.tri>*,.cat>*,.who>*,.res>*,.pair>*{
+    scroll-snap-align:start!important;
+    margin:0!important;
+  }
+  .cmp{
+    display:grid!important;
+    grid-template-columns:none!important;
+    grid-auto-flow:column!important;
+    grid-auto-columns:86%!important;
+    gap:14px!important;
+    overflow-x:auto!important;
+    scroll-snap-type:x mandatory!important;
+    -webkit-overflow-scrolling:touch;
+    padding-bottom:14px!important;
+    margin-inline:-20px!important;
+    padding-inline:20px!important;
+    scroll-padding-inline:20px!important;
+  }
+  .cmp-head{display:none!important}
+  .cmp-row{
+    scroll-snap-align:start!important;
+    display:grid!important;
+    gap:12px!important;
+    padding:18px!important;
+    background:var(--paper)!important;
+    border:1px solid var(--mist)!important;
+    border-top:2px solid var(--accent)!important;
+    border-radius:2px!important;
+  }
+  .tri{scrollbar-color:var(--accent-light) transparent}
+  .tri>*{background:rgba(250,250,247,.04);border:1px solid var(--on-dark-line);border-radius:2px;padding:16px}
+  .tri figure,.cat .frame,.res figure,.errs figure{aspect-ratio:16/10;overflow:hidden}
+  .tri figure img,.cat .frame img,.res figure img,.errs figure img{width:100%;height:100%;object-fit:cover}
+  .cat>li,.cat>article,.cat>div{background:var(--paper);border:1px solid var(--mist);border-top:2px solid var(--accent);border-radius:2px;padding:16px}
+  .who>*{background:var(--paper);border:1px solid var(--mist);border-top:2px solid var(--accent);border-radius:2px;padding:18px}
+  .swipe-hint{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.03em;margin-bottom:10px}
+  .dark .swipe-hint{color:var(--accent-light)}
+}
+@media(min-width:760px){.swipe-hint{display:none}}
 </style>
 </head>
 <body>
@@ -665,7 +724,8 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       </div>
     </div>
     <div class="full">
-      <div class="errs">
+      <p class="swipe-hint" aria-hidden="true">Scorri per vedere tutto →</p>
+<div class="errs">
         <figure class="err"><img src="./img/f-2.jpg" alt="Crepe sull'angolo di una chiusura filo muro." loading="lazy"><span class="tag">✕ DA EVITARE</span></figure>
         <figure class="err"><img src="./img/f-3.jpg" alt="Fuga scura a vista lungo il bordo di una chiusura." loading="lazy"><span class="tag">✕ DA EVITARE</span></figure>
         <figure class="err"><img src="./img/f-4.jpg" alt="Botola a soffitto con il bordo che si apre." loading="lazy"><span class="tag">✕ DA EVITARE</span></figure>
@@ -682,7 +742,8 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       <h2>Perché succede</h2>
       <p class="lead">Una posa a regola d'arte è la condizione di partenza di ogni lavoro ben fatto, e la diamo per scontata. Detto questo, le cause sono <b>quasi sempre tre</b>.</p>
     </div>
-    <div class="cards-3">
+    <p class="swipe-hint" aria-hidden="true">Scorri per vedere tutto →</p>
+<div class="cards-3">
       <div class="hcard">
         <div class="hcard-top"><span class="hcard-num">01</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.200V9l2.600 1.700"/></svg></div>
         <h3>Il momento sbagliato.</h3>
@@ -713,7 +774,8 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       <h2>Non basta una buona chiusura</h2>
       <p class="lead">Il filo muro è una tecnologia costruttiva: conta come è progettata la chiusura, <b>al millimetro</b>. <em>Ma da sola non basta.</em> Il filo muro funziona quando quattro cose stanno insieme:</p>
     </div>
-    <div class="cards-4">
+    <p class="swipe-hint" aria-hidden="true">Scorri per vedere tutto →</p>
+<div class="cards-4">
       <div class="hcard">
         <div class="hcard-top"><span class="hcard-num">01</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500v13M5 5h6M7.500 9h7M5 13h4.500"/></svg></div>
         <p><b>Il momento giusto</b>, deciso con il progetto e con il cronoprogramma del cantiere;</p>
@@ -744,7 +806,8 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       <h2>Quello che trovi solo qui</h2>
       <p class="lead">Non serve dirlo: si vede nel dettaglio.</p>
     </div>
-    <div class="tri">
+    <p class="swipe-hint" aria-hidden="true">Scorri per vedere tutto →</p>
+<div class="tri">
       <div>
         <figure><img src="./img/f-5.jpg" alt="Il sistema in posa: una mano avvita il telaio a soffitto." loading="lazy"></figure>
         <div class="txt">
@@ -787,7 +850,8 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       </div>
     </div>
 
-    <div class="full cmp">
+    <p class="swipe-hint" aria-hidden="true">Scorri per vedere tutto →</p>
+<div class="full cmp">
       <div class="cmp-head"><span></span><span class="senza">Senza il Metodo A FiLO</span><span class="con">Con il Metodo A FiLO</span></div>
       <div class="cmp-row">
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.500l7 12.500H2z"/><path d="M9 7.500V11M9 13v.1"/></svg>Rischio</h3>
@@ -917,7 +981,8 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       </div>
     </div>
     <div class="full">
-      <div class="cat">
+      <p class="swipe-hint" aria-hidden="true">Scorri per vedere tutto →</p>
+<div class="cat">
         <div>
           <figure><div class="frame"><img src="./img/f-16.jpg" alt="Botola filo muro a soffitto accanto a un taglio di luce." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
           <div class="txt"><h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 4h13v10h-13z"/><path d="M5 7h8M5 9h8M5 11h8"/></svg>Impianti.</h3><p>Non esiste «l'impianto»: ci sono VMC e canalizzati a soffitto, boiler in parete, collettori, centralini e valvole. Ognuno ha la sua chiusura: botola, anta tecnica o sportello. <b>Nessuna vale per tutti.</b></p></div>
@@ -948,7 +1013,8 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       </div>
     </div>
     <div class="full pq"><p>Scegliere la chiusura non è una questione di budget: <mark><b>è una questione di quanto ti costa sbagliare.</b></mark></p></div>
-    <div class="who">
+    <p class="swipe-hint" aria-hidden="true">Scorri per vedere tutto →</p>
+<div class="who">
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 2.5h13v13h-13z"/><path d="M2.5 8h6M11.500 2.500v6M8.500 15.500v-4"/></svg>Se progetti</h3>
         <p>Porti pianta e cantiere. Progettiamo insieme le chiusure su misura e coordiniamo impresa e impiantisti. <b>Il filo muro resta al servizio del tuo progetto</b>, non il contrario.</p>
@@ -974,7 +1040,8 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
     <div class="sec-head">
       <h2>Risorse sul filo muro</h2>
     </div>
-    <div class="res">
+    <p class="swipe-hint" aria-hidden="true">Scorri per vedere tutto →</p>
+<div class="res">
       <div class="res-card">
         <button type="button" class="rm rm-yt" data-yt="DKvUfMU_jYI" aria-label="Riproduci video: Il filo muro non è solo per le porte"><img src="./img/youtube-thumb.jpg" alt="Anteprima video: Il filo muro non è solo per le porte" width="480" height="360" loading="lazy"><span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M7.500 6.800l4 2.200-4 2.200z"/></svg>Il filo muro non è solo per le porte</h3>
