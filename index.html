@@ -709,6 +709,16 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
 .q footer img{width:46px!important;height:46px!important;border-radius:999px;object-fit:cover;border:2px solid var(--accent);padding:1px;background:var(--paper)}
 .q:hover,.qcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(55,58,54,.11)}
 
+
+/* === Fix .final-cta .who white cards inside .dark (padding + dark text + warm mark) === */
+.final-cta .who>div{padding:32px 28px 34px!important}
+.final-cta .who p,.final-cta .who p b,.final-cta .who h3{color:var(--charcoal)!important}
+.final-cta .who mark{
+  background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94%,transparent 94%) no-repeat left/100% 100%!important;
+  color:var(--charcoal)!important;
+  border-bottom:0!important;
+  padding:0 4px!important;
+}
 </style>
 </head>
 <body>
