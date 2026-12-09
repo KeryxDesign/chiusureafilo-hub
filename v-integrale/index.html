@@ -533,6 +533,26 @@ dialog.lb[open]::backdrop{animation:lbFade .25s ease}
 dialog.lb.closing{animation:lbOut .25s ease forwards}
 dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.who>div:hover,.res>a:hover,.car-ctl button:active{transform:none}.zoom:hover img,.tri figure:hover img,.cat figure:hover img,.err:hover img,.hero-photo:hover img{transform:none}}
+
+/* === Mobile Typography, Tap Targets >= 44px & WCAG AA (2026-12-09) === */
+.skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:var(--charcoal);color:var(--paper);padding:12px 18px;font-size:15px;font-weight:600;text-decoration:none}
+.skip-link:focus{left:12px;top:12px;outline:2px solid var(--accent-light);outline-offset:2px}
+.brand{min-height:44px;align-items:center}
+.brand span{font-size:13px}
+.menu-btn{min-height:44px;min-width:44px;font-size:14px}
+.tlink,.dark-link,.go{min-height:44px;display:inline-flex;align-items:center;border-bottom:0;text-decoration:underline;text-underline-offset:5px}
+.eyebrow{font-size:14px}
+.cap,.proto,.facts,.car-ctl output,.ft-brand span,.ft-ct small,.ft-c,.legal{font-size:14px}
+.kpi-lbl,.err .tag,.hcard-num,.res .soon,.ft h3{font-size:13px}
+.ft-tag{font-size:12px}
+.q footer{font-size:14.5px}
+.hero-slider-dots{gap:4px}
+.hero-slider-dots button{position:relative;width:44px;height:44px;background:transparent!important;border:0;padding:0;display:inline-flex;align-items:center;justify-content:center}
+.hero-slider-dots button::after{content:"";width:10px;height:10px;border-radius:999px;background:rgba(55,58,54,.28);transition:width .25s,background .25s}
+.hero-slider-dots button[aria-current="true"]::after{width:24px;background:var(--accent)}
+.ft-ext{min-height:44px;display:inline-flex;align-items:center;padding:8px 0}
+.ft-b li{padding:0}
+.ft-b a,.ft-leg a,.ft-ct a{display:inline-flex;align-items:center;min-height:44px;padding:4px 0}
 </style>
 </head>
 <body>
@@ -727,7 +747,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <figure><img style="object-position:50% 0" src="../img/f-6.jpg" alt="Dettaglio del telaio in alluminio con il meccanismo di chiusura." loading="lazy"></figure>
         <div class="txt">
           <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2l5.500 2v4.500c0 3.500-2.300 6-5.500 7.500-3.200-1.500-5.500-4-5.500-7.500V4z"/><path d="M6.500 8.800l1.800 1.800 3.200-3.400"/></svg>Tecnologia nostra, dentro ogni chiusura.</h3>
-          <p><b>Sei brevetti depositati</b> e una regola che vale per ogni pezzo che progettiamo: <b>il risultato lo decide il pezzo, non l’aggiustamento in cantiere</b>. Telai, ante e meccanismi nascono da quello che abbiamo visto posando: il lavoro che prima faceva il posatore <em>l’abbiamo spostato dentro il pezzo</em>.</p>
+          <p><b>Sei brevetti depositati</b> e una regola che vale per ogni pezzo che progettiamo: <mark><b>il risultato lo decide il pezzo, non l’aggiustamento in cantiere</b></mark>. Telai, ante e meccanismi nascono da quello che abbiamo visto posando: il lavoro che prima faceva il posatore <em>l’abbiamo spostato dentro il pezzo</em>.</p>
         </div>
       </div>
       <div>
@@ -802,7 +822,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       <figure><div class="frame"><img src="../img/f-9-1.jpg" alt="Foto storica: un posatore avvita una parete curva in cartongesso con aperture vetrate." loading="lazy" style="aspect-ratio:4/5;object-fit:cover"></div><figcaption class="cap">Foto storica</figcaption></figure>
       <div class="story-body">
         <p class="lead">Gheorghe Cazan e la sua squadra hanno lavorato <b>25 anni</b> nel cantiere a secco, in negozi, uffici e appartamenti di alto livello. Il filo muro lo hanno posato, ne hanno vissuto i limiti e <b>hanno deciso di riprogettarlo</b>.</p>
-        <p>Oggi COMPASSiN® la guidano Gheorghe ed Ecaterina Cazan, architetto: <em>il cantiere e il progetto allo stesso tavolo</em>. Da questo incontro nasce il metodo, perché la chiusura giusta risolve molto, ma non tutto: serve anche decidere quando e come entra in cantiere.</p>
+        <p>Oggi COMPASSiN® la guidano Gheorghe ed Ecaterina Cazan, architetto: <mark><b><em>il cantiere e il progetto allo stesso tavolo</em></b></mark>. Da questo incontro nasce il metodo, perché la chiusura giusta risolve molto, ma non tutto: serve anche decidere quando e come entra in cantiere.</p>
         <p><mark>Per te significa parlare con qualcuno che conosce sia il tuo disegno sia il tuo cantiere.</mark></p>
         <p><a class="dark-link" href="https://www.compassin.it/chi-siamo/" target="_blank" rel="noopener">Chi siamo e dove produciamo</a></p>
       </div>
@@ -883,7 +903,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <h2>Non esiste la chiusura universale</h2>
       </div></div>
       <div class="main">
-        <p class="lead">Botola, sportello, porta: le parole sono sempre le stesse, le situazioni no. Un impianto da raggiungere per la manutenzione, un accesso da usare ogni giorno, uno spazio di risulta da trasformare in funzione: ognuna chiede la sua chiusura. Con una parola generica si arriva quasi sempre a una scelta generica.</p>
+        <p class="lead">Botola, sportello, porta: le parole sono sempre le stesse, le situazioni no. Un impianto da raggiungere per la manutenzione, un accesso da usare ogni giorno, uno spazio di risulta da trasformare in funzione: ognuna chiede la sua chiusura. <b>Con una parola generica si arriva quasi sempre a una scelta generica.</b></p>
         <p>Per togliere questa ambiguità <mark>abbiamo dato un ordine al filo muro: la <b>Grammatica del filo muro</b>.</mark> Nomi, funzioni e categorie chiare, per capire cosa il filo muro può risolvere in ogni progetto e in ogni cantiere, e decidere con consapevolezza <em>invece che per approssimazione</em>.</p>
       </div>
     </div>
@@ -918,21 +938,21 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <p class="lead">Non devi sapere già quale chiusura serve, e parli direttamente con chi progetta e produce. Prepara quello che hai, pianta, foto del cantiere, cronoprogramma, idee, e scegli da dove parti: un esperto del cantiere ti ricontatta per il primo confronto tecnico.</p>
       </div>
     </div>
-    <div class="full pq"><p>Scegliere la chiusura non è una questione di budget: è una questione di quanto ti costa sbagliare.</p></div>
+    <div class="full pq"><p>Scegliere la chiusura non è una questione di budget: <mark><b>è una questione di quanto ti costa sbagliare.</b></mark></p></div>
     <div class="who">
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 2.5h13v13h-13z"/><path d="M2.5 8h6M11.500 2.500v6M8.500 15.500v-4"/></svg>Se progetti</h3>
-        <p>Porti la pianta, le tue idee e la situazione del cantiere. Insieme capiamo cosa risolvere con il filo muro e quando deciderlo, progettiamo le chiusure su misura e ti aiutiamo a coordinare impresa e impiantisti. Il filo muro resta al servizio del tuo progetto, non il contrario.</p>
+        <p>Porti la pianta, le tue idee e la situazione del cantiere. Insieme capiamo cosa risolvere con il filo muro e quando deciderlo, progettiamo le chiusure su misura e ti aiutiamo a coordinare impresa e impiantisti. <b>Il filo muro resta al servizio del tuo progetto</b>, non il contrario.</p>
         <a class="btn" href="./contatti/?chi=progettista">Porta il tuo progetto</a>
       </div>
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 4h13v10h-13z"/><path d="M2.5 7.300h13M2.500 10.700h13M7 4v3.300M11.500 7.300v3.400M7 10.700V14"/></svg>Se costruisci</h3>
-        <p>Ci mandi la richiesta e le informazioni sul cantiere. Facciamo la diagnosi, ti diciamo cosa serve e quando, e ti aiutiamo a realizzare quello che il progetto prevede e il committente si aspetta. Quando serve, un tecnico risponde: il cantiere non si ferma ad aspettare.</p>
+        <p>Ci mandi la richiesta e le informazioni sul cantiere. Facciamo la diagnosi, ti diciamo cosa serve e quando, e ti aiutiamo a realizzare quello che il progetto prevede e il committente si aspetta. Quando serve, un tecnico risponde: <b>il cantiere non si ferma ad aspettare.</b></p>
         <a class="btn" href="./contatti/?chi=impresa">Porta il tuo cantiere</a>
       </div>
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="3.500" r="1.500"/><circle cx="3.500" cy="14" r="1.500"/><circle cx="14.500" cy="14" r="1.500"/><path d="M9 5v4M9 9l-4.400 3.900M9 9l4.400 3.900"/></svg>Se coordini cantieri complessi</h3>
-        <p>Impianti, spazi residui e passaggi con un solo interlocutore, dal progetto alla chiusura lavori. Leggiamo con te il cronoprogramma e teniamo allineati progettista, impresa e impiantisti: meno fornitori da coordinare, meno passaggi in cui sbagliare.</p>
+        <p>Impianti, spazi residui e passaggi con un solo interlocutore, dal progetto alla chiusura lavori. Leggiamo con te il cronoprogramma e teniamo allineati progettista, impresa e impiantisti: <b>meno fornitori da coordinare, meno passaggi in cui sbagliare.</b></p>
         <a class="btn" href="./contatti/?chi=general-contractor">Parliamo del tuo cantiere</a>
       </div>
     </div>
@@ -955,7 +975,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
       <a href="https://ambientecontinuo.com" target="_blank" rel="noopener">
         <span class="rm rm-mag"><img src="../img/ambi16-cover.jpg" alt="La copertina di AMBiENTECONTiNUO 16." width="800" height="1161" loading="lazy"></span>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 4.500C7.500 3.400 5.200 3 2.500 3v10.500c2.700 0 5 .4 6.500 1.500 1.500-1.100 3.800-1.500 6.500-1.500V3c-2.700 0-5 .4-6.500 1.500z"/><path d="M9 4.500V15"/></svg>AMBiENTECONTiNUO</h3>
-        <p>Il magazine sulla tecnica e sull'estetica delle chiusure a filo. Metodo, cantieri reali e strumenti per chi progetta, costruisce e integra il filo muro: non per parlare di noi, per parlare di come si lavora bene.</p>
+        <p>Il magazine sulla tecnica e sull'estetica delle chiusure a filo. Metodo, cantieri reali e strumenti per chi progetta, costruisce e integra il filo muro: <b>non per parlare di noi, per parlare di come si lavora bene.</b></p>
         <span class="go">Scopri AMBiENTECONTiNUO</span>
       </a>
       <div class="off">
