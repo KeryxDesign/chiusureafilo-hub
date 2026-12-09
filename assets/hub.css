@@ -289,3 +289,7 @@ body::before{background:var(--accent)}
   .top .nav a[aria-current="page"]{color:#FFFFFF;font-weight:700}
   .top .nav li:last-child a{color:#FFE59E;font-weight:700}
 }
+
+/* === Richer DRD Editorial Highlighter (<mark>) === */
+mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94%,transparent 94%) no-repeat left/100% 100%!important;padding:0 4px!important;border-radius:2px!important}
+.dark mark{background:rgba(121,184,147,.26)!important;border-bottom:2px solid var(--accent-light)!important;color:#FFFFFF!important;padding:1px 5px!important}

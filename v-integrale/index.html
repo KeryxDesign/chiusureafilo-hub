@@ -598,6 +598,10 @@ body::before{background:var(--accent)}
   .top .nav a[aria-current="page"]{color:#FFFFFF;font-weight:700}
   .top .nav li:last-child a{color:#FFE59E;font-weight:700}
 }
+
+/* === Richer DRD Editorial Highlighter (<mark>) === */
+mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94%,transparent 94%) no-repeat left/100% 100%!important;padding:0 4px!important;border-radius:2px!important}
+.dark mark{background:rgba(121,184,147,.26)!important;border-bottom:2px solid var(--accent-light)!important;color:#FFFFFF!important;padding:1px 5px!important}
 </style>
 </head>
 <body>
@@ -630,7 +634,7 @@ body::before{background:var(--accent)}
       <h1>Chiusure A FiLO<sup>®</sup> progettate da esperti del cantiere a secco</h1>
       <div class="hero-copy">
         <p class="lead">Botole d'ispezione, sportelli e ante per gli impianti, chiusure per gli spazi residui, porte filo muro per il cartongesso. COMPASSiN® le progetta e le produce su misura, perché prima le ha posate per <b>25 anni</b>. Per interni ad alta finitura, dove il dettaglio non si negozia.</p>
-        <p class="muted">Il filo muro non è un pezzo da catalogo: è un <b>processo costruttivo</b>. Prima di produrre leggiamo progetto e cantiere. Così il filo muro risolve quello che serve senza complicare il lavoro, e alla fine <b><em>resta solo una linea di matita</em></b>.</p>
+        <p class="muted">Il filo muro non è un pezzo da catalogo: è un <b>processo costruttivo</b>. Prima di produrre leggiamo progetto e cantiere. Così il filo muro risolve quello che serve senza complicare il lavoro, e alla fine <mark><b><em>resta solo una linea di matita</em></b></mark>.</p>
         <div class="hero-cta">
           <a class="btn" href="./contatti/">Parla con un esperto del cantiere</a>
           <a class="tlink" href="./cosa-risolvi/">Scopri cosa puoi risolvere</a>
@@ -691,11 +695,11 @@ body::before{background:var(--accent)}
         <div class="pair">
           <div>
             <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 12.5a6 6 0 0112 0"/><path d="M1.5 12.5h15v2h-15z"/><path d="M9 6.5V4"/></svg>In cantiere</h3>
-            <p>Si corre, <b>si lavora due volte</b>, si cercano stratagemmi. Si perdono tempo e ogni vantaggio che il filo muro dovrebbe dare, e nascono discussioni. Il filo muro diventa un problema da gestire, <em>non un aiuto</em>.</p>
+            <p>Si corre, <mark><b>si lavora due volte</b></mark>, si cercano stratagemmi. Si perdono tempo e ogni vantaggio che il filo muro dovrebbe dare, e nascono discussioni. Il filo muro diventa un problema da gestire, <em>non un aiuto</em>.</p>
           </div>
           <div>
             <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M1.5 9s2.800-5 7.500-5 7.500 5 7.500 5-2.800 5-7.500 5-7.500-5-7.500-5z"/><circle cx="9" cy="9" r="2.200"/></svg>A lavori finiti</h3>
-            <p>Emergono limiti estetici e funzionali, subito o con il tempo: <b>crepe, linee sfalsate, chiusure che non si aprono come dovrebbero</b>. Il filo muro diventa il punto su cui si ferma lo sguardo, e che può aprire contestazioni e rifacimenti.</p>
+            <p>Emergono limiti estetici e funzionali, subito o con il tempo: <mark><b>crepe, linee sfalsate, chiusure che non si aprono come dovrebbero</b></mark>. Il filo muro diventa il punto su cui si ferma lo sguardo, e che può aprire contestazioni e rifacimenti.</p>
           </div>
         </div>
       </div>
@@ -722,12 +726,12 @@ body::before{background:var(--accent)}
       <div class="hcard">
         <div class="hcard-top"><span class="hcard-num">01</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.200V9l2.600 1.700"/></svg></div>
         <h3>Il momento sbagliato.</h3>
-        <p>Se il filo muro si decide quando le pareti sono già chiuse, <b>non si progetta più: si adatta</b>. È la causa che porta a sbagliare di più.</p>
+        <p>Se il filo muro si decide quando le pareti sono già chiuse, <mark><b>non si progetta più: si adatta</b></mark>. È la causa che porta a sbagliare di più.</p>
       </div>
       <div class="hcard">
         <div class="hcard-top"><span class="hcard-num">02</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500h8v8h-8z"/><circle cx="12" cy="12" r="3.500"/></svg></div>
         <h3>La chiusura sbagliata per quella situazione.</h3>
-        <p>Se la tipologia non corrisponde a quello che c'è da chiudere, <em>per esempio una botola dove serviva un'anta tecnica</em>, si forza tutto il resto.</p>
+        <p>Se la tipologia non corrisponde a quello che c'è da chiudere, <em>per esempio una botola dove serviva un'anta tecnica</em>, <b>si forza tutto il resto</b>.</p>
       </div>
       <div class="hcard">
         <div class="hcard-top"><span class="hcard-num">03</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="3.500" r="1.500"/><path d="M8.300 4.800L4.500 15.500M9.700 4.800l3.800 10.700M5.800 11.500c2 1.400 4.400 1.400 6.400 0"/></svg></div>
@@ -736,7 +740,7 @@ body::before{background:var(--accent)}
       </div>
     </div>
     <div class="sec-foot-band">
-      <p>Succede spesso: <b>i limiti di una chiusura vengono trasmessi come conoscenza tecnica</b>. Si insegna come aggirarli, ci si organizza per gestirli, si accetta che facciano parte del lavoro. A un certo punto <em>nessuno si chiede più perché esistano</em>.</p>
+      <p>Succede spesso: <mark><b>i limiti di una chiusura vengono trasmessi come conoscenza tecnica</b></mark>. Si insegna come aggirarli, ci si organizza per gestirli, si accetta che facciano parte del lavoro. A un certo punto <em>nessuno si chiede più perché esistano</em>.</p>
       <p>Le Chiusure A FiLO® nascono proprio per questo: <mark>con la chiusura giusta, nel momento giusto, quegli accorgimenti non servono.</mark></p>
     </div>
   </div>
@@ -785,7 +789,7 @@ body::before{background:var(--accent)}
         <figure><img src="../img/f-5.jpg" alt="Il sistema in posa: una mano avvita il telaio a soffitto." loading="lazy"></figure>
         <div class="txt">
           <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500H8V8H2.500zM10 2.500h5.500V8H10zM2.500 10H8v5.500H2.500zM10 10h5.500v5.500H10z"/></svg>Progettate da chi le posava.</h3>
-          <p>Ogni Chiusura A FiLO nasce dalla stessa esperienza di cantiere e fa parte dello stesso sistema. Situazioni diverse, soluzioni diverse, ma una logica comune: chi posa sa già cosa aspettarsi, chi progetta sa già cosa può risolvere e che risultato otterrà. <b><em>Conosci una Chiusura A FiLO, e le conosci tutte.</em></b></p>
+          <p>Ogni Chiusura A FiLO nasce dalla stessa esperienza di cantiere e fa parte dello stesso sistema. Situazioni diverse, soluzioni diverse, ma una logica comune: chi posa sa già cosa aspettarsi, chi progetta sa già cosa può risolvere e che risultato otterrà. <mark><b><em>Conosci una Chiusura A FiLO, e le conosci tutte.</em></b></mark></p>
         </div>
       </div>
       <div data-logo-slot="tecnologia">
@@ -832,18 +836,18 @@ body::before{background:var(--accent)}
       </div>
       <div class="cmp-row">
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M10 2L4 10h4.500L8 16l6-8H9.500z"/></svg>Velocità</h3>
-        <p class="senza" data-l="Senza il Metodo A FiLO">Un cantiere fermo ad aspettare la chiusura, o costretto a tornare indietro.</p>
+        <p class="senza" data-l="Senza il Metodo A FiLO"><b>Un cantiere fermo</b> ad aspettare la chiusura, o costretto a tornare indietro.</p>
         <p class="con" data-l="Con il Metodo A FiLO">La chiusura arriva quando serve, né prima né dopo: la produzione segue il cronoprogramma, di norma in <b>5 giorni lavorativi</b> dalla conferma dell'ordine, salvo personalizzazioni particolari. In emergenza, FAST LINE su richiesta.</p>
       </div>
       <div class="cmp-row">
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.500"/><path d="M6 9.200l2.100 2.100L12 7"/></svg>Facilità</h3>
-        <p class="senza" data-l="Senza il Metodo A FiLO">Scegliere da solo, su un catalogo, e assumerti il rischio della scelta.</p>
+        <p class="senza" data-l="Senza il Metodo A FiLO"><b>Scegliere da solo, su un catalogo</b>, e assumerti il rischio della scelta.</p>
         <p class="con" data-l="Con il Metodo A FiLO"><b>Non scegli da solo:</b> leggiamo progetto, cronoprogramma e stato di fatto, progettiamo con te le chiusure su misura e ti seguiamo fino alla posa. Il supporto tecnico risponde in tempo reale e, se serve, Mentory porta un tecnico in cantiere.</p>
       </div>
       <div class="cmp-row">
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9a6 6 0 11-1.800-4.300"/><path d="M15 2.500v3h-3"/></svg>Se qualcosa va storto</h3>
-        <p class="senza" data-l="Senza il Metodo A FiLO">La discussione su chi ha sbagliato.</p>
-        <p class="con" data-l="Con il Metodo A FiLO">Se c'è un errore, <em>nostro o tuo</em>, il supporto valuta come ripristinare il risultato.</p>
+        <p class="senza" data-l="Senza il Metodo A FiLO"><b>La discussione su chi ha sbagliato.</b></p>
+        <p class="con" data-l="Con il Metodo A FiLO">Se c'è un errore, <em>nostro o tuo</em>, <mark><b>il supporto valuta come ripristinare il risultato.</b></mark></p>
       </div>
     </div>
 
@@ -885,7 +889,7 @@ body::before{background:var(--accent)}
 
     <div class="car" data-car>
       <div class="car-head">
-        <div><h3>Lavori finiti</h3><p>Interni reali, a lavori conclusi: del filo muro resta solo una linea.</p></div>
+        <div><h3>Lavori finiti</h3><p>Interni reali, a lavori conclusi: del filo muro <b>resta solo una linea</b>.</p></div>
         <div class="car-ctl"><button type="button" data-prev aria-label="Foto precedente">←</button><output>01 / 06</output><button type="button" data-next aria-label="Foto successiva">→</button></div>
       </div>
       <div class="track" tabindex="0" aria-label="Lavori finiti">
@@ -987,17 +991,17 @@ body::before{background:var(--accent)}
     <div class="who">
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 2.5h13v13h-13z"/><path d="M2.5 8h6M11.500 2.500v6M8.500 15.500v-4"/></svg>Se progetti</h3>
-        <p>Porti la pianta, le tue idee e la situazione del cantiere. Insieme capiamo cosa risolvere con il filo muro e quando deciderlo, progettiamo le chiusure su misura e ti aiutiamo a coordinare impresa e impiantisti. <b>Il filo muro resta al servizio del tuo progetto</b>, non il contrario.</p>
+        <p>Porti la pianta, le tue idee e la situazione del cantiere. Insieme capiamo cosa risolvere con il filo muro e quando deciderlo, progettiamo le chiusure su misura e ti aiutiamo a coordinare impresa e impiantisti. <mark><b>Il filo muro resta al servizio del tuo progetto</b></mark>, non il contrario.</p>
         <a class="btn" href="./contatti/?chi=progettista">Porta il tuo progetto</a>
       </div>
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 4h13v10h-13z"/><path d="M2.5 7.300h13M2.500 10.700h13M7 4v3.300M11.500 7.300v3.400M7 10.700V14"/></svg>Se costruisci</h3>
-        <p>Ci mandi la richiesta e le informazioni sul cantiere. Facciamo la diagnosi, ti diciamo cosa serve e quando, e ti aiutiamo a realizzare quello che il progetto prevede e il committente si aspetta. Quando serve, un tecnico risponde: <b>il cantiere non si ferma ad aspettare.</b></p>
+        <p>Ci mandi la richiesta e le informazioni sul cantiere. Facciamo la diagnosi, ti diciamo cosa serve e quando, e ti aiutiamo a realizzare quello che il progetto prevede e il committente si aspetta. Quando serve, un tecnico risponde: <mark><b>il cantiere non si ferma ad aspettare.</b></mark></p>
         <a class="btn" href="./contatti/?chi=impresa">Porta il tuo cantiere</a>
       </div>
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="3.500" r="1.500"/><circle cx="3.500" cy="14" r="1.500"/><circle cx="14.500" cy="14" r="1.500"/><path d="M9 5v4M9 9l-4.400 3.900M9 9l4.400 3.900"/></svg>Se coordini cantieri complessi</h3>
-        <p>Impianti, spazi residui e passaggi con un solo interlocutore, dal progetto alla chiusura lavori. Leggiamo con te il cronoprogramma e teniamo allineati progettista, impresa e impiantisti: <b>meno fornitori da coordinare, meno passaggi in cui sbagliare.</b></p>
+        <p>Impianti, spazi residui e passaggi con un solo interlocutore, dal progetto alla chiusura lavori. Leggiamo con te il cronoprogramma e teniamo allineati progettista, impresa e impiantisti: <mark><b>meno fornitori da coordinare, meno passaggi in cui sbagliare.</b></mark></p>
         <a class="btn" href="./contatti/?chi=general-contractor">Parliamo del tuo cantiere</a>
       </div>
     </div>
@@ -1026,7 +1030,7 @@ body::before{background:var(--accent)}
       <div class="off">
         <span class="rm rm-blog"><img src="../img/f-8.jpg" alt="Cantiere a secco in costruzione" loading="lazy"><span class="soon">A breve disponibile</span></span>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 15l.8-3.300L12.500 3 15 5.500l-8.700 8.700z"/><path d="M10.800 4.700l2.500 2.500"/></svg>Blog</h3>
-        <p>Articoli tecnici e risposte alle domande che arrivano ogni giorno da progetto e cantiere.</p>
+        <p>Articoli tecnici e <b>risposte alle domande reali</b> che arrivano ogni giorno da progetto e cantiere.</p>
         <span></span>
       </div>
     </div>
