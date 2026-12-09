@@ -11,8 +11,11 @@
 <meta property="og:site_name" content="Chiusure A FiLO® · COMPASSiN®">
 <meta property="og:title" content="Chiusure A FiLO® | Chiusure filo muro su misura · COMPASSiN®">
 <meta property="og:description" content="Chiusure filo muro su misura per impianti, spazi residui e porte, progettate da esperti del cantiere a secco. Parla con chi le progetta e le produce.">
-<meta property="og:image" content="https://keryxdesign.github.io/chiusureafilo-hub/img/f-1.jpg">
+<meta property="og:image" content="https://keryxdesign.github.io/chiusureafilo-hub/img/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://keryxdesign.github.io/chiusureafilo-hub/img/og-home.jpg">
 <link rel="stylesheet" href="./fonts/fonts.css">
 <script type="application/ld+json">
 {
@@ -530,9 +533,40 @@ dialog.lb[open]::backdrop{animation:lbFade .25s ease}
 dialog.lb.closing{animation:lbOut .25s ease forwards}
 dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.who>div:hover,.res>a:hover,.car-ctl button:active{transform:none}.zoom:hover img,.tri figure:hover img,.cat figure:hover img,.err:hover img,.hero-photo:hover img{transform:none}}
+
+/* === Mobile Typography, Tap Targets >= 44px, Compaction & WCAG AA (2026-12-09) === */
+.skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:var(--charcoal);color:var(--paper);padding:12px 18px;font-size:15px;font-weight:600;text-decoration:none}
+.skip-link:focus{left:12px;top:12px;outline:2px solid var(--accent-light);outline-offset:2px}
+.brand{min-height:44px;align-items:center}
+.brand span{font-size:13px}
+.menu-btn{min-height:44px;min-width:44px;font-size:14px}
+.tlink,.dark-link,.go{min-height:44px;display:inline-flex;align-items:center;border-bottom:0;text-decoration:underline;text-underline-offset:5px}
+.eyebrow{font-size:14px}
+.cap,.proto,.facts,.car-ctl output,.ft-brand span,.ft-ct small,.ft-c,.legal{font-size:14px}
+.kpi-lbl,.err .tag,.hcard-num,.res .soon,.ft h3{font-size:13px}
+.ft-tag{font-size:12px}
+.q footer{font-size:14.5px}
+.hero-slider-dots{gap:4px}
+.hero-slider-dots button{position:relative;width:44px;height:44px;background:transparent!important;border:0;padding:0;display:inline-flex;align-items:center;justify-content:center}
+.hero-slider-dots button::after{content:"";width:10px;height:10px;border-radius:999px;background:rgba(55,58,54,.28);transition:width .25s,background .25s}
+.hero-slider-dots button[aria-current="true"]::after{width:24px;background:var(--accent)}
+.ft-ext{min-height:44px;display:inline-flex;align-items:center;padding:8px 0}
+.ft-b li{padding:0}
+.ft-b a,.ft-leg a,.ft-ct a{display:inline-flex;align-items:center;min-height:44px;padding:4px 0}
+@media(max-width:759px){
+  :root{--sp-sec:44px}
+  .hero{padding-block:18px 28px}
+  .hero-grid{gap:16px}
+  .hero-copy{gap:14px}
+  .hero-cta{gap:8px 16px;margin-top:2px}
+  .hero-slider{margin-top:16px}
+  .sec-head{margin-bottom:24px}
+  .hcard,.err,.res,.q,.card{padding:20px}
+}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Vai al contenuto principale</a>
 <script>(function(){try{var d=document.documentElement;if('IntersectionObserver' in window&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){d.classList.add('js-img');setTimeout(function(){if(!window.__imgReady)d.classList.remove('js-img')},3000)}}catch(e){}})();</script>
 <header class="top"><div class="prog" id="prog" aria-hidden="true"></div>
   <div class="wrap">
@@ -560,8 +594,7 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
     <div class="hero-grid">
       <h1>Chiusure A FiLO<sup>®</sup> progettate da esperti del cantiere a secco</h1>
       <div class="hero-copy">
-        <p class="lead">Botole d'ispezione, sportelli e ante per gli impianti, chiusure per gli spazi residui, porte filo muro per il cartongesso. COMPASSiN® le progetta e le produce su misura, perché prima le ha posate per <b>25 anni</b>. Per interni ad alta finitura, dove il dettaglio non si negozia.</p>
-        <p class="muted">Il filo muro non è un pezzo da catalogo: è un <b>processo costruttivo</b>. Prima di produrre leggiamo progetto e cantiere. Così il filo muro risolve quello che serve senza complicare il lavoro, e alla fine <b><em>resta solo una linea di matita</em></b>.</p>
+        <p class="lead">Botole d'ispezione, sportelli, ante impianti, chiusure per spazi residui e porte filo muro su misura. COMPASSiN® le progetta e produce dopo <b>25 anni di posa</b>: il filo muro è un processo costruttivo, e alla fine <b><em>resta solo una linea di matita</em></b>.</p>
         <div class="hero-cta">
           <a class="btn" href="./contatti/">Parla con un esperto del cantiere</a>
           <a class="tlink" href="./cosa-risolvi/">Scopri cosa puoi risolvere</a>
@@ -820,12 +853,12 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <div class="car-ctl"><button type="button" data-prev aria-label="Foto precedente">←</button><output>01 / 06</output><button type="button" data-next aria-label="Foto successiva">→</button></div>
       </div>
       <div class="track" tabindex="0" aria-label="Lavori finiti">
-        <figure><button class="zoom" type="button"><img src="./img/f-10.jpg" alt="Cucina con anta filo muro a tutta altezza." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
-        <figure><button class="zoom" type="button"><img src="./img/f-11.jpg" alt="Botola microforata a soffitto accanto a un taglio di luce." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
-        <figure><button class="zoom" type="button"><img src="./img/f-12.jpg" alt="Ante filo muro bianche in un ingresso con parquet a spina." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
-        <figure><button class="zoom" type="button"><img src="./img/f-13.jpg" alt="Porta filo muro verde su parete con carta da parati." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
-        <figure><button class="zoom" type="button"><img src="./img/f-14-jpg.jpg" alt="Zona pranzo con porta filo muro e cucina." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
-        <figure><button class="zoom" type="button"><img src="./img/f-15.jpg" alt="Bagno con soffitto e tagli di luce." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/f-10.jpg" alt="Cucina con anta filo muro a tutta altezza." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/f-11.jpg" alt="Botola microforata a soffitto accanto a un taglio di luce." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/f-12.jpg" alt="Ante filo muro bianche in un ingresso con parquet a spina." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/f-13.jpg" alt="Porta filo muro verde su parete con carta da parati." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/f-14-jpg.jpg" alt="Zona pranzo con porta filo muro e cucina." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/f-15.jpg" alt="Bagno con soffitto e tagli di luce." loading="lazy"></button><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
       </div>
     </div>
 
@@ -835,19 +868,19 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
         <div class="car-ctl"><button type="button" data-prev aria-label="Rivista precedente">←</button><output>01 / 13</output><button type="button" data-next aria-label="Rivista successiva">→</button></div>
       </div>
       <div class="track" tabindex="0" aria-label="Pubblicati su">
-        <figure><button class="zoom" type="button"><img src="./img/r-casa-clima-il-corridoio-come-infrastruttura.jpg" alt="Articolo su Casa&amp;Clima, il corridoio come infrastruttura." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-modulo-post.jpg" alt="Articolo su Modulo, la linea che non si vede." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-copertina-e-spread-di-il-bagno-348.25.jpg" alt="Articolo su Il Bagno, copertina e pagina aperta." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-tutto-casa-architettura-e-porte-a-filo.jpg" alt="Articolo su Tutto Casa, architettura e porte a filo." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-economia-magazine-sul-marmo-carrara.jpg" alt="Articolo su Economia Magazine." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-casa-clima-su-alluminio-satinato.jpg" alt="Articolo su Casa&amp;Clima, come integrare gli impianti." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-modulo-post1.jpg" alt="Articolo su Modulo, ventilazione meccanica controllata." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-il-bagno-oggi-e-domani-su-alluminio-satinato.jpg" alt="Articolo su Il Bagno oggi e domani." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-quattro-pagine-tuttocasa-su-marmo-carrara.jpg" alt="Articolo su Tutto Casa, quattro pagine." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-microspazio-maxi-comfort-su-marmo.jpg" alt="Articolo su Casa&amp;Clima, microspazio maxi comfort." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-doppia-pagina-su-alluminio-satinato.jpg" alt="Articolo su doppia pagina, impianti da chiudere." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-riviste-di-architettura-su-marmo-carrara.jpg" alt="Articolo su Casa&amp;Clima, VMC." loading="lazy"></button></figure>
-        <figure><button class="zoom" type="button"><img src="./img/r-servizio-editoriale-casa-clima-su-alluminio-satinato.jpg" alt="Articolo su Casa&amp;Clima, servizio editoriale." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-casa-clima-il-corridoio-come-infrastruttura.jpg" alt="Articolo su Casa&amp;Clima, il corridoio come infrastruttura." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-modulo-post.jpg" alt="Articolo su Modulo, la linea che non si vede." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-copertina-e-spread-di-il-bagno-348.25.jpg" alt="Articolo su Il Bagno, copertina e pagina aperta." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-tutto-casa-architettura-e-porte-a-filo.jpg" alt="Articolo su Tutto Casa, architettura e porte a filo." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-economia-magazine-sul-marmo-carrara.jpg" alt="Articolo su Economia Magazine." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-casa-clima-su-alluminio-satinato.jpg" alt="Articolo su Casa&amp;Clima, come integrare gli impianti." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-modulo-post1.jpg" alt="Articolo su Modulo, ventilazione meccanica controllata." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-il-bagno-oggi-e-domani-su-alluminio-satinato.jpg" alt="Articolo su Il Bagno oggi e domani." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-quattro-pagine-tuttocasa-su-marmo-carrara.jpg" alt="Articolo su Tutto Casa, quattro pagine." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-microspazio-maxi-comfort-su-marmo.jpg" alt="Articolo su Casa&amp;Clima, microspazio maxi comfort." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-doppia-pagina-su-alluminio-satinato.jpg" alt="Articolo su doppia pagina, impianti da chiudere." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-riviste-di-architettura-su-marmo-carrara.jpg" alt="Articolo su Casa&amp;Clima, VMC." loading="lazy"></button></figure>
+        <figure><button class="zoom" aria-label="Ingrandisci immagine" type="button"><img src="./img/r-servizio-editoriale-casa-clima-su-alluminio-satinato.jpg" alt="Articolo su Casa&amp;Clima, servizio editoriale." loading="lazy"></button></figure>
       </div>
     </div>
 

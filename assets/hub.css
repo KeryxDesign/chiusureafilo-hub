@@ -228,3 +228,39 @@ p b{font-weight:600}
 }
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--charcoal);color:var(--paper);font-size:13px;padding:12px 16px;border-radius:2px;max-width:calc(100% - 32px);z-index:40;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.on{opacity:1}
+
+/* === Mobile Typography, Tap Targets >= 44px & WCAG AA Accessibility (2026-12-09) === */
+.skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:var(--charcoal);color:var(--paper);padding:12px 18px;font-size:15px;font-weight:600;text-decoration:none}
+.skip-link:focus{left:12px;top:12px;outline:2px solid var(--accent-light);outline-offset:2px}
+.dark :focus-visible,.ft :focus-visible{outline-color:var(--accent-light)}
+.brand{min-height:44px;align-items:center}
+.brand span{font-size:13px}
+.menu-btn{min-height:44px;min-width:44px;font-size:14px}
+.btn.sm{min-height:44px;font-size:15px;padding:0 18px}
+.tlink{min-height:44px;display:inline-flex;align-items:center;font-size:15.5px;border-bottom:0;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--charcoal)}
+.tlink:hover{text-decoration-color:var(--accent)}
+.eyebrow,.sol-meta{font-size:14px}
+.cap,.sec-num,.card-box .num,.card-box .sub,.ghl-badge,.form-note,.service-note,.qcard footer{font-size:14px}
+.sol-badge{font-size:13px}
+.field label{font-size:15px}
+.field input[type="text"],.field input[type="email"],.field input[type="tel"],.field select,.field textarea{font-size:16px;min-height:46px}
+.checks label{min-height:44px;align-items:center;font-size:15.5px;gap:10px}
+.checks input{width:20px;height:20px;margin-top:0;flex:none}
+.ft h3{font-size:13px}
+.ft-brand span,.ft-ct small,.ft-c{font-size:14px}
+.ft-tag{font-size:12px}
+.ft-ext{min-height:44px;display:inline-flex;align-items:center;padding:8px 0}
+.ft-b li{padding:0}
+.ft-b a,.ft-leg a{display:inline-flex;align-items:center;min-height:44px;padding:4px 0}
+.ft-ct a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:759px){
+  :root{--sp-sec:44px}
+  .sec.first{padding-top:24px}
+  .intro-body{gap:14px;margin-top:16px}
+  .chan-grid{margin-top:20px;gap:14px}
+  .chan-card{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
