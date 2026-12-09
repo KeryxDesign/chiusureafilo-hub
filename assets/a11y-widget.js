@@ -125,7 +125,7 @@
     var basePrefix = path.indexOf('/chiusureafilo-hub/') >= 0 ? '/chiusureafilo-hub/' : '/';
     var rel = path.replace(basePrefix, '').replace(/^v-integrale\//, '');
     // Pages that have both versions: Home ('', 'index.html'), cosa-risolvi/, contatti/
-    var hasMirror = (rel === '' || rel === 'index.html' || rel.indexOf('cosa-risolvi') === 0 || rel.indexOf('contatti') === 0);
+    var hasMirror = (rel === '' || rel === 'index.html' || rel.indexOf('cosa-risolvi') === 0 || rel.indexOf('contatti') === 0 || rel.indexOf('a-filo-lab') === 0);
     var urlA = basePrefix + (hasMirror ? rel : '');
     var urlB = basePrefix + 'v-integrale/' + (hasMirror ? rel : '');
 
