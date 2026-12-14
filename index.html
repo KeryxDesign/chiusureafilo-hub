@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://keryxdesign.github.io/chiusureafilo-hub/img/og-home.jpg">
-<link rel="stylesheet" href="./fonts/fonts.css">
+<link rel="stylesheet" href="../fonts/fonts.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -534,7 +534,7 @@ dialog.lb.closing{animation:lbOut .25s ease forwards}
 dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.who>div:hover,.res>a:hover,.car-ctl button:active{transform:none}.zoom:hover img,.tri figure:hover img,.cat figure:hover img,.err:hover img,.hero-photo:hover img{transform:none}}
 
-/* === Mobile Typography, Tap Targets >= 44px, Compaction & WCAG AA (2026-12-09) === */
+/* === Mobile Typography, Tap Targets >= 44px & WCAG AA (2026-12-09) === */
 .skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:var(--charcoal);color:var(--paper);padding:12px 18px;font-size:15px;font-weight:600;text-decoration:none}
 .skip-link:focus{left:12px;top:12px;outline:2px solid var(--accent-light);outline-offset:2px}
 .brand{min-height:44px;align-items:center}
@@ -553,75 +553,6 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 .ft-ext{min-height:44px;display:inline-flex;align-items:center;padding:8px 0}
 .ft-b li{padding:0}
 .ft-b a,.ft-leg a,.ft-ct a{display:inline-flex;align-items:center;min-height:44px;padding:4px 0}
-@media(max-width:759px){
-  :root{--sp-sec:44px}
-  .hero{padding-block:18px 28px}
-  .hero-grid{gap:16px}
-  .hero-copy{gap:14px}
-  .hero-cta{gap:8px 16px;margin-top:2px}
-  .hero-slider{margin-top:16px}
-  .sec-head{margin-bottom:24px}
-  .hcard,.err,.res,.q,.card{padding:20px}
-}
-
-/* === Versione A Mobile Compact: Horizontal Swipe Carousels (< 760px) === */
-@media(max-width:759px){
-  .errs,.cards-3,.cards-4,.tri,.cat,.who,.res,.pair{
-    display:grid!important;
-    grid-template-columns:none!important;
-    grid-auto-flow:column!important;
-    grid-auto-columns:84%!important;
-    gap:14px!important;
-    overflow-x:auto!important;
-    overflow-y:visible!important;
-    scroll-snap-type:x mandatory!important;
-    -webkit-overflow-scrolling:touch;
-    padding-bottom:14px!important;
-    margin-inline:-20px!important;
-    padding-inline:20px!important;
-    scroll-padding-inline:20px!important;
-    scrollbar-width:thin;
-    scrollbar-color:var(--accent) transparent;
-  }
-  .errs>*,.cards-3>*,.cards-4>*,.tri>*,.cat>*,.who>*,.res>*,.pair>*{
-    scroll-snap-align:start!important;
-    margin:0!important;
-  }
-  .cmp{
-    display:grid!important;
-    grid-template-columns:none!important;
-    grid-auto-flow:column!important;
-    grid-auto-columns:86%!important;
-    gap:14px!important;
-    overflow-x:auto!important;
-    scroll-snap-type:x mandatory!important;
-    -webkit-overflow-scrolling:touch;
-    padding-bottom:14px!important;
-    margin-inline:-20px!important;
-    padding-inline:20px!important;
-    scroll-padding-inline:20px!important;
-  }
-  .cmp-head{display:none!important}
-  .cmp-row{
-    scroll-snap-align:start!important;
-    display:grid!important;
-    gap:12px!important;
-    padding:18px!important;
-    background:var(--paper)!important;
-    border:1px solid var(--mist)!important;
-    border-top:2px solid var(--accent)!important;
-    border-radius:2px!important;
-  }
-  .tri{scrollbar-color:var(--accent-light) transparent}
-  .tri>*{background:rgba(250,250,247,.04);border:1px solid var(--on-dark-line);border-radius:2px;padding:16px}
-  .tri figure,.cat .frame,.res figure,.errs figure{aspect-ratio:16/10;overflow:hidden}
-  .tri figure img,.cat .frame img,.res figure img,.errs figure img{width:100%;height:100%;object-fit:cover}
-  .cat>li,.cat>article,.cat>div{background:var(--paper);border:1px solid var(--mist);border-top:2px solid var(--accent);border-radius:2px;padding:16px}
-  .who>*{background:var(--paper);border:1px solid var(--mist);border-top:2px solid var(--accent);border-radius:2px;padding:18px}
-  .swipe-hint{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.03em;margin-bottom:10px}
-  .dark .swipe-hint{color:var(--accent-light)}
-}
-@media(min-width:760px){.swipe-hint{display:none}}
 
 /* === Visual Semantics: Red for Negative Examples / Errors vs Green for Approved Solution === */
 .err{border:1px solid rgba(179,54,43,.34);border-top:3px solid var(--alert);border-radius:2px;background:rgba(179,54,43,.035)}
@@ -646,31 +577,9 @@ dialog.lb.closing::backdrop{animation:lbFadeOut .25s ease forwards}
 .cards-3 .ic{stroke:var(--alert)!important}
 .cards-3 .hcard-num{color:var(--alert)!important}
 
-/* === Green COMPASSiN Sticky Header === */
-body::before{background:var(--accent)}
-.top{background:var(--accent);color:var(--paper);border-bottom:1px solid rgba(250,250,247,.16)}
-.top .brand b{color:var(--paper)}
-.top .brand span{color:rgba(250,250,247,.84)}
-.top .menu-btn{border-color:rgba(250,250,247,.75);color:var(--paper)}
-.top .menu-btn:hover{background:rgba(250,250,247,.12)}
-.top :focus-visible{outline-color:var(--paper)}
-@media(min-width:1081px){
-  .top .nav a{color:rgba(250,250,247,.9)}
-  .top .nav a:hover,.top .nav a[aria-current="page"]{color:#FFFFFF;text-decoration:underline;text-underline-offset:6px}
-  .top .nav li:last-child a{background:var(--paper);color:var(--accent-dark);font-weight:600;text-decoration:none}
-  .top .nav li:last-child a:hover,.top .nav li:last-child a[aria-current="page"]{background:#FFFFFF;color:var(--charcoal)}
-}
-@media(max-width:1080px){
-  .top .nav{background:var(--accent-dark);border-bottom:1px solid rgba(250,250,247,.18)}
-  .top .nav li+li{border-top:1px solid rgba(250,250,247,.16)}
-  .top .nav a{color:var(--paper)}
-  .top .nav a[aria-current="page"]{color:#FFFFFF;font-weight:700}
-  .top .nav li:last-child a{color:#FFE59E;font-weight:700}
-}
-
 /* === Richer DRD Editorial Highlighter (<mark>) === */
-mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94%,transparent 94%) no-repeat left/100% 100%!important;padding:0 4px!important;border-radius:2px!important}
-.dark mark{background:rgba(121,184,147,.26)!important;border-bottom:2px solid var(--accent-light)!important;color:#FFFFFF!important;padding:1px 5px!important}
+mark{background:linear-gradient(to bottom,transparent 14%,#F6E27F 14%,#F6E27F 94%,transparent 94%) no-repeat left/100% 100%!important;color:#373A36!important;padding:0 4px!important;border-radius:2px!important}
+.dark mark{background:#F6E27F!important;color:#373A36!important;border-bottom:0!important;padding:1px 6px!important;border-radius:2px!important}
 
 /* === Uniform Editorial Testimonial Cards with Top Headline (A, B & Subpages) === */
 .q,.qcard{
@@ -710,14 +619,31 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
 .q:hover,.qcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(55,58,54,.11)}
 
 
-/* === Fix .final-cta .who white cards inside .dark (padding + dark text + warm mark) === */
-.final-cta .who>div{padding:32px 28px 34px!important}
-.final-cta .who p,.final-cta .who p b,.final-cta .who h3{color:var(--charcoal)!important}
-.final-cta .who mark{
-  background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94%,transparent 94%) no-repeat left/100% 100%!important;
-  color:var(--charcoal)!important;
-  border-bottom:0!important;
-  padding:0 4px!important;
+/* === Final CTA .who: dark charcoal cards + outline white buttons filling orange on hover === */
+.final-cta .who{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:860px){.final-cta .who{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+.final-cta .who>div{background:rgba(250,250,247,.06)!important;border:1px solid rgba(250,250,247,.18)!important;border-top:2px solid var(--accent-light)!important;border-radius:2px;padding:28px 24px 30px!important;display:flex;flex-direction:column;gap:14px}
+.final-cta .who h3{color:var(--paper)!important}
+.final-cta .who p,.final-cta .who p b{color:rgba(250,250,247,.88)!important}
+.final-cta .who .btn.outline-dark{margin-top:auto;align-self:flex-start;background:transparent!important;border:1px solid rgba(250,250,247,.6)!important;color:var(--paper)!important}
+.final-cta .who .btn.outline-dark::after{color:var(--paper)!important}
+.final-cta .who .btn.outline-dark:hover{background:var(--cta)!important;border-color:var(--cta)!important;color:var(--paper)!important}
+
+/* === Header chiaro + fix MENU mobile + Hero sub + KPI 2x2 mobile / 4 desktop === */
+.menu-btn{white-space:nowrap!important;flex-shrink:0!important;padding:9px 14px!important;min-width:fit-content!important}
+.hero-sub{font-size:15.5px;line-height:1.58;margin-top:12px}
+.kpi{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+@media(min-width:760px){.kpi{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:20px!important}}
+
+/* === Mobile horizontal swipe carousels (from Version A, excluding .who) === */
+.swipe-hint{display:none}
+@media(max-width:759px){
+  .swipe-hint{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.03em;margin-bottom:10px}
+  .dark .swipe-hint{color:var(--accent-light)}
+  .errs,.pair,.cards-3,.cards-4,.tri,.cmp,.cat,.res{display:grid!important;grid-auto-flow:column!important;grid-template-columns:none!important;grid-auto-columns:84%!important;gap:14px!important;overflow-x:auto!important;scroll-snap-type:x mandatory!important;-webkit-overflow-scrolling:touch;padding-bottom:10px!important;margin-inline:-20px!important;padding-inline:20px!important}
+  .errs>*,.pair>*,.cards-3>*,.cards-4>*,.tri>*,.cmp>*,.cat>*,.res>*{scroll-snap-align:start}
+  .cards-3>*,.cards-4>*,.pair>*{background:var(--paper);border:1px solid var(--mist);border-top:2px solid var(--accent);border-radius:2px;padding:18px}
+  .dark .cards-3>*,.dark .cards-4>*{background:rgba(250,250,247,.06);border-color:rgba(250,250,247,.16);border-top-color:var(--accent-light)}
 }
 </style>
 </head>
@@ -732,9 +658,6 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
       <ul>
         <li><a href="./cosa-risolvi/">Cosa risolvi</a></li>
         <li><a href="./a-filo-lab/">Metodo</a></li>
-        <li><a href="./casi-studio/" data-go="Casi studio (in arrivo nella Fase B)">Casi studio</a></li>
-        <li><a href="./blog/" data-go="Blog (in arrivo nella Fase B)">Blog</a></li>
-        <li><a href="./faq/" data-go="FAQ (in arrivo nella Fase B)">FAQ</a></li>
         <li><a href="https://ambientecontinuo.com" target="_blank" rel="noopener">AMBiENTECONTiNUO</a></li>
         <li><a href="./contatti/">Contatti</a></li>
       </ul>
@@ -750,7 +673,8 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
     <div class="hero-grid">
       <h1>Chiusure A FiLO<sup>®</sup> progettate da esperti del cantiere a secco</h1>
       <div class="hero-copy">
-        <p class="lead">Botole d'ispezione, sportelli, ante impianti, chiusure per spazi residui e porte filo muro su misura. COMPASSiN® le progetta e produce dopo <b>25 anni di posa</b>: il filo muro è un processo costruttivo, e alla fine <mark><b><em>resta solo una linea di matita</em></b></mark>.</p>
+        <p class="lead">Botole d'ispezione, sportelli e ante per gli impianti, chiusure per gli spazi residui, porte filo muro per il cartongesso. COMPASSiN® le progetta e le produce su misura, perché prima le ha posate per <b>25 anni</b>. Per interni ad alta finitura.</p>
+        <p class="muted hero-sub">Il filo muro è un processo costruttivo: prima di produrre leggiamo progetto e cantiere, e alla fine resta solo una linea di matita. Lavoriamo direttamente con chi progetta e con chi costruisce.</p>
         <div class="hero-cta">
           <a class="btn" href="./contatti/">Parla con un esperto del cantiere</a>
           <a class="tlink" href="./cosa-risolvi/">Scopri cosa puoi risolvere</a>
@@ -787,6 +711,11 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
           <span class="kpi-line" aria-hidden="true"></span>
           <span class="kpi-lbl">professionisti supportati in 3 anni</span>
         </div>
+        <div class="kpi-card">
+          <span class="kpi-num"><span class="cnt" data-to="2000">2.000</span></span>
+          <span class="kpi-line" aria-hidden="true"></span>
+          <span class="kpi-lbl">progetti seguiti ogni anno</span>
+        </div>
       </div>
       <ul class="facts">
         <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 15.5v-13l13 13z"/><path d="M5.5 12.5v-3.2l3.2 3.2z"/></svg><span>Progettate da chi le posava</span></li>
@@ -808,14 +737,15 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
       </div></div>
       <div class="main">
         <p class="lead"><b><em>Quando funziona, non si vede. Quando non funziona, è l'unica cosa che si vede.</em></b> <mark>Ma i problemi cominciano molto prima.</mark></p>
-        <div class="pair">
+        <p class="swipe-hint" aria-hidden="true">Scorri per vedere tutto →</p>
+<div class="pair">
           <div>
             <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 12.5a6 6 0 0112 0"/><path d="M1.5 12.5h15v2h-15z"/><path d="M9 6.5V4"/></svg>In cantiere</h3>
-            <p>Si corre, <mark><b>si lavora due volte</b></mark>, si cercano stratagemmi. Si perdono tempo e ogni vantaggio che il filo muro dovrebbe dare, e nascono discussioni. Il filo muro diventa un problema da gestire, <em>non un aiuto</em>.</p>
+            <p>Si corre, <b>si lavora due volte</b>, si cercano stratagemmi. Si perdono tempo e ogni vantaggio che il filo muro dovrebbe dare, e nascono discussioni. Il filo muro diventa un problema da gestire, <em>non un aiuto</em>.</p>
           </div>
           <div>
             <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M1.5 9s2.800-5 7.500-5 7.500 5 7.500 5-2.800 5-7.500 5-7.500-5-7.500-5z"/><circle cx="9" cy="9" r="2.200"/></svg>A lavori finiti</h3>
-            <p>Emergono limiti estetici e funzionali, subito o con il tempo: <mark><b>crepe, linee sfalsate, chiusure che non si aprono come dovrebbero</b></mark>. Il filo muro diventa il punto su cui si ferma lo sguardo, e che può aprire contestazioni e rifacimenti.</p>
+            <p>Emergono limiti estetici e funzionali, subito o con il tempo: <b>crepe, linee sfalsate, chiusure che non si aprono come dovrebbero</b>. Il filo muro diventa il punto su cui si ferma lo sguardo, e che può aprire contestazioni e rifacimenti.</p>
           </div>
         </div>
       </div>
@@ -844,12 +774,12 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
       <div class="hcard">
         <div class="hcard-top"><span class="hcard-num">01</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.200V9l2.600 1.700"/></svg></div>
         <h3>Il momento sbagliato.</h3>
-        <p>Se il filo muro si decide quando le pareti sono già chiuse, <mark><b>non si progetta più: si adatta</b></mark>. È la causa che porta a sbagliare di più.</p>
+        <p>Se il filo muro si decide quando le pareti sono già chiuse, <b>non si progetta più: si adatta</b>. È la causa che porta a sbagliare di più.</p>
       </div>
       <div class="hcard">
         <div class="hcard-top"><span class="hcard-num">02</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500h8v8h-8z"/><circle cx="12" cy="12" r="3.500"/></svg></div>
         <h3>La chiusura sbagliata per quella situazione.</h3>
-        <p>Se la tipologia non corrisponde a ciò che va chiuso (<em>per esempio una botola dove serviva un'anta tecnica</em>), <b>si forza tutto il resto</b>.</p>
+        <p>Se la tipologia non corrisponde a quello che c'è da chiudere, <em>per esempio una botola dove serviva un'anta tecnica</em>, <b>si forza tutto il resto</b>.</p>
       </div>
       <div class="hcard">
         <div class="hcard-top"><span class="hcard-num">03</span><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="3.500" r="1.500"/><path d="M8.300 4.800L4.500 15.500M9.700 4.800l3.800 10.700M5.800 11.500c2 1.400 4.400 1.400 6.400 0"/></svg></div>
@@ -858,7 +788,7 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
       </div>
     </div>
     <div class="sec-foot-band">
-      <p>Succede spesso: <mark><b>i limiti di una chiusura vengono trasmessi come conoscenza tecnica</b></mark>. Si insegna come aggirarli, ci si organizza per gestirli, si accetta che facciano parte del lavoro. A un certo punto <em>nessuno si chiede più perché esistano</em>.</p>
+      <p>Succede spesso: <b>i limiti di una chiusura vengono trasmessi come conoscenza tecnica</b>. Si insegna come aggirarli, ci si organizza per gestirli, si accetta che facciano parte del lavoro. A un certo punto <em>nessuno si chiede più perché esistano</em>.</p>
       <p>Le Chiusure A FiLO® nascono proprio per questo: <mark>con la chiusura giusta, nel momento giusto, quegli accorgimenti non servono.</mark></p>
     </div>
   </div>
@@ -909,14 +839,14 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
         <figure><img src="./img/f-5.jpg" alt="Il sistema in posa: una mano avvita il telaio a soffitto." loading="lazy"></figure>
         <div class="txt">
           <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 2.500H8V8H2.500zM10 2.500h5.500V8H10zM2.500 10H8v5.500H2.500zM10 10h5.500v5.500H10z"/></svg>Progettate da chi le posava.</h3>
-          <p>Soluzioni diverse, un solo sistema di cantiere. Chi posa sa cosa aspettarsi, chi progetta sa che risultato ottiene. <mark><b><em>Conosci una Chiusura A FiLO, e le conosci tutte.</em></b></mark></p>
+          <p>Ogni Chiusura A FiLO nasce dalla stessa esperienza di cantiere e fa parte dello stesso sistema. Situazioni diverse, soluzioni diverse, ma una logica comune: chi posa sa già cosa aspettarsi, chi progetta sa già cosa può risolvere e che risultato otterrà. <b><em>Conosci una Chiusura A FiLO, e le conosci tutte.</em></b></p>
         </div>
       </div>
       <div data-logo-slot="tecnologia">
         <figure><img style="object-position:50% 0" src="./img/f-6.jpg" alt="Dettaglio del telaio in alluminio con il meccanismo di chiusura." loading="lazy"></figure>
         <div class="txt">
           <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2l5.500 2v4.500c0 3.500-2.300 6-5.500 7.500-3.200-1.500-5.500-4-5.500-7.500V4z"/><path d="M6.500 8.800l1.800 1.800 3.200-3.400"/></svg>Tecnologia nostra, dentro ogni chiusura.</h3>
-          <p><b>Sei brevetti depositati</b> e una regola: <mark><b>il risultato lo decide il pezzo, non l'aggiustamento in cantiere</b></mark>. Quel lavoro in più del posatore lo abbiamo <em>spostato dentro il pezzo</em>.</p>
+          <p><b>Sei brevetti depositati</b> e una regola che vale per ogni pezzo che progettiamo: <b>il risultato lo decide il pezzo, non l’aggiustamento in cantiere</b>. Telai, ante e meccanismi nascono da quello che abbiamo visto posando: il lavoro che prima faceva il posatore <em>l’abbiamo spostato dentro il pezzo</em>.</p>
         </div>
       </div>
       <div>
@@ -947,8 +877,7 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
       </div>
     </div>
 
-    <p class="swipe-hint" aria-hidden="true">Scorri per vedere tutto →</p>
-<div class="full cmp">
+    <div class="full cmp">
       <div class="cmp-head"><span></span><span class="senza">Senza il Metodo A FiLO</span><span class="con">Con il Metodo A FiLO</span></div>
       <div class="cmp-row">
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2.500l7 12.500H2z"/><path d="M9 7.500V11M9 13v.1"/></svg>Rischio</h3>
@@ -958,17 +887,17 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
       <div class="cmp-row">
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M10 2L4 10h4.500L8 16l6-8H9.500z"/></svg>Velocità</h3>
         <p class="senza" data-l="Senza il Metodo A FiLO"><b>Un cantiere fermo</b> ad aspettare la chiusura, o costretto a tornare indietro.</p>
-        <p class="con" data-l="Con il Metodo A FiLO">Produzione sul cronoprogramma: <b>5 giorni lavorativi</b> dalla conferma d'ordine, salvo personalizzazioni. In emergenza, <b>FAST LINE</b> su richiesta.</p>
+        <p class="con" data-l="Con il Metodo A FiLO">La chiusura arriva quando serve, né prima né dopo: la produzione segue il cronoprogramma, di norma in <b>5 giorni lavorativi</b> dalla conferma dell'ordine, salvo personalizzazioni particolari. In emergenza, FAST LINE su richiesta.</p>
       </div>
       <div class="cmp-row">
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.500"/><path d="M6 9.200l2.100 2.100L12 7"/></svg>Facilità</h3>
         <p class="senza" data-l="Senza il Metodo A FiLO"><b>Scegliere da solo, su un catalogo</b>, e assumerti il rischio della scelta.</p>
-        <p class="con" data-l="Con il Metodo A FiLO"><b>Non scegli da solo:</b> progettiamo con te le chiusure su misura fino alla posa. Supporto tecnico in tempo reale e, se serve, <b>Mentory</b> porta un tecnico in cantiere.</p>
+        <p class="con" data-l="Con il Metodo A FiLO"><b>Non scegli da solo:</b> leggiamo progetto, cronoprogramma e stato di fatto, progettiamo con te le chiusure su misura e ti seguiamo fino alla posa. Il supporto tecnico risponde in tempo reale e, se serve, Mentory porta un tecnico in cantiere.</p>
       </div>
       <div class="cmp-row">
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9a6 6 0 11-1.800-4.300"/><path d="M15 2.500v3h-3"/></svg>Se qualcosa va storto</h3>
         <p class="senza" data-l="Senza il Metodo A FiLO"><b>La discussione su chi ha sbagliato.</b></p>
-        <p class="con" data-l="Con il Metodo A FiLO">Se c'è un errore, <em>nostro o tuo</em>, <mark><b>il supporto valuta come ripristinare il risultato.</b></mark></p>
+        <p class="con" data-l="Con il Metodo A FiLO">Se c'è un errore, <em>nostro o tuo</em>, <b>il supporto valuta come ripristinare il risultato.</b></p>
       </div>
     </div>
 
@@ -991,8 +920,8 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
     <div class="story-cols">
       <figure><div class="frame"><img src="./img/f-9-1.jpg" alt="Foto storica: un posatore avvita una parete curva in cartongesso con aperture vetrate." loading="lazy" style="aspect-ratio:4/5;object-fit:cover"></div><figcaption class="cap">Foto storica</figcaption></figure>
       <div class="story-body">
-        <p class="lead">Gheorghe Cazan e la sua squadra hanno <b>25 anni di cantiere a secco</b>. Hanno posato il filo muro, vissuto i limiti e <b>deciso di riprogettarlo</b>.</p>
-        <p>Gheorghe ed Ecaterina Cazan, architetto, guidano COMPASSiN®: <mark><b>cantiere e progetto allo stesso tavolo</b></mark>. Non basta la chiusura giusta: conta <em>quando e come</em> entra in cantiere.</p>
+        <p class="lead">Gheorghe Cazan e la sua squadra hanno lavorato <b>25 anni</b> nel cantiere a secco, in negozi, uffici e appartamenti di alto livello. Il filo muro lo hanno posato, ne hanno vissuto i limiti e <b>hanno deciso di riprogettarlo</b>.</p>
+        <p>Oggi COMPASSiN® la guidano Gheorghe ed Ecaterina Cazan, architetto: <b><em>il cantiere e il progetto allo stesso tavolo</em></b>. Da questo incontro nasce il metodo, perché la chiusura giusta risolve molto, ma non tutto: serve anche decidere quando e come entra in cantiere.</p>
         <p><mark>Per te significa parlare con qualcuno che conosce sia il tuo disegno sia il tuo cantiere.</mark></p>
         <p><a class="dark-link" href="https://www.compassin.it/chi-siamo/" target="_blank" rel="noopener">Chi siamo e dove produciamo</a></p>
       </div>
@@ -1051,13 +980,13 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
         <div class="car-ctl"><button type="button" data-prev aria-label="Testimonianza precedente">←</button><output>01 / 07</output><button type="button" data-next aria-label="Testimonianza successiva">→</button></div>
       </div>
       <div class="track quotes" tabindex="0" aria-label="Testimonianze">
-        <figure class="q"><p class="q-head">Risultati che durano, zero richiami</p><blockquote>«Da quando collaboriamo con COMPASSiN® abbiamo avuto <mark><b>risultati che durano nel tempo e non siamo mai stati richiamati.</b></mark>»</blockquote><footer><img src="./img/t-nereo.jpg" alt="" loading="lazy"><div><b>Anthony Nereo</b><span>NE.MA Interni</span></div></footer></figure>
-        <figure class="q"><p class="q-head">Risultato finale senza contestazioni</p><blockquote>«Ho raggiunto la soddisfazione personale di realizzare ciò che avevo in mente e la soddisfazione del cliente, che ha sempre apprezzato <mark><b>il risultato finale senza contestazioni.</b></mark>»</blockquote><footer><img src="./img/t-spinelli.jpg" alt="" loading="lazy"><div><b>Arch. Franco Spinelli</b><span>2af Architetti Associati</span></div></footer></figure>
-        <figure class="q"><p class="q-head">Preventivi sempre attendibili</p><blockquote>«Ora so sempre come preparare <mark><b>preventivi attendibili</b></mark> per i miei clienti.»</blockquote><footer><img src="./img/t-luca-moriggi.jpg" alt="" loading="lazy"><div><b>Luca Moriggi</b><span>LB Costruzioni</span></div></footer></figure>
-        <figure class="q"><p class="q-head">Nessun limite compositivo</p><blockquote>«Con l'aiuto del tecnico di riferimento non ci sono stati <mark><b>mai limiti alle possibilità compositive.</b></mark>»</blockquote><footer><img src="./img/t-de-lorenzo.jpg" alt="" loading="lazy"><div><b>Arch. Alberto De Lorenzo</b></div></footer></figure>
-        <figure class="q"><p class="q-head">Non un catalogo: supporto tecnico vero</p><blockquote>«Il valore aggiunto di COMPASSiN è <mark><b>proprio il supporto tecnico.</b></mark> Non è solo un catalogo o una scheda tecnica.»</blockquote><footer><img src="./img/t-alessia-rubino.jpg" alt="" loading="lazy"><div><b>Arch. Alessia Rubino</b></div></footer></figure>
-        <figure class="q"><p class="q-head">Mandi una foto su WhatsApp e risolvi</p><blockquote>«Ti puoi confrontare anche su WhatsApp: <mark><b>mandi una foto e arrivi velocemente a risolvere il problema.</b></mark>»</blockquote><footer><img src="./img/t-paolo-ravasio-record.jpg" alt="" loading="lazy"><div><b>Paolo Ravasio</b><span>Record sas</span></div></footer></figure>
-        <figure class="q"><p class="q-head">Parli con chi ne capisce, zero errori</p><blockquote>«È bello poter parlare con qualcuno che ne capisce, anziché mandare e-mail o compilare moduli. <mark><b>In questo modo non si sbaglia niente.</b></mark>»</blockquote><footer><img src="./img/t-pietro-damiani.jpg" alt="" loading="lazy"><div><b>Geom. Pietro Damiani</b><span>Res Contract srl</span></div></footer></figure>
+        <figure class="q"><p class="q-head">Risultati che durano, zero richiami</p><blockquote>«Da quando collaboriamo con COMPASSiN® abbiamo avuto <b>risultati che durano nel tempo e non siamo mai stati richiamati.</b>»</blockquote><footer><img src="./img/t-nereo.jpg" alt="" loading="lazy"><div><b>Anthony Nereo</b><span>NE.MA Interni</span></div></footer></figure>
+        <figure class="q"><p class="q-head">Risultato finale senza contestazioni</p><blockquote>«Ho raggiunto la soddisfazione personale di realizzare ciò che avevo in mente e la soddisfazione del cliente, che ha sempre apprezzato <b>il risultato finale senza contestazioni.</b>»</blockquote><footer><img src="./img/t-spinelli.jpg" alt="" loading="lazy"><div><b>Arch. Franco Spinelli</b><span>2af Architetti Associati</span></div></footer></figure>
+        <figure class="q"><p class="q-head">Sa sempre cosa proporre ai suoi clienti</p><blockquote>«Ora so sempre come preparare <b>preventivi attendibili</b> per i miei clienti.»</blockquote><footer><img src="./img/t-luca-moriggi.jpg" alt="" loading="lazy"><div><b>Luca Moriggi</b><span>LB Costruzioni</span></div></footer></figure>
+        <figure class="q"><p class="q-head">Nessun limite compositivo</p><blockquote>«Con l'aiuto del tecnico di riferimento non ci sono stati <b>mai limiti alle possibilità compositive.</b>»</blockquote><footer><img src="./img/t-de-lorenzo.jpg" alt="" loading="lazy"><div><b>Arch. Alberto De Lorenzo</b></div></footer></figure>
+        <figure class="q"><p class="q-head">Non un catalogo: supporto tecnico vero</p><blockquote>«Il valore aggiunto di COMPASSiN è <b>proprio il supporto tecnico.</b> Non è solo un catalogo o una scheda tecnica.»</blockquote><footer><img src="./img/t-alessia-rubino.jpg" alt="" loading="lazy"><div><b>Arch. Alessia Rubino</b></div></footer></figure>
+        <figure class="q"><p class="q-head">Mandi una foto su WhatsApp e risolvi</p><blockquote>«Ti puoi confrontare anche su WhatsApp: <b>mandi una foto e arrivi velocemente a risolvere il problema.</b>»</blockquote><footer><img src="./img/t-paolo-ravasio-record.jpg" alt="" loading="lazy"><div><b>Paolo Ravasio</b><span>Record sas</span></div></footer></figure>
+        <figure class="q"><p class="q-head">Parli con chi ne capisce, zero errori</p><blockquote>«È bello poter parlare con qualcuno che ne capisce, anziché mandare e-mail o compilare moduli. <b>In questo modo non si sbaglia niente.</b>»</blockquote><footer><img src="./img/t-pietro-damiani.jpg" alt="" loading="lazy"><div><b>Geom. Pietro Damiani</b><span>Res Contract srl</span></div></footer></figure>
       </div>
       <!-- Slot futuro: widget compatto Trustindex Google -->
     </div>
@@ -1073,8 +1002,8 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
         <h2>Non esiste la chiusura universale</h2>
       </div></div>
       <div class="main">
-        <p class="lead">Botola, sportello, porta: stesse parole, situazioni diverse. Un impianto da manutenere, un accesso quotidiano, uno spazio di risulta chiedono chiusure diverse. <b>Parola generica, scelta generica.</b></p>
-        <p>Per togliere ambiguità abbiamo dato ordine con <mark>la <b>Grammatica del filo muro</b></mark>: nomi, funzioni e categorie chiare per decidere con metodo, <em>non per approssimazione</em>.</p>
+        <p class="lead">Botola, sportello, porta: le parole sono sempre le stesse, le situazioni no. Un impianto da raggiungere per la manutenzione, un accesso da usare ogni giorno, uno spazio di risulta da trasformare in funzione: ognuna chiede la sua chiusura. <b>Con una parola generica si arriva quasi sempre a una scelta generica.</b></p>
+        <p>Per togliere questa ambiguità <mark>abbiamo dato un ordine al filo muro: la <b>Grammatica del filo muro</b>.</mark> Nomi, funzioni e categorie chiare, per capire cosa il filo muro può risolvere in ogni progetto e in ogni cantiere, e decidere con consapevolezza <em>invece che per approssimazione</em>.</p>
       </div>
     </div>
     <div class="full">
@@ -1082,7 +1011,7 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
 <div class="cat">
         <div>
           <figure><div class="frame"><img src="./img/f-16.jpg" alt="Botola filo muro a soffitto accanto a un taglio di luce." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
-          <div class="txt"><h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 4h13v10h-13z"/><path d="M5 7h8M5 9h8M5 11h8"/></svg>Impianti.</h3><p>Non esiste «l'impianto»: ci sono VMC e canalizzati a soffitto, boiler in parete, collettori, centralini e valvole. Ognuno ha la sua chiusura: botola, anta tecnica o sportello. <b>Nessuna vale per tutti.</b></p></div>
+          <div class="txt"><h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 4h13v10h-13z"/><path d="M5 7h8M5 9h8M5 11h8"/></svg>Impianti.</h3><p>Non esiste «l'impianto»: ci sono VMC e condizionatori canalizzati nel controsoffitto, grandi impianti a parete, collettori, centralini, valvole e scatole di derivazione. Ognuno ha la sua chiusura. Botola, anta tecnica o sportello: nessuna vale per tutti.</p></div>
         </div>
         <div>
           <figure><div class="frame"><img src="./img/f-17.jpg" alt="Ante filo muro a tutta altezza accanto a una cucina." loading="lazy"></div><figcaption class="cap">Foto reale di cantiere, non render.</figcaption></figure>
@@ -1109,23 +1038,22 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
         <p class="lead"><b>Non devi già sapere cosa serve:</b> parli con chi progetta e produce. Porti pianta, foto o cronoprogramma e un esperto di cantiere ti ricontatta per il primo confronto tecnico.</p>
       </div>
     </div>
-    <div class="full pq"><p>Scegliere la chiusura non è una questione di budget: <mark><b>è una questione di quanto ti costa sbagliare.</b></mark></p></div>
-    <p class="swipe-hint" aria-hidden="true">Scorri per vedere tutto →</p>
-<div class="who">
+    <div class="full pq"><p>Scegliere la chiusura non è una questione di budget: <b>è una questione di quanto ti costa sbagliare.</b></p></div>
+    <div class="who">
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 2.5h13v13h-13z"/><path d="M2.5 8h6M11.500 2.500v6M8.500 15.500v-4"/></svg>Se progetti</h3>
-        <p>Porti pianta e cantiere. Progettiamo insieme le chiusure su misura e coordiniamo impresa e impiantisti. <mark><b>Il filo muro resta al servizio del tuo progetto</b></mark>, non il contrario.</p>
-        <a class="btn" href="./contatti/?chi=progettista">Porta il tuo progetto</a>
+        <p>Porti pianta e cantiere. Progettiamo insieme le chiusure su misura e coordiniamo impresa e impiantisti. <b>Il filo muro resta al servizio del tuo progetto</b>, non il contrario.</p>
+        <a class="btn outline-dark" href="./contatti/?chi=progettista">Porta il tuo progetto</a>
       </div>
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.5 4h13v10h-13z"/><path d="M2.5 7.300h13M2.500 10.700h13M7 4v3.300M11.500 7.300v3.400M7 10.700V14"/></svg>Se costruisci</h3>
-        <p>Mandi i dati del cantiere: facciamo diagnosi, definiamo cosa serve e quando per rispettare il progetto. Quando serve, un tecnico risponde: <mark><b>il cantiere non si ferma</b></mark>.</p>
-        <a class="btn" href="./contatti/?chi=impresa">Porta il tuo cantiere</a>
+        <p>Mandi i dati del cantiere: facciamo diagnosi, definiamo cosa serve e quando per rispettare il progetto. Quando serve, un tecnico risponde: <b>il cantiere non si ferma</b>.</p>
+        <a class="btn outline-dark" href="./contatti/?chi=impresa">Porta il tuo cantiere</a>
       </div>
       <div>
         <h3 class="hi"><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="3.500" r="1.500"/><circle cx="3.500" cy="14" r="1.500"/><circle cx="14.500" cy="14" r="1.500"/><path d="M9 5v4M9 9l-4.400 3.900M9 9l4.400 3.900"/></svg>Se coordini cantieri complessi</h3>
-        <p><b>Un solo interlocutore</b> dal progetto alla fine lavori per impianti, passaggi e spazi residui. Progettista, impresa e impiantisti allineati: <mark><b>meno fornitori, meno errori</b></mark>.</p>
-        <a class="btn" href="./contatti/?chi=general-contractor">Parliamo del tuo cantiere</a>
+        <p><b>Un solo interlocutore</b> dal progetto alla fine lavori per impianti, passaggi e spazi residui. Progettista, impresa e impiantisti allineati: <b>meno fornitori, meno errori</b>.</p>
+        <a class="btn outline-dark" href="./contatti/?chi=general-contractor">Parliamo del tuo cantiere</a>
       </div>
     </div>
   </div>
@@ -1184,9 +1112,6 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
         <ul>
           <li><a href="./cosa-risolvi/">Cosa risolvi</a></li>
           <li><a href="./a-filo-lab/">Metodo</a></li>
-          <li><a href="./casi-studio/" data-go="Casi studio (in arrivo nella Fase B)">Casi studio</a></li>
-          <li><a href="./blog/" data-go="Blog (in arrivo nella Fase B)">Blog</a> <span class="ft-tag">A breve</span></li>
-          <li><a href="./faq/" data-go="FAQ (in arrivo nella Fase B)">FAQ</a></li>
           <li><a href="https://ambientecontinuo.com" target="_blank" rel="noopener">AMBiENTECONTiNUO</a></li>
         </ul>
       </nav>
@@ -1207,7 +1132,8 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
           <li><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M4.200 2.500h2.600l1.200 3.200-1.700 1.200a8.300 8.300 0 0 0 4.800 4.800l1.200-1.700 3.200 1.200v2.600a1.700 1.700 0 0 1-1.900 1.700A12.600 12.600 0 0 1 2.500 4.400a1.700 1.700 0 0 1 1.700-1.900z"/></svg><span><a href="tel:+393755718600">+39 375 571 8600</a> <small>Tel / WhatsApp</small></span></li>
           <li><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M2.500 4h13v10h-13z"/><path d="M2.500 4.500l6.500 5 6.500-5"/></svg><a href="mailto:supporto@compassin.it">supporto@compassin.it</a></li>
           <li><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 16s5-4.600 5-8.500a5 5 0 0 0-10 0C4 11.400 9 16 9 16z"/><circle cx="9" cy="7.500" r="1.800"/></svg><span>Via del Tecchione 13, 20098 San Giuliano Milanese (MI)</span></li>
-        </ul>
+        
+        <li><svg class="ic" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2.5h7l3 3v10H4z"/><path d="M11 2.5v3h3"/><path d="M6.5 9h5M6.5 12h3.5"/></svg><div><a href="https://supportotecnico.compassin.it" target="_blank" rel="noopener">Guide di posa e schede tecniche ↗</a><small>Portale tecnico COMPASSiN®</small></div></li></ul>
         <p class="ft-soc">
           <a href="https://www.instagram.com/chiusure_a_filo_compassin/" target="_blank" rel="noopener" aria-label="Instagram, in una nuova scheda"><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="3" y="3" width="16" height="16" rx="4.500"/><circle cx="11" cy="11" r="3.700"/><path d="M15.600 6.400v.1"/></svg></a>
           <a href="https://www.youtube.com/@AFILOdiCOMPASSiN" target="_blank" rel="noopener" aria-label="YouTube, in una nuova scheda"><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="2" y="5" width="18" height="12" rx="3.500"/><path d="M9.300 8.300l4.400 2.700-4.400 2.700z"/></svg></a>
@@ -1335,6 +1261,6 @@ mark{background:linear-gradient(to bottom,transparent 18%,#F6E27F 18%,#F6E27F 94
   }
 })();
 </script>
-<script src="./assets/a11y-widget.js?v=4" defer></script>
+<script src="./assets/a11y-widget.js?v=5" defer></script>
 </body>
 </html>
