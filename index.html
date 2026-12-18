@@ -23,39 +23,34 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://www.compassin.it/#organization",
+      "@id": "https://compassin.it/#organization",
       "name": "COMPASSiN",
       "alternateName": "Compass In",
       "legalName": "COMPASS IN S.R.L.",
       "vatID": "IT09356150962",
-      "url": "https://www.compassin.it/",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Via del Tecchione 13",
-        "postalCode": "20098",
-        "addressLocality": "San Giuliano Milanese",
-        "addressRegion": "MI",
-        "addressCountry": "IT"
-      },
-      "sameAs": [
-        "https://www.compassin.it/",
-        "https://www.youtube.com/@AFILOdiCOMPASSiN",
-        "https://www.instagram.com/chiusure_a_filo_compassin/"
-      ]
+      "url": "https://compassin.it/",
+      "brand": {
+        "@id": "https://chiusureafilo.it/#brand"
+      }
     },
     {
       "@type": "Brand",
       "@id": "https://chiusureafilo.it/#brand",
-      "name": "Chiusure A FiLO®",
+      "name": "Chiusure A FiLO",
       "url": "https://chiusureafilo.it/"
     },
     {
       "@type": "WebSite",
       "@id": "https://chiusureafilo.it/#website",
       "url": "https://chiusureafilo.it/",
-      "name": "Chiusure A FiLO®",
+      "name": "Chiusure A FiLO",
       "inLanguage": "it-IT",
-      "publisher": {"@id": "https://www.compassin.it/#organization"}
+      "publisher": {
+        "@id": "https://compassin.it/#organization"
+      },
+      "about": {
+        "@id": "https://chiusureafilo.it/#brand"
+      }
     }
   ]
 }
