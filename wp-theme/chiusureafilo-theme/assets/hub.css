@@ -412,10 +412,10 @@ mark{background:linear-gradient(to bottom,transparent 14%,#F6E27F 14%,#F6E27F 94
 .faq-placeholder{font-style:italic;color:#6E706C}
 
 /* Blog: Da dove cominciare (4 schede con thumbnail 16:10 a tutta larghezza della card) */
-.start-grid{display:grid;gap:22px}
+.start-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
 @media(min-width:760px){.start-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
 .start-card{
-  background:var(--paper);border:1px solid var(--mist);border-top:3px solid var(--accent);border-radius:2px;
+  min-width:0;background:var(--paper);border:1px solid var(--mist);border-top:3px solid var(--accent);border-radius:2px;
   overflow:hidden;display:flex;flex-direction:column;text-decoration:none;
   transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s
 }
@@ -463,18 +463,18 @@ mark{background:linear-gradient(to bottom,transparent 14%,#F6E27F 14%,#F6E27F 94
 .brand-tags{font-size:12.5px;font-weight:600;color:var(--graphite);letter-spacing:.02em}
 
 /* Blog: elenco editoriale orizzontale centrato (stile rivista tecnica, distinto da Casi studio) */
-.blog-list{display:grid;border-top:1px solid var(--mist);margin-top:24px;max-width:70rem;margin-inline:auto}
+.blog-list{display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--mist);margin-top:24px;max-width:70rem;margin-inline:auto}
 .blog-row{
-  display:grid;gap:20px;padding:28px 0;border-bottom:1px solid var(--mist);align-items:start
+  display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding:28px 0;border-bottom:1px solid var(--mist);align-items:start
 }
 .blog-row[hidden]{display:none!important}
 @media(min-width:760px){
-  .blog-row{grid-template-columns:1fr 300px;gap:32px;align-items:center}
+  .blog-row{grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:center}
 }
 @media(min-width:1040px){
-  .blog-row{grid-template-columns:1fr 360px;gap:40px;align-items:center}
+  .blog-row{grid-template-columns:minmax(0,1fr) 360px;gap:40px;align-items:center}
 }
-.blog-row-body{display:grid;gap:10px}
+.blog-row-body{display:grid;gap:10px;min-width:0}
 .blog-row-body h3{font-size:clamp(1.2rem,1.08rem + .45vw,1.45rem);line-height:1.24;color:var(--charcoal)}
 .blog-row-body h3 a{text-decoration:none}
 .blog-row-body h3 a:hover{color:var(--accent-dark)}
