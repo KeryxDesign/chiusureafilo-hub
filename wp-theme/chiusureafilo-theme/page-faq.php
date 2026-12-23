@@ -36,7 +36,7 @@ get_header();
         <div class="faq-ans">
           <p class="faq-placeholder">Risposta breve definitiva in caricamento dal pannello prima del lancio (testo sempre presente nel DOM per l'indicizzazione Google e schema FAQPage).</p>
           <div class="faq-ans-meta">
-            <a class="tlink" href="<?php echo esc_url(home_url('/blog/linea-di-matita/')); ?>">Approfondisci</a>
+            <a class="tlink" href="<?php echo esc_url(home_url('/linea-di-matita/')); ?>">Approfondisci</a>
             <a class="faq-anchor" href="#cose-il-filo-muro" data-copy-anchor>Copia link</a>
           </div>
         </div>
