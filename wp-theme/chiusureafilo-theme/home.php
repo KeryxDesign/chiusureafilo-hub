@@ -48,7 +48,7 @@
         </div>
         <a class="blog-row-thumb" href="<?php the_permalink(); ?>" tabindex="-1" aria-hidden="true">
           <?php if (has_post_thumbnail()) : the_post_thumbnail('medium_large'); else : ?>
-            <img src="<?php echo esc_url(get_template_directory_uri() . '/img/m-1.jpg'); ?>" alt="" loading="lazy">
+            <img src="<?php echo esc_url(get_template_directory_uri() . '/img/blog-thumb-1.jpg'); ?>" alt="" loading="lazy">
           <?php endif; ?>
         </a>
       </article>
