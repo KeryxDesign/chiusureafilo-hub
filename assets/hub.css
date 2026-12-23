@@ -419,9 +419,9 @@ mark{background:linear-gradient(to bottom,transparent 14%,#F6E27F 14%,#F6E27F 94
   padding:18px 20px;display:grid;gap:14px;text-decoration:none;
   transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s
 }
-@media(min-width:540px){.start-card{grid-template-columns:124px 1fr;align-items:center;gap:18px}}
+@media(min-width:540px){.start-card{grid-template-columns:190px 1fr;align-items:center;gap:20px}}
 .start-card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(55,58,54,.08)}
-.start-thumb{aspect-ratio:4/3;border-radius:2px;overflow:hidden;background:var(--wait)}
+.start-thumb{aspect-ratio:4/3;border-radius:2px;overflow:hidden;background:var(--wait);height:100%;min-height:140px}
 .start-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s var(--ease)}
 .start-card:hover .start-thumb img{transform:scale(1.04)}
 .start-card-body{display:flex;flex-direction:column;gap:6px}
@@ -464,13 +464,16 @@ mark{background:linear-gradient(to bottom,transparent 14%,#F6E27F 14%,#F6E27F 94
 .brand-tags{font-size:12.5px;font-weight:600;color:var(--graphite);letter-spacing:.02em}
 
 /* Blog: elenco editoriale orizzontale centrato (stile rivista tecnica, distinto da Casi studio) */
-.blog-list{display:grid;border-top:1px solid var(--mist);margin-top:24px;max-width:60rem;margin-inline:auto}
+.blog-list{display:grid;border-top:1px solid var(--mist);margin-top:24px;max-width:70rem;margin-inline:auto}
 .blog-row{
-  display:grid;gap:18px;padding:26px 0;border-bottom:1px solid var(--mist);align-items:start
+  display:grid;gap:20px;padding:28px 0;border-bottom:1px solid var(--mist);align-items:start
 }
 .blog-row[hidden]{display:none!important}
 @media(min-width:760px){
-  .blog-row{grid-template-columns:1fr 260px;gap:32px;align-items:center}
+  .blog-row{grid-template-columns:1fr 300px;gap:32px;align-items:center}
+}
+@media(min-width:1040px){
+  .blog-row{grid-template-columns:1fr 360px;gap:40px;align-items:center}
 }
 .blog-row-body{display:grid;gap:10px}
 .blog-row-body h3{font-size:clamp(1.2rem,1.08rem + .45vw,1.45rem);line-height:1.24;color:var(--charcoal)}
