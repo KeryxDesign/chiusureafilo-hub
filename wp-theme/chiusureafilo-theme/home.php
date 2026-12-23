@@ -1,5 +1,5 @@
 <?php get_header(); ?>
-<section class="sec first">
+<section class="sec first blog-hero">
   <div class="wrap">
     <p class="eyebrow">CULTURA A FiLO</p>
     <h1>Il filo muro, spiegato da chi lo posa</h1>
@@ -10,7 +10,7 @@
   </div>
 </section>
 
-<section class="sec" id="articoli">
+<section class="sec blog-list-sec" id="articoli">
   <div class="wrap">
     <div class="sec-head" style="margin-bottom:16px">
       <span class="sec-num">01</span>
@@ -22,7 +22,7 @@
       <button class="filter-btn" type="button" data-filter="spazi-residui" aria-pressed="false">Spazi residui</button>
       <button class="filter-btn" type="button" data-filter="passaggi-tra-ambienti" aria-pressed="false">Passaggi tra ambienti</button>
       <button class="filter-btn" type="button" data-filter="metodo-e-cantiere" aria-pressed="false">Metodo e cantiere</button>
-      <button class="filter-btn" type="button" data-filter="intervista" aria-pressed="false">Tag: Intervista</button>
+      <button class="filter-btn" type="button" data-filter="intervista" aria-pressed="false">Interviste</button>
     </div>
 
     <div class="blog-list" id="blog-grid">

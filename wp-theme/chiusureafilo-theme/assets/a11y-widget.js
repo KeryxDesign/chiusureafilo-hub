@@ -5,11 +5,11 @@
   var style = document.createElement('style');
   style.textContent =
     /* Discreet fixed WhatsApp button (bottom-right, simple wa.me link, zero external chat scripts) */
-    '.wa-fab{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:90;width:48px;height:48px;border-radius:999px;border:2px solid #FAFAF7;background:#25D366;color:#FFFFFF;display:grid;place-items:center;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.22);transition:transform .18s,background .18s}' +
-    '.wa-fab:hover{background:#1EBE5B;transform:translateY(-2px);color:#FFFFFF}' +
+    '.wa-fab{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:90;width:48px;height:48px;border-radius:999px;border:2px solid #FAFAF7;background:#128C7E;color:#FFFFFF;display:grid;place-items:center;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.22);transition:transform .18s,background .18s}' +
+    '.wa-fab:hover{background:#0E7266;transform:translateY(-2px);color:#FFFFFF}' +
     '.wa-fab:focus-visible{outline:3px solid #2F6B4A;outline-offset:3px}' +
     '.wa-fab svg{width:24px;height:24px;fill:currentColor}' +
-    '@media(max-width:759px){.ft{padding-bottom:64px}}' +
+    '.ft{padding-bottom:76px}' +
     /* Universal tap-to-zoom lightbox */
     'main img:not(.no-zoom):not(.sol-brand-logo){cursor:zoom-in}' +
     'main figure.err,main .tri figure,main .cat .frame,main .sol-card figure,main .media-full,main .gallery-strip figure,main .gallery-3 figure{cursor:zoom-in}' +
